@@ -1,0 +1,4129 @@
+{
+  "schemaVersion": 1,
+  "audience": "成人 A1–B2，日常与职场并重",
+  "status": "planned",
+  "categories": [
+    {
+      "id": "daily-connections",
+      "title": "日常沟通与人际交往",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "home-living",
+      "title": "家庭与居住",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "food-dining",
+      "title": "餐饮与饮食",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "shopping-services",
+      "title": "购物与生活服务",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "city-transport",
+      "title": "城市出行",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "travel-stays",
+      "title": "旅行与住宿",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "wellbeing-fitness",
+      "title": "健康与运动",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "culture-leisure",
+      "title": "兴趣文化与媒体",
+      "lane": "daily",
+      "plannedLessons": 20
+    },
+    {
+      "id": "workplace-collaboration",
+      "title": "职场入门与协作",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "meetings-discussions",
+      "title": "会议与讨论",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "email-messaging",
+      "title": "邮件与即时消息",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "presentations-reporting",
+      "title": "汇报与演示",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "customers-service",
+      "title": "客户沟通与服务",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "projects-delivery",
+      "title": "项目与交付",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "negotiation-decisions",
+      "title": "商务谈判与决策",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "careers-interviews",
+      "title": "求职与职业发展",
+      "lane": "work",
+      "plannedLessons": 20
+    },
+    {
+      "id": "pronunciation-listening",
+      "title": "发音与听辨",
+      "lane": "skills",
+      "plannedLessons": 20
+    },
+    {
+      "id": "grammar-patterns",
+      "title": "核心语法与句型",
+      "lane": "skills",
+      "plannedLessons": 20
+    },
+    {
+      "id": "reading-information",
+      "title": "阅读与信息理解",
+      "lane": "skills",
+      "plannedLessons": 20
+    },
+    {
+      "id": "writing-expression",
+      "title": "写作与观点表达",
+      "lane": "skills",
+      "plannedLessons": 20
+    }
+  ],
+  "lessons": [
+    {
+      "id": "daily-connections-001",
+      "categoryId": "daily-connections",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "打招呼与告别",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-002",
+      "categoryId": "daily-connections",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍姓名与国籍",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-003",
+      "categoryId": "daily-connections",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问个人信息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-004",
+      "categoryId": "daily-connections",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "表达喜欢与不喜欢",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-005",
+      "categoryId": "daily-connections",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "新邻居见面任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-006",
+      "categoryId": "daily-connections",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "描述一天的安排",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-007",
+      "categoryId": "daily-connections",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "邀请朋友见面",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-008",
+      "categoryId": "daily-connections",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "礼貌接受或拒绝",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-009",
+      "categoryId": "daily-connections",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问近况并回应",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-010",
+      "categoryId": "daily-connections",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排周末聚会任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-011",
+      "categoryId": "daily-connections",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "讲述一次难忘经历",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-012",
+      "categoryId": "daily-connections",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "接续陌生人的话题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-013",
+      "categoryId": "daily-connections",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "表达同意与不同意见",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-014",
+      "categoryId": "daily-connections",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明误会并道歉",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-015",
+      "categoryId": "daily-connections",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "朋友意见分歧任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-016",
+      "categoryId": "daily-connections",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "调整语气与正式程度",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-017",
+      "categoryId": "daily-connections",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解委婉表达",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-018",
+      "categoryId": "daily-connections",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "跨文化寒暄与边界",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-019",
+      "categoryId": "daily-connections",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "礼貌结束困难对话",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "daily-connections-020",
+      "categoryId": "daily-connections",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "社交情境综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-001",
+      "categoryId": "home-living",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍家人",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-002",
+      "categoryId": "home-living",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述房间与家具",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-003",
+      "categoryId": "home-living",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "表达物品位置",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-004",
+      "categoryId": "home-living",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问家庭日常",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-005",
+      "categoryId": "home-living",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍我的家任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-006",
+      "categoryId": "home-living",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "预约看房",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-007",
+      "categoryId": "home-living",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "比较租房条件",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-008",
+      "categoryId": "home-living",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "与室友分配家务",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-009",
+      "categoryId": "home-living",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "报告日常维修问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-010",
+      "categoryId": "home-living",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "入住新公寓任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-011",
+      "categoryId": "home-living",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释邻里噪声问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-012",
+      "categoryId": "home-living",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "讨论租赁条款",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-013",
+      "categoryId": "home-living",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "描述居住体验",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-014",
+      "categoryId": "home-living",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "安排搬家分工",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-015",
+      "categoryId": "home-living",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "协商维修时间任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-016",
+      "categoryId": "home-living",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "比较长期居住方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-017",
+      "categoryId": "home-living",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "礼貌处理邻里矛盾",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-018",
+      "categoryId": "home-living",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论共享空间规则",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-019",
+      "categoryId": "home-living",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "解释家庭安排变化",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "home-living-020",
+      "categoryId": "home-living",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "居住决策综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-001",
+      "categoryId": "food-dining",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "看懂基础菜单",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-002",
+      "categoryId": "food-dining",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "点饮品与简餐",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-003",
+      "categoryId": "food-dining",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明食物偏好",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-004",
+      "categoryId": "food-dining",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问价格并结账",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-005",
+      "categoryId": "food-dining",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "咖啡店点单任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-006",
+      "categoryId": "food-dining",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "预订餐厅座位",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-007",
+      "categoryId": "food-dining",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "说明饮食限制",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-008",
+      "categoryId": "food-dining",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "请求修改订单",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-009",
+      "categoryId": "food-dining",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "描述食物味道",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-010",
+      "categoryId": "food-dining",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "朋友聚餐安排任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-011",
+      "categoryId": "food-dining",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较餐厅评价",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-012",
+      "categoryId": "food-dining",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释上错菜的问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-013",
+      "categoryId": "food-dining",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "介绍家乡食物",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-014",
+      "categoryId": "food-dining",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "交流健康饮食习惯",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-015",
+      "categoryId": "food-dining",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "招待海外朋友任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-016",
+      "categoryId": "food-dining",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论食物浪费",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-017",
+      "categoryId": "food-dining",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解餐厅隐含推荐",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-018",
+      "categoryId": "food-dining",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "委婉表达用餐不满",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-019",
+      "categoryId": "food-dining",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "解释饮食文化差异",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "food-dining-020",
+      "categoryId": "food-dining",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "策划聚餐综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-001",
+      "categoryId": "shopping-services",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问商品位置",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-002",
+      "categoryId": "shopping-services",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "比较颜色与尺码",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-003",
+      "categoryId": "shopping-services",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问价格与折扣",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-004",
+      "categoryId": "shopping-services",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "办理简单付款",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-005",
+      "categoryId": "shopping-services",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "购买日用品任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-006",
+      "categoryId": "shopping-services",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "试穿并描述需求",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-007",
+      "categoryId": "shopping-services",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "退换有问题商品",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-008",
+      "categoryId": "shopping-services",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "预约理发服务",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-009",
+      "categoryId": "shopping-services",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "寄送包裹",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-010",
+      "categoryId": "shopping-services",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "解决网购问题任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-011",
+      "categoryId": "shopping-services",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "描述产品优缺点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-012",
+      "categoryId": "shopping-services",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "理解服务条款",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-013",
+      "categoryId": "shopping-services",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较订阅与一次购买",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-014",
+      "categoryId": "shopping-services",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明账单错误",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-015",
+      "categoryId": "shopping-services",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "售后协商任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-016",
+      "categoryId": "shopping-services",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "辨别广告事实与观点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-017",
+      "categoryId": "shopping-services",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "解释消费选择标准",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-018",
+      "categoryId": "shopping-services",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协商服务补救方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-019",
+      "categoryId": "shopping-services",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解附加收费说明",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "shopping-services-020",
+      "categoryId": "shopping-services",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "消费决策综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-001",
+      "categoryId": "city-transport",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问方向",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-002",
+      "categoryId": "city-transport",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "看懂交通标志",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-003",
+      "categoryId": "city-transport",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "购买车票",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-004",
+      "categoryId": "city-transport",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明出发与到达时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-005",
+      "categoryId": "city-transport",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "第一次乘车任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-006",
+      "categoryId": "city-transport",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "换乘地铁与公交",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-007",
+      "categoryId": "city-transport",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "预约出租车",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-008",
+      "categoryId": "city-transport",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "确认路线与费用",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-009",
+      "categoryId": "city-transport",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问无障碍设施",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-010",
+      "categoryId": "city-transport",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排城市一日游任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-011",
+      "categoryId": "city-transport",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释交通延误",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-012",
+      "categoryId": "city-transport",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "改签出行计划",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-013",
+      "categoryId": "city-transport",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明遗失物品",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-014",
+      "categoryId": "city-transport",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较通勤方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-015",
+      "categoryId": "city-transport",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "处理错过末班车任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-016",
+      "categoryId": "city-transport",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论城市交通政策",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-017",
+      "categoryId": "city-transport",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "解释路线风险与备选",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-018",
+      "categoryId": "city-transport",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解实时出行通知",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-019",
+      "categoryId": "city-transport",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协商团体交通安排",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "city-transport-020",
+      "categoryId": "city-transport",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "出行应变综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-001",
+      "categoryId": "travel-stays",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍旅行目的地",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-002",
+      "categoryId": "travel-stays",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认日期与人数",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-003",
+      "categoryId": "travel-stays",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "办理酒店入住",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-004",
+      "categoryId": "travel-stays",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问酒店设施",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-005",
+      "categoryId": "travel-stays",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "酒店入住任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-006",
+      "categoryId": "travel-stays",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排行程与门票",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-007",
+      "categoryId": "travel-stays",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "办理机场值机",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-008",
+      "categoryId": "travel-stays",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问航班变更",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-009",
+      "categoryId": "travel-stays",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "说明行李问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-010",
+      "categoryId": "travel-stays",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "抵达陌生城市任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-011",
+      "categoryId": "travel-stays",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较旅游方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-012",
+      "categoryId": "travel-stays",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "向前台解释房间问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-013",
+      "categoryId": "travel-stays",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "调整取消行程",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-014",
+      "categoryId": "travel-stays",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "询问当地文化习俗",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-015",
+      "categoryId": "travel-stays",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "处理航班延误任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-016",
+      "categoryId": "travel-stays",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "权衡旅行预算与体验",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-017",
+      "categoryId": "travel-stays",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协商住宿补偿",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-018",
+      "categoryId": "travel-stays",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解复杂旅游限制",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-019",
+      "categoryId": "travel-stays",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讲述旅行中的意外",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "travel-stays-020",
+      "categoryId": "travel-stays",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "旅行问题综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-001",
+      "categoryId": "wellbeing-fitness",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "认识身体部位词汇",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-002",
+      "categoryId": "wellbeing-fitness",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "表达简单身体感受",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-003",
+      "categoryId": "wellbeing-fitness",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "预约一般服务时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-004",
+      "categoryId": "wellbeing-fitness",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述运动习惯",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-005",
+      "categoryId": "wellbeing-fitness",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "安排健康日常任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-006",
+      "categoryId": "wellbeing-fitness",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "描述症状发生时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-007",
+      "categoryId": "wellbeing-fitness",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "听懂非诊疗预约说明",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-008",
+      "categoryId": "wellbeing-fitness",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问健身课程",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-009",
+      "categoryId": "wellbeing-fitness",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "讨论作息与休息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-010",
+      "categoryId": "wellbeing-fitness",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "预约就诊沟通任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-011",
+      "categoryId": "wellbeing-fitness",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "准确说明变化与持续时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-012",
+      "categoryId": "wellbeing-fitness",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "区分建议与确定事实",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-013",
+      "categoryId": "wellbeing-fitness",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较不同运动计划",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-014",
+      "categoryId": "wellbeing-fitness",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "表达压力与支持需求",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-015",
+      "categoryId": "wellbeing-fitness",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明工作生活平衡任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-016",
+      "categoryId": "wellbeing-fitness",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "阅读健康报道的限定语",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-017",
+      "categoryId": "wellbeing-fitness",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "表达不确定与求证",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-018",
+      "categoryId": "wellbeing-fitness",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论公共健康信息来源",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-019",
+      "categoryId": "wellbeing-fitness",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "说明个人健康边界",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "wellbeing-fitness-020",
+      "categoryId": "wellbeing-fitness",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "健康信息沟通挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-001",
+      "categoryId": "culture-leisure",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍个人爱好",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-002",
+      "categoryId": "culture-leisure",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说出星期与活动时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-003",
+      "categoryId": "culture-leisure",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述喜欢的音乐",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-004",
+      "categoryId": "culture-leisure",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "选择一部电影",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-005",
+      "categoryId": "culture-leisure",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "安排休闲活动任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-006",
+      "categoryId": "culture-leisure",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "介绍一本读过的书",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-007",
+      "categoryId": "culture-leisure",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "讨论电影角色",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-008",
+      "categoryId": "culture-leisure",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "邀请别人参与活动",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-009",
+      "categoryId": "culture-leisure",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "听懂活动公告",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-010",
+      "categoryId": "culture-leisure",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排文化体验任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-011",
+      "categoryId": "culture-leisure",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "讲述作品情节",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-012",
+      "categoryId": "culture-leisure",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较不同文化活动",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-013",
+      "categoryId": "culture-leisure",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "区分影评事实与观点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-014",
+      "categoryId": "culture-leisure",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释兴趣变化",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-015",
+      "categoryId": "culture-leisure",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "推荐作品任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-016",
+      "categoryId": "culture-leisure",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论文化差异与刻板印象",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-017",
+      "categoryId": "culture-leisure",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "表达有依据的审美观点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-018",
+      "categoryId": "culture-leisure",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解幽默中的语境",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-019",
+      "categoryId": "culture-leisure",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "比较媒体报道角度",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "culture-leisure-020",
+      "categoryId": "culture-leisure",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "文化讨论综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-001",
+      "categoryId": "workplace-collaboration",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍岗位与团队",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-002",
+      "categoryId": "workplace-collaboration",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问同事职责",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-003",
+      "categoryId": "workplace-collaboration",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "认识办公地点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-004",
+      "categoryId": "workplace-collaboration",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认上班时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-005",
+      "categoryId": "workplace-collaboration",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "新员工报到任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-006",
+      "categoryId": "workplace-collaboration",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "请求同事协助",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-007",
+      "categoryId": "workplace-collaboration",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "确认任务分工",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-008",
+      "categoryId": "workplace-collaboration",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "礼貌打断与追问",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-009",
+      "categoryId": "workplace-collaboration",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排跨时区沟通",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-010",
+      "categoryId": "workplace-collaboration",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成团队交接任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-011",
+      "categoryId": "workplace-collaboration",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释协作阻碍",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-012",
+      "categoryId": "workplace-collaboration",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "讨论反馈与改进",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-013",
+      "categoryId": "workplace-collaboration",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明优先级冲突",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-014",
+      "categoryId": "workplace-collaboration",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "主持简短同步沟通",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-015",
+      "categoryId": "workplace-collaboration",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "协调跨团队工作任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-016",
+      "categoryId": "workplace-collaboration",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "调整对不同对象的表达",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-017",
+      "categoryId": "workplace-collaboration",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "处理建设性意见分歧",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-018",
+      "categoryId": "workplace-collaboration",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论团队沟通规则",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-019",
+      "categoryId": "workplace-collaboration",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协商资源与责任边界",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "workplace-collaboration-020",
+      "categoryId": "workplace-collaboration",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "团队协作综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-001",
+      "categoryId": "meetings-discussions",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认会议时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-002",
+      "categoryId": "meetings-discussions",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍参会人",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-003",
+      "categoryId": "meetings-discussions",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述简单议程",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-004",
+      "categoryId": "meetings-discussions",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "表达基本赞同",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-005",
+      "categoryId": "meetings-discussions",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "参加第一次例会任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-006",
+      "categoryId": "meetings-discussions",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "请求重复或澄清",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-007",
+      "categoryId": "meetings-discussions",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "补充自己的观点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-008",
+      "categoryId": "meetings-discussions",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "确认会议行动项",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-009",
+      "categoryId": "meetings-discussions",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "协调发言顺序",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-010",
+      "categoryId": "meetings-discussions",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成线上例会任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-011",
+      "categoryId": "meetings-discussions",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "礼貌提出不同意见",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-012",
+      "categoryId": "meetings-discussions",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "总结讨论中的共识",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-013",
+      "categoryId": "meetings-discussions",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较备选方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-014",
+      "categoryId": "meetings-discussions",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "把讨论拉回议题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-015",
+      "categoryId": "meetings-discussions",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "主持项目讨论任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-016",
+      "categoryId": "meetings-discussions",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "处理多方立场冲突",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-017",
+      "categoryId": "meetings-discussions",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "追问证据与假设",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-018",
+      "categoryId": "meetings-discussions",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "综合不同人的建议",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-019",
+      "categoryId": "meetings-discussions",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "推动形成有条件决策",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "meetings-discussions-020",
+      "categoryId": "meetings-discussions",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "主持决策会议挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-001",
+      "categoryId": "email-messaging",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "读懂邮件基本结构",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-002",
+      "categoryId": "email-messaging",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "写出问候与结束语",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-003",
+      "categoryId": "email-messaging",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认收到消息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-004",
+      "categoryId": "email-messaging",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问文件位置",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-005",
+      "categoryId": "email-messaging",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成简短工作消息任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-006",
+      "categoryId": "email-messaging",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "请求信息与资料",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-007",
+      "categoryId": "email-messaging",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "发送礼貌提醒",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-008",
+      "categoryId": "email-messaging",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "约定回复时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-009",
+      "categoryId": "email-messaging",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "说明附件与链接",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-010",
+      "categoryId": "email-messaging",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排会议邮件任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-011",
+      "categoryId": "email-messaging",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "跟进没有回复的请求",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-012",
+      "categoryId": "email-messaging",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明任务延期",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-013",
+      "categoryId": "email-messaging",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "调整邮件正式程度",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-014",
+      "categoryId": "email-messaging",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "澄清含糊的需求",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-015",
+      "categoryId": "email-messaging",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "处理跨团队邮件任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-016",
+      "categoryId": "email-messaging",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "撰写敏感事项说明",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-017",
+      "categoryId": "email-messaging",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "压缩冗长消息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-018",
+      "categoryId": "email-messaging",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协调多方邮件立场",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-019",
+      "categoryId": "email-messaging",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "识别邮件语气风险",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "email-messaging-020",
+      "categoryId": "email-messaging",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "邮件沟通综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-001",
+      "categoryId": "presentations-reporting",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍演示主题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-002",
+      "categoryId": "presentations-reporting",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述简单数字",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-003",
+      "categoryId": "presentations-reporting",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明工作日程",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-004",
+      "categoryId": "presentations-reporting",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "用顺序词连接内容",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-005",
+      "categoryId": "presentations-reporting",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成一分钟自我汇报",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-006",
+      "categoryId": "presentations-reporting",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "描述图表增减",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-007",
+      "categoryId": "presentations-reporting",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "介绍产品基本功能",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-008",
+      "categoryId": "presentations-reporting",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "说明已完成事项",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-009",
+      "categoryId": "presentations-reporting",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "回答简单现场问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-010",
+      "categoryId": "presentations-reporting",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成两分钟工作汇报",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-011",
+      "categoryId": "presentations-reporting",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "组织问题原因与方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-012",
+      "categoryId": "presentations-reporting",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较数据与预测",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-013",
+      "categoryId": "presentations-reporting",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "强调汇报重点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-014",
+      "categoryId": "presentations-reporting",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "回应不熟悉的问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-015",
+      "categoryId": "presentations-reporting",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "项目进展汇报任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-016",
+      "categoryId": "presentations-reporting",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "区分相关与因果表述",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-017",
+      "categoryId": "presentations-reporting",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "说明数据局限",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-018",
+      "categoryId": "presentations-reporting",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "回应有挑战的质疑",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-019",
+      "categoryId": "presentations-reporting",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "为不同听众改写汇报",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "presentations-reporting-020",
+      "categoryId": "presentations-reporting",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "业务演示综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-001",
+      "categoryId": "customers-service",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "问候并确认称呼",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-002",
+      "categoryId": "customers-service",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问客户基本需求",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-003",
+      "categoryId": "customers-service",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认产品名称与数量",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-004",
+      "categoryId": "customers-service",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明简单服务时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-005",
+      "categoryId": "customers-service",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成首次客户接待",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-006",
+      "categoryId": "customers-service",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "澄清客户问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-007",
+      "categoryId": "customers-service",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "解释操作步骤",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-008",
+      "categoryId": "customers-service",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "确认订单信息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-009",
+      "categoryId": "customers-service",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "礼貌说明暂时无法满足",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-010",
+      "categoryId": "customers-service",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成服务跟进任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-011",
+      "categoryId": "customers-service",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "处理常见投诉",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-012",
+      "categoryId": "customers-service",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "区分期望与已承诺事项",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-013",
+      "categoryId": "customers-service",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明问题进展",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-014",
+      "categoryId": "customers-service",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "提出可行替代方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-015",
+      "categoryId": "customers-service",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解决客户误会任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-016",
+      "categoryId": "customers-service",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "回应复杂服务升级",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-017",
+      "categoryId": "customers-service",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "表达同理但不乱承诺",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-018",
+      "categoryId": "customers-service",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协商合理解决条件",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-019",
+      "categoryId": "customers-service",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "总结持续改进建议",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "customers-service-020",
+      "categoryId": "customers-service",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "客户问题综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-001",
+      "categoryId": "projects-delivery",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍项目目标",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-002",
+      "categoryId": "projects-delivery",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说出截止日期",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-003",
+      "categoryId": "projects-delivery",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认任务负责人",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-004",
+      "categoryId": "projects-delivery",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明当前任务状态",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-005",
+      "categoryId": "projects-delivery",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成简单任务交接",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-006",
+      "categoryId": "projects-delivery",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "安排里程碑",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-007",
+      "categoryId": "projects-delivery",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "确认需求变更",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-008",
+      "categoryId": "projects-delivery",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "报告项目阻碍",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-009",
+      "categoryId": "projects-delivery",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问依赖条件",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-010",
+      "categoryId": "projects-delivery",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "更新项目进度任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-011",
+      "categoryId": "projects-delivery",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释延期原因与影响",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-012",
+      "categoryId": "projects-delivery",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较范围时间与资源",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-013",
+      "categoryId": "projects-delivery",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "确认验收标准",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-014",
+      "categoryId": "projects-delivery",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "协商变更优先级",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-015",
+      "categoryId": "projects-delivery",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "处理交付风险任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-016",
+      "categoryId": "projects-delivery",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论复杂依赖与假设",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-017",
+      "categoryId": "projects-delivery",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "提出有条件交付方案",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-018",
+      "categoryId": "projects-delivery",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "组织复盘事实与行动",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-019",
+      "categoryId": "projects-delivery",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "对齐跨团队验收分歧",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "projects-delivery-020",
+      "categoryId": "projects-delivery",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "项目交付综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-001",
+      "categoryId": "negotiation-decisions",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问基本报价",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-002",
+      "categoryId": "negotiation-decisions",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "确认数量与单位",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-003",
+      "categoryId": "negotiation-decisions",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明简单付款方式",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-004",
+      "categoryId": "negotiation-decisions",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "提出一个替代选择",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-005",
+      "categoryId": "negotiation-decisions",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成基础询价任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-006",
+      "categoryId": "negotiation-decisions",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "讨论折扣与条件",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-007",
+      "categoryId": "negotiation-decisions",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问交付范围",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-008",
+      "categoryId": "negotiation-decisions",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "礼貌提出还价",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-009",
+      "categoryId": "negotiation-decisions",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "确认讨论结果",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-010",
+      "categoryId": "negotiation-decisions",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成采购比较任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-011",
+      "categoryId": "negotiation-decisions",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "区分立场与实际需求",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-012",
+      "categoryId": "negotiation-decisions",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "说明方案利弊",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-013",
+      "categoryId": "negotiation-decisions",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "提出条件式建议",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-014",
+      "categoryId": "negotiation-decisions",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "确认未决事项",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-015",
+      "categoryId": "negotiation-decisions",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "完成合作条件协商",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-016",
+      "categoryId": "negotiation-decisions",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论取舍与风险分配",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-017",
+      "categoryId": "negotiation-decisions",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "回应强硬立场",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-018",
+      "categoryId": "negotiation-decisions",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "识别模糊承诺",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-019",
+      "categoryId": "negotiation-decisions",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "组织书面决策摘要",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "negotiation-decisions-020",
+      "categoryId": "negotiation-decisions",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "商务决策综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-001",
+      "categoryId": "careers-interviews",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍教育与工作",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-002",
+      "categoryId": "careers-interviews",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述基础工作技能",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-003",
+      "categoryId": "careers-interviews",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "询问职位信息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-004",
+      "categoryId": "careers-interviews",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "说明工作兴趣",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-005",
+      "categoryId": "careers-interviews",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成简短求职介绍",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-006",
+      "categoryId": "careers-interviews",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "描述以往工作职责",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-007",
+      "categoryId": "careers-interviews",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "解释一次工作成果",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-008",
+      "categoryId": "careers-interviews",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "询问团队工作方式",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-009",
+      "categoryId": "careers-interviews",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "回答常见面试问题",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-010",
+      "categoryId": "careers-interviews",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成基础面试任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-011",
+      "categoryId": "careers-interviews",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "用情境行动结果讲经历",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-012",
+      "categoryId": "careers-interviews",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "解释职业转换原因",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-013",
+      "categoryId": "careers-interviews",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "讨论学习与成长目标",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-014",
+      "categoryId": "careers-interviews",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "提出有针对性的反问",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-015",
+      "categoryId": "careers-interviews",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "完成行为面试任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-016",
+      "categoryId": "careers-interviews",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "回应复杂追问",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-017",
+      "categoryId": "careers-interviews",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "讨论职业发展取舍",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-018",
+      "categoryId": "careers-interviews",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "协商岗位期望",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-019",
+      "categoryId": "careers-interviews",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "表达自己的能力边界",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "careers-interviews-020",
+      "categoryId": "careers-interviews",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "职业沟通综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-001",
+      "categoryId": "pronunciation-listening",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "听辨字母名与常用词",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-002",
+      "categoryId": "pronunciation-listening",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "区分常见短元音",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-003",
+      "categoryId": "pronunciation-listening",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "识别单词重音",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-004",
+      "categoryId": "pronunciation-listening",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "听辨基础数字",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-005",
+      "categoryId": "pronunciation-listening",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成基础听辨任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-006",
+      "categoryId": "pronunciation-listening",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "区分易混辅音",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-007",
+      "categoryId": "pronunciation-listening",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "识别句子重读",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-008",
+      "categoryId": "pronunciation-listening",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "练习常见弱读",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-009",
+      "categoryId": "pronunciation-listening",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "听辨时间与金额",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-010",
+      "categoryId": "pronunciation-listening",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成生活信息听辨",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-011",
+      "categoryId": "pronunciation-listening",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "识别连读与省音",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-012",
+      "categoryId": "pronunciation-listening",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "借助语调判断态度",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-013",
+      "categoryId": "pronunciation-listening",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "听取说明中的关键词",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-014",
+      "categoryId": "pronunciation-listening",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "区分相似短语边界",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-015",
+      "categoryId": "pronunciation-listening",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "完成工作信息听辨",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-016",
+      "categoryId": "pronunciation-listening",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "适应不同英语口音",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-017",
+      "categoryId": "pronunciation-listening",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "识别语速变化中的信息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-018",
+      "categoryId": "pronunciation-listening",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "理解转折与隐含态度",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-019",
+      "categoryId": "pronunciation-listening",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "区分重音带来的含义",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "pronunciation-listening-020",
+      "categoryId": "pronunciation-listening",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "多口音听辨综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-001",
+      "categoryId": "grammar-patterns",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "主语与be动词",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-002",
+      "categoryId": "grammar-patterns",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "一般现在时与日常行为",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-003",
+      "categoryId": "grammar-patterns",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "名词单复数与冠词",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-004",
+      "categoryId": "grammar-patterns",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "基础疑问句与否定句",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-005",
+      "categoryId": "grammar-patterns",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "介绍自己与日常语法任务",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-006",
+      "categoryId": "grammar-patterns",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "过去时讲述经历",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-007",
+      "categoryId": "grammar-patterns",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "将来安排与意愿",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-008",
+      "categoryId": "grammar-patterns",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "可数不可数与数量",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-009",
+      "categoryId": "grammar-patterns",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "比较级与最高级",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-010",
+      "categoryId": "grammar-patterns",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "生活场景语法迁移",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-011",
+      "categoryId": "grammar-patterns",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "现在完成时与时间关系",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-012",
+      "categoryId": "grammar-patterns",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "情态动词与礼貌程度",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-013",
+      "categoryId": "grammar-patterns",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "第一与第二条件句",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-014",
+      "categoryId": "grammar-patterns",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "基础定语从句",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-015",
+      "categoryId": "grammar-patterns",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "工作场景句型迁移",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-016",
+      "categoryId": "grammar-patterns",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "被动语态与信息焦点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-017",
+      "categoryId": "grammar-patterns",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "过去完成时与叙事顺序",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-018",
+      "categoryId": "grammar-patterns",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "转述与时态呼应",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-019",
+      "categoryId": "grammar-patterns",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "让步与复杂条件表达",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "grammar-patterns-020",
+      "categoryId": "grammar-patterns",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "语法表达综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-001",
+      "categoryId": "reading-information",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "读懂个人资料卡",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-002",
+      "categoryId": "reading-information",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "寻找公告中的时间",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-003",
+      "categoryId": "reading-information",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "理解基础标识",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-004",
+      "categoryId": "reading-information",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "读取简单表格",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-005",
+      "categoryId": "reading-information",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成生活信息查找",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-006",
+      "categoryId": "reading-information",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "抓住短邮件主旨",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-007",
+      "categoryId": "reading-information",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "按步骤理解操作说明",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-008",
+      "categoryId": "reading-information",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "区分事实与意见",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-009",
+      "categoryId": "reading-information",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "理解代词所指",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-010",
+      "categoryId": "reading-information",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成实用短文阅读",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-011",
+      "categoryId": "reading-information",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "推断段落之间的关系",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-012",
+      "categoryId": "reading-information",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "比较两个信息来源",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-013",
+      "categoryId": "reading-information",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "识别观点和支持证据",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-014",
+      "categoryId": "reading-information",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "理解图文结合的信息",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-015",
+      "categoryId": "reading-information",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "完成职场资料阅读",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-016",
+      "categoryId": "reading-information",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "识别作者立场与限定",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-017",
+      "categoryId": "reading-information",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "判断论证中的假设",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-018",
+      "categoryId": "reading-information",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "综合长文关键结论",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-019",
+      "categoryId": "reading-information",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "辨别信息不足与矛盾",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "reading-information-020",
+      "categoryId": "reading-information",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "多来源阅读综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-001",
+      "categoryId": "writing-expression",
+      "order": 1,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "写个人基本资料",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-002",
+      "categoryId": "writing-expression",
+      "order": 2,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "描述简单日常活动",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-003",
+      "categoryId": "writing-expression",
+      "order": 3,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "用and与but连接句子",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-004",
+      "categoryId": "writing-expression",
+      "order": 4,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "写短邀请与回应",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-005",
+      "categoryId": "writing-expression",
+      "order": 5,
+      "unit": 1,
+      "targetLevel": "A1",
+      "title": "完成个人消息写作",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-006",
+      "categoryId": "writing-expression",
+      "order": 6,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "写出清晰事件经过",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-007",
+      "categoryId": "writing-expression",
+      "order": 7,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "表达一个简单建议",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-008",
+      "categoryId": "writing-expression",
+      "order": 8,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "按顺序写操作步骤",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-009",
+      "categoryId": "writing-expression",
+      "order": 9,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "检查常见语法错误",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-010",
+      "categoryId": "writing-expression",
+      "order": 10,
+      "unit": 2,
+      "targetLevel": "A2",
+      "title": "完成生活短文写作",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-011",
+      "categoryId": "writing-expression",
+      "order": 11,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "组织观点原因与例子",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-012",
+      "categoryId": "writing-expression",
+      "order": 12,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "撰写礼貌问题说明",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-013",
+      "categoryId": "writing-expression",
+      "order": 13,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "改写重复与含糊表达",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-014",
+      "categoryId": "writing-expression",
+      "order": 14,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "总结资料中的要点",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-015",
+      "categoryId": "writing-expression",
+      "order": 15,
+      "unit": 3,
+      "targetLevel": "B1",
+      "title": "完成工作说明写作",
+      "kind": "transfer",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-016",
+      "categoryId": "writing-expression",
+      "order": 16,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "组织有反方观点的论述",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-017",
+      "categoryId": "writing-expression",
+      "order": 17,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "调整正式程度与读者语气",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-018",
+      "categoryId": "writing-expression",
+      "order": 18,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "用限定语表达不确定",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-019",
+      "categoryId": "writing-expression",
+      "order": 19,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "修订结构与论证连贯性",
+      "kind": "teaching",
+      "status": "planned"
+    },
+    {
+      "id": "writing-expression-020",
+      "categoryId": "writing-expression",
+      "order": 20,
+      "unit": 4,
+      "targetLevel": "B2",
+      "title": "观点表达综合挑战",
+      "kind": "transfer",
+      "status": "planned"
+    }
+  ]
+}

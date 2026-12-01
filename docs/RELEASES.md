@@ -1,0 +1,41 @@
+# Content version and update lifecycle — proposed
+
+No stable content releases currently exist. The 400 planned titles are not catalog entries available for installation. The three examples are drafts. This document specifies the future pipeline, not a working App updater.
+
+## Independent version axes
+
+1. App build: native functionality and component implementation; delivered through TestFlight/App Store.
+2. Renderer/protocol: supported data and interaction capabilities; new required functionality needs an App update.
+3. Content release: e.g. `courses-v1.0.0`, immutable lesson/asset/catalog snapshot; normal teaching-content updates within supported capabilities need no App release.
+4. Lesson revision: increases when a particular lesson changes; records retain the old exact revision.
+
+Only reviewed lesson revisions are compiled into a stable catalog. Planning manifests and draft examples never appear as finished lessons. After review and client qualification, CI produces explicit release assets rather than relying on on-demand GitHub source ZIPs. Prefer immutable GitHub releases; do not move tags or replace published bytes. A correction is a new version with release notes. The stable channel pointer selects a known release and monotonic sequence; it is not the curriculum itself.
+
+A future manifest includes repository numeric ID, content/schema version, minimum renderer, capabilities, release sequence, declared lesson/asset counts, HTTPS asset URLs, byte sizes, SHA-256, release notes and signature/key ID. A digest detects byte corruption; it does not authenticate a maliciously replaced manifest. Production trust must include a pinned content-signing public key and verified manifest, with explicit key custody and rotation design before enabling stable downloads. GitHub CLI release attestations can help release validation but are not a substitute for implementing client verification.
+
+## Client transaction
+
+`check metadata → compatibility/trust/space check → user downloads chosen units → staging → bounded decode + all references/hashes validated → create immutable installed revision → atomic active-version switch`.
+
+- On first install, a small packaged starter catalog and starter lessons work offline. The complete 400-topic catalog can be bundled as small metadata; bulk lesson text, illustration and reference audio are downloaded on demand. Existing 12 App lessons keep their identities and remain accessible.
+- Offline, HTTP 404/429, timeout, interrupted download, corrupt file, unsupported block or insufficient space: retain last usable version and show a recoverable status. Never clear learning data to repair a content update. Use ETag/TTL for metadata and avoid polling per card.
+- Start with public anonymous HTTPS reads; no GitHub login, access token or private-repository access is required. Domain/repository/redirect policy and response limits are enforced by the client. No arbitrary URL HTML execution.
+- Pin the course revision for an active learning session. New releases take effect after the current lesson exits; background tasks cannot silently swap a user's active material.
+- Identity is `(source namespace, course ID, lesson revision, block/turn ID)` mapped into existing source/revision and learning journal semantics. Reinstalling the same hash/version is idempotent. Updates do not generate duplicate courses/attempts, overwrite user edits or reset favorites.
+- Historical attempts, recordings and sealed sessions retain exact old revisions. A changed exercise does not inherit a correct answer or mastery. Cosmetic carry-forward requires explicit tested mapping. Retired catalog entries remain in history; actual source revocation still stops unauthorized playback.
+- Content rollback changes the selected material, never rolls back the learning database. Keep active/read-pinned revisions and minimum historical text needed for evidence. Media cache eviction cannot delete learner recordings. Backups retain revision facts and learner data independently of remote availability.
+
+## Release gate
+
+| Gate | Required evidence |
+|---|---|
+| Contract | IDs, schema, all references, typed blocks, bounds, asset checks and versions pass |
+| Editorial | Objective/level/English/translation/answer/rationale/transfer reviewed; explicit media/content rights |
+| Rendering | All three native presentations, captions, accessibility and offline fallback qualified |
+| Update | Upgrade, duplicate install, interruption, corrupt media, unknown capability, source withdrawal and rollback preserve facts |
+| Personal beta | App build supporting the renderer installed via TestFlight; an independent content-only update is seen without reinstalling the App |
+| Stable | Review receipt + immutable artifacts + signatures/hashes + compatibility + trusted channel pointer |
+
+CI currently runs contract validation only, on push/PR with read-only permissions. It does not publish content packages or claim editorial review. Release automation and App integration are subsequent work.
+
+Sources: [GitHub release integrity](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), [Apple review software requirements](https://developer.apple.com/app-store/review/guidelines/#software-requirements). The design keeps remote updates to content interpreted by already-shipped native components; it is not a promise of App Review approval.
