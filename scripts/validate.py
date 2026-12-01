@@ -1,6 +1,9 @@
 """Draft content-contract validator. Not an App parser, installer or security qualification."""
 import json
+import hashlib
 import re
+import stat
+import struct
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
@@ -122,16 +125,51 @@ def validate_plan(plan):
         require(Counter(x['targetLevel'] for x in rows) == {'A1':5,'A2':5,'B1':5,'B2':5}, 'v1 progression must cover four levels')
     return len(cats), len(lessons)
 
+def validate_media(root, blocks):
+    """Repository preflight only; the App must still decode authenticated bytes."""
+    count = 0
+    for block in blocks:
+        if block['type'] != 'illustration' or block['asset'] is None:
+            continue
+        relative = asset_path(block['asset'])
+        path = root / relative
+        for parent in [path, *path.parents]:
+            require(not parent.is_symlink(), 'symlink media forbidden')
+            if parent == root:
+                break
+        require(path.is_file() and stat.S_ISREG(path.stat().st_mode), 'missing media')
+        require(0 < path.stat().st_size <= 8 * 1024 * 1024, 'media byte limit')
+        with path.open('rb') as handle:
+            data = handle.read(8 * 1024 * 1024 + 1)
+        require(len(data) <= 8 * 1024 * 1024, 'media byte limit')
+        record_path = path.with_suffix('.provenance.json')
+        require(not record_path.is_symlink() and record_path.is_file() and record_path.stat().st_size <= 131072, 'missing media provenance')
+        record = json.loads(record_path.read_text(encoding='utf-8'), object_pairs_hook=unique_json)
+        require(record.get('format') == 1 and record.get('asset') == str(relative), 'media identity mismatch')
+        require(record.get('byteCount') == len(data) and record.get('sha256') == hashlib.sha256(data).hexdigest(), 'media digest mismatch')
+        require(data[:8] == b'\x89PNG\r\n\x1a\n' and data[12:16] == b'IHDR' and len(data) >= 33, 'preview requires PNG header')
+        width, height = struct.unpack('>II', data[16:24])
+        require(0 < width <= 4096 and 0 < height <= 4096 and width * height <= 16000000, 'media pixel limit')
+        require((record.get('width'), record.get('height')) == (width, height), 'media dimensions mismatch')
+        prompt = record.get('prompt', '')
+        require(isinstance(prompt, str) and re.fullmatch(r'docs/media/[a-z0-9-]+-prompt\.txt', prompt), 'invalid prompt path')
+        require((root / prompt).is_file() and not (root / prompt).is_symlink(), 'missing original prompt')
+        require(text(record.get('origin')) and text(record.get('distributionScope')) and record.get('editorialStatus', '').startswith('draft;'), 'missing media origin or review boundary')
+        count += 1
+    return count
+
 def main():
     plan = json.loads((ROOT/'planning/curriculum-v1.json').read_text(encoding='utf-8'))
     categories, lessons = validate_plan(plan)
     planned = {x['id']:x for x in plan['lessons']}
-    samples = [parse_lesson(p.read_text(encoding='utf-8'))[0] for p in sorted((ROOT/'examples').glob('*.md'))]
+    parsed = [parse_lesson(p.read_text(encoding='utf-8')) for p in sorted((ROOT/'examples').glob('*.md'))]
+    samples = [metadata for metadata, _ in parsed]
+    media = sum(validate_media(ROOT, blocks) for _, blocks in parsed)
     unique_ids(samples)
     for sample in samples:
         require(sample['id'] in planned and sample['categoryId'] == planned[sample['id']]['categoryId'] and sample['targetLevel'] == planned[sample['id']]['targetLevel'], 'sample differs from plan')
     require(len(samples) == 3 and {x['presentation'] for x in samples} == {'dialogue','paged','illustrated'}, 'three template examples required')
-    print(json.dumps({'categories':categories,'plannedLessons':lessons,'formatDraftExamples':len(samples),'reviewedLessons':0,'publishedLessons':0,'appIntegrationVerified':False}))
+    print(json.dumps({'categories':categories,'plannedLessons':lessons,'formatDraftExamples':len(samples),'reviewedLessons':0,'publishedLessons':0,'localMediaPreflight':media,'appIntegrationVerified':False}))
 
 if __name__ == '__main__':
     main()

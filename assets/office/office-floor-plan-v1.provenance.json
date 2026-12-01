@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "asset": "assets/office/office-floor-plan-v1.png",
+  "sha256": "10ad3f656fff26be1a6f53d91e3959ae9be5fa10431d286075f7602a283fb735",
+  "byteCount": 2062837,
+  "width": 1254,
+  "height": 1254,
+  "createdDate": "2026-12-02",
+  "method": "built-in image_gen generation",
+  "prompt": "docs/media/office-floor-plan-v1-prompt.txt",
+  "origin": "AI-generated original illustration; no reference image or third-party media supplied",
+  "layoutCheck": "Visually inspected: entrance at bottom, reception on left, meeting room on right, kitchen behind meeting room; four labels match lesson text.",
+  "editorialStatus": "draft; independent English teaching review pending",
+  "distributionScope": "Authorized original material for the official EnglishLearningStudio course repository; no general redistribution license selected."
+}

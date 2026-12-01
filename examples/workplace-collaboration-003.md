@@ -1,13 +1,13 @@
 # 认识办公地点
 
-> 原创格式样课，待教学审核；当前 App 尚未接入此课程包协议。
+> 原创插画样课修订2，附AI生成的原创办公室插画；教学审校与正式发布仍未完成。
 
 ```els-meta
 {
   "schemaVersion": 1,
   "minRendererVersion": 1,
   "id": "workplace-collaboration-003",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "workplace-collaboration",
   "title": "认识办公地点",
   "titleEnglish": "Finding your way around the office",
@@ -33,9 +33,8 @@
   "type": "illustration",
   "page": 1,
   "required": true,
-  "asset": null,
-  "alt": "从入口看，左边是前台，右边是会议室，厨房在会议室后面。",
-  "brief": "待制作原创办公室平面插画，标注 Entrance、Reception、Meeting room、Kitchen；不含公司商标。草稿不作为可发布插画验收。"
+  "asset": "assets/office/office-floor-plan-v1.png",
+  "alt": "从入口看，左边是前台，右边是会议室，厨房在会议室后面。"
 }
 ```
 
