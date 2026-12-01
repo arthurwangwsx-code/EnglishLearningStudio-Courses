@@ -29,7 +29,7 @@ class ContractTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'editorial review'):
             v.parse_lesson(self.source(),for_release=True)
     def test_images_stay_in_package(self):
-        for value in ['../x.png','/assets/x.png','assets/../../x.png','https://example.com/x.png','assets/x.svg','assets\\x.png']:
+        for value in ['../x.png','/assets/x.png','assets/../../x.png','https://example.com/x.png','assets/x.svg','assets\\x.png','assets/%2e%2e/x.png','assets//x.png','assets/./x.png','assets/x.png?track=1']:
             with self.subTest(path=value), self.assertRaises(ValueError):v.asset_path(value)
         self.assertEqual(str(v.asset_path('assets/office/map.png')),'assets/office/map.png')
     def test_missing_art_cannot_release(self):
@@ -38,6 +38,9 @@ class ContractTests(unittest.TestCase):
     def test_duplicate_json_keys_rejected(self):
         with self.assertRaisesRegex(ValueError,'duplicate JSON key'):
             v.parse_lesson(self.source().replace('"revision": 1','"revision": 1, "revision": 2'))
+    def test_reviewed_label_requires_review_and_rights_even_before_release(self):
+        with self.assertRaisesRegex(ValueError,'editorial review'):
+            v.parse_lesson(self.source().replace('"status": "draft"','"status": "reviewed"'))
     def test_missing_lesson_does_not_meet_400_goal(self):
         plan=json.loads((ROOT/'planning/curriculum-v1.json').read_text(encoding='utf-8'));plan['lessons'].pop()
         with self.assertRaisesRegex(ValueError,'20 planned lessons'):v.validate_plan(plan)

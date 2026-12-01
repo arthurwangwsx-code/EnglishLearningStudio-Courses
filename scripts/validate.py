@@ -37,9 +37,9 @@ def unique_ids(rows):
     return set(ids)
 
 def asset_path(value):
-    require(text(value) and '\\' not in value, 'invalid asset path')
+    require(text(value) and not any(c in value for c in ['\\', '%', ':', '?', '#']), 'invalid asset path')
     p = PurePosixPath(value)
-    require(not p.is_absolute() and '..' not in p.parts and p.parts[0] == 'assets', 'asset outside package')
+    require(not p.is_absolute() and '..' not in p.parts and p.parts[0] == 'assets' and all(part not in {'', '.', '..'} for part in value.split('/')), 'asset outside package')
     require(p.suffix.lower() in {'.png', '.jpg', '.jpeg', '.webp'}, 'unsupported image format')
     return p
 
@@ -61,6 +61,8 @@ def parse_lesson(source, for_release=False):
     require(m['presentation'] in {'dialogue','paged','illustrated'}, 'unknown presentation')
     require(m['status'] in {'draft','reviewed'}, 'unknown editorial state')
     require(m['rights'] in {'original','licensed'}, 'rights declaration required')
+    if m['status'] == 'reviewed':
+        require(text(m.get('reviewedBy')) and text(m.get('license')) and m['license'] != 'NOASSERTION', 'editorial review and license required')
     for key in ['title','titleEnglish']:
         require(text(m[key]), 'missing title')
     for key in ['objectives','skills']:
