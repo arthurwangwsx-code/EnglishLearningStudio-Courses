@@ -15,6 +15,8 @@ A future manifest includes repository numeric ID, content/schema version, minimu
 
 The native verifier contract is now specified in [SIGNED_MANIFEST.md](SIGNED_MANIFEST.md), including exact signed bytes, renderer2 declarations and scoped sequence checks. Production keys, payload validation and App installation/rollback remain unqualified; this does not enable a stable channel.
 
+An unsigned deterministic payload can now be prepared with [build_package.py and the ZIP profile](PACKAGES.md). Building does not sign, publish or activate a release; draft examples remain ineligible.
+
 ## Client transaction
 
 `check metadata → compatibility/trust/space check → user downloads chosen units → staging → bounded decode + all references/hashes validated → create immutable installed revision → atomic active-version switch`.

@@ -44,6 +44,8 @@ Capabilities introduced in renderer1: `course.text.v1`, `course.dialogue.v1`, `c
 
 `contentVersion` is three decimal components, 1–4 digits each. `sequence` is a positive integer. Lesson IDs are unique; lesson paths are exactly `lessons/<id>.md`, each 1 byte–1 MiB with exact SHA-256 and a positive revision. Assets are checked relative image paths with exact hash, byte count, media type and license; each is at most 8 MiB. Paths are checked for case/Unicode aliases. Compressed package limit is 100 MiB, declared unpacked limit is 256 MiB, and declared content must fit that limit. These are declaration admission limits; bounded download, archive traversal/symlink rejection, actual decoding, rights review and atomic activation are additional installation gates.
 
+The payload layout and unsigned build command are specified in [PACKAGES.md](PACKAGES.md). The App's staged-content validator must still check exact bytes and native media/content contracts before installation.
+
 ## Replay, rollback and publication
 
 The future installer persists the highest authenticated sequence and manifest digest per repository/channel. Lower remote sequences fail; equal sequence plus different manifest bytes fails; identical sequence and digest permits a retry. Explicit local rollback selects a previously verified immutable package without lowering this remote checkpoint or restoring an old learning database. Changing outer envelope whitespace or resigning identical manifest bytes is not a new content version.
