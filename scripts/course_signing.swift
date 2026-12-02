@@ -170,7 +170,7 @@ private func envelope(_ bytes: Data, record: StoredKey, identity: Identity) thro
         "signatureBase64": signature.base64EncodedString()]
     return try JSONSerialization.data(withJSONObject: fields, options: [.sortedKeys]) + Data([10])
 }
-private func readManifest(_ path: String) throws -> Data {
+private func readManifest(_ path: String, channel: String) throws -> Data {
     let location = URL(fileURLWithPath: path).standardizedFileURL
     guard location.deletingLastPathComponent().resolvingSymlinksInPath() == location.deletingLastPathComponent() else { throw SigningFailure.input }
     let descriptor = open(path, O_RDONLY | O_NOFOLLOW | O_NONBLOCK | O_CLOEXEC)
@@ -199,6 +199,9 @@ private func readManifest(_ path: String) throws -> Data {
     if header.formatVersion == 2 {
         guard let capabilities = header.requiredCapabilities, (1...32).contains(capabilities.count),
               Set(capabilities).count == capabilities.count else { throw SigningFailure.input }
+        if capabilities.contains("course.pilot-draft.v1") {
+            guard channel == "pilot", header.minRendererVersion >= 2 else { throw SigningFailure.input }
+        }
     }
     return bytes
 }
@@ -257,7 +260,7 @@ do {
         else { guard let saved = try store.load(identity) else { throw SigningFailure.storage }; record = saved }
         var info = try publicInfo(record, identity: identity)
         if command == "sign" {
-            let bytes = try readManifest(options["--manifest"]!), signed = try envelope(bytes, record: record, identity: identity)
+            let bytes = try readManifest(options["--manifest"]!, channel: identity.channel), signed = try envelope(bytes, record: record, identity: identity)
             try writeNew(signed, path: options["--output"]!)
             info["state"] = "signed-not-published"; info["manifestSHA256"] = hash(bytes); info["envelopeSHA256"] = hash(signed)
         } else { info["state"] = "key-available-not-published" }

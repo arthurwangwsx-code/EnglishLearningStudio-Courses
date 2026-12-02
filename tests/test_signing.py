@@ -22,7 +22,7 @@ class SigningWorkflowTests(unittest.TestCase):
     public = bytes(range(32))
     fingerprint = hashlib.sha256(public).hexdigest()
 
-    def invoke(self, folder, action=None, reviewed=True, fingerprint=None, channel='pilot', key_id='qa-workflow'):
+    def invoke(self, folder, action=None, reviewed=True, fingerprint=None, channel='pilot', key_id='qa-workflow', allow_drafts=False):
         source = test_package.PackageTests().source(folder, reviewed=reviewed)
         signer = Path(folder).resolve()/'fake-signer'; signer.write_bytes(b'not executed: subprocess is mocked')
         signer.chmod(0o700)
@@ -47,7 +47,7 @@ class SigningWorkflowTests(unittest.TestCase):
             return types.SimpleNamespace(returncode=0, stdout=json.dumps(info).encode(), stderr=b'')
         with patch.object(signing.subprocess, 'run', side_effect=run) as calls:
             result = signing.build_and_sign(source, output, '0.2.0', 8, signer, source.parent/'private',
-                                            key_id, channel, fingerprint or self.fingerprint)
+                                            key_id, channel, fingerprint or self.fingerprint, allow_drafts=allow_drafts)
         return result, output, calls
 
     def test_reviewed_workflow_checks_exact_artifacts_but_never_claims_publication(self):
@@ -66,6 +66,20 @@ class SigningWorkflowTests(unittest.TestCase):
                     self.invoke(folder, reviewed=False)
                 calls.assert_not_called()
             self.assertFalse((Path(folder)/'output').exists())
+
+    def test_explicit_pilot_signs_a_draft_without_pretending_it_was_reviewed(self):
+        with tempfile.TemporaryDirectory() as folder:
+            result, output, calls = self.invoke(folder, reviewed=False, allow_drafts=True)
+            manifest = json.loads((output/'manifest.json').read_text())
+            self.assertIn('course.pilot-draft.v1', manifest['requiredCapabilities'])
+            self.assertEqual(result['channel'], 'pilot'); self.assertFalse(result['editorialReviewPerformedByTool'])
+
+    def test_stable_draft_flag_never_reaches_signer(self):
+        with tempfile.TemporaryDirectory() as folder:
+            with patch.object(signing, 'run_signer') as calls:
+                with self.assertRaisesRegex(ValueError, 'explicit pilot'):
+                    self.invoke(folder, reviewed=False, channel='stable', allow_drafts=True)
+                calls.assert_not_called()
 
     def test_wrong_public_fingerprint_leaves_unsigned_artifacts_and_no_seal(self):
         with tempfile.TemporaryDirectory() as folder:

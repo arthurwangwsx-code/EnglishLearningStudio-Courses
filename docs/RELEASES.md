@@ -15,9 +15,9 @@ A future manifest includes repository numeric ID, content/schema version, minimu
 
 The native verifier contract is specified in [SIGNED_MANIFEST.md](SIGNED_MANIFEST.md), including exact signed bytes, renderer2 declarations and scoped sequence checks. Personal TestFlight1.0(21) includes the qualified local package/Store installation and rollback engine; official trust/downloads and real remote recovery are not enabled. These local checks do not enable a stable channel.
 
-An unsigned deterministic payload can now be prepared with [build_package.py and the ZIP profile](PACKAGES.md). Building does not sign, publish or activate a release; draft examples remain ineligible.
+An unsigned deterministic payload can now be prepared with [build_package.py and the ZIP profile](PACKAGES.md). Building does not sign, publish or activate a release. Draft examples are ineligible for the default/stable path; explicit pilot draft preparation preserves their actual status and requires the new `course.pilot-draft.v1` capability. This is not supported by TestFlight1.0(21) and does not open a channel.
 
-The [local signing tool](SIGNING.md) reuses the owner's Git-ignored private-key file. Its public identity record does not remotely configure App trust. The combined `sign_package.py` entry still requires reviewed source and explicit public fingerprint, and emits only signed-not-published artifacts. Ordinary project signing no longer waits for a keychain/recovery-location confirmation. Publication still needs its own issued-version/sequence ledger, channel pointer and client qualification.
+The [local signing tool](SIGNING.md) reuses the owner's Git-ignored private-key file. Its public identity record does not remotely configure App trust. The combined `sign_package.py` entry requires an explicit public fingerprint and reviewed source by default, with a separate explicit pilot-only draft option. It emits only signed-not-published artifacts. Ordinary project signing no longer waits for a keychain/recovery-location confirmation. Publication still needs its own issued-version/sequence ledger, channel pointer and client qualification.
 
 The [foreground download contract](DOWNLOADS.md) defines fixed official locations, redirect/response limits and cancellation. Its staged result is not an active installation, and production channels remain unprovisioned.
 

@@ -66,7 +66,7 @@ def run_signer(signer, command, directory, key_id, channel, extra=()):
 
 
 def build_and_sign(source, output, version, sequence, signer, key_directory, key_id, channel,
-                   expected_public_key_sha256, media_licenses=None):
+                   expected_public_key_sha256, media_licenses=None, *, allow_drafts=False):
     require(channel in {'pilot', 'stable'} and isinstance(key_id, str)
             and re.fullmatch(r'[a-z][a-z0-9-]{0,95}', key_id, re.ASCII), 'invalid signing scope')
     require(isinstance(expected_public_key_sha256, str)
@@ -75,7 +75,8 @@ def build_and_sign(source, output, version, sequence, signer, key_directory, key
     require(signer.is_file() and not signer.is_symlink() and signer == signer.resolve(), 'canonical native signer required')
     # Existing package gates perform source, editorial declaration and rights
     # checks. Ineligible drafts never reach any key operation.
-    declaration = build_package.build(source, output, version, sequence, media_licenses)
+    declaration = build_package.build(source, output, version, sequence, media_licenses,
+                                      channel=channel, allow_drafts=allow_drafts)
     output = Path(output).absolute()
     manifest = build_package.read_regular(output, 'manifest.json', 2 * 1048576)
     before = run_signer(signer, 'public', key_directory, key_id, channel)
@@ -116,12 +117,13 @@ def main():
         parser.add_argument('--'+name, required=True)
     parser.add_argument('--sequence', required=True, type=int)
     parser.add_argument('--media-licenses', type=Path)
+    parser.add_argument('--allow-drafts', action='store_true')
     args = parser.parse_args()
     try:
         licenses = strict_json(args.media_licenses.read_bytes()) if args.media_licenses else None
         result = build_and_sign(args.source, args.output, args.content_version, args.sequence,
                                 args.signer, args.key_directory, args.key_id, args.channel,
-                                args.expected_public_key_sha256, licenses)
+                                args.expected_public_key_sha256, licenses, allow_drafts=args.allow_drafts)
         print(json.dumps(result, sort_keys=True))
     except (ValueError, OSError):
         raise SystemExit('Package/signing not confirmed. Preserve existing artifacts; nothing was published.') from None

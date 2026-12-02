@@ -96,6 +96,17 @@ class NativeSigningChecks(unittest.TestCase):
         self.assertNotEqual(self.call('public', key_id='not-present').returncode, 0)
         self.assertEqual(len(list(self.keys.iterdir())), 1)
 
+    def test_preview_capability_can_only_be_signed_for_pilot_with_renderer2(self):
+        row = json.loads(self.raw_manifest); row['requiredCapabilities'].append('course.pilot-draft.v1')
+        self.manifest.write_text(json.dumps(row))
+        self.assertEqual(self.sign().returncode, 0)
+        self.output.unlink()
+        stable = self.call('create', channel='stable'); self.assertEqual(stable.returncode, 0)
+        result = self.call('sign', channel='stable', extra=['--manifest', self.manifest, '--output', self.output])
+        self.assertNotEqual(result.returncode, 0); self.assertFalse(self.output.exists())
+        row['minRendererVersion'] = 1; self.manifest.write_text(json.dumps(row))
+        self.assertNotEqual(self.sign().returncode, 0); self.assertFalse(self.output.exists())
+
     def test_private_file_input_is_not_encoded_into_a_public_envelope(self):
         result = self.sign(manifest=self.key_file)
         self.assertNotEqual(result.returncode, 0); self.assertFalse(self.output.exists())

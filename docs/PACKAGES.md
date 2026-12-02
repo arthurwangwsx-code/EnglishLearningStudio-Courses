@@ -1,6 +1,6 @@
 # Building immutable unsigned course packages
 
-The build command creates an unsigned ZIP payload and its exact format2 manifest. It does not sign, create a GitHub release, configure a key, upload files or activate content in an App. Only explicitly prepared original/licensed material with reviewed metadata is eligible; structural validation does not perform human editorial review. The repository still has 400 planned titles, 4 draft examples and zero reviewed/published courses.
+The build command creates an unsigned ZIP payload and its exact format2 manifest. It does not sign, create a GitHub release, configure a key, upload files or activate content in an App. The default and stable path requires explicitly prepared original/licensed material with reviewed metadata; structural validation does not perform human editorial review. The repository still has 400 planned titles, 4 draft examples and zero reviewed/published courses.
 
 Prepare a canonical directory with `lessons/<stable-id>.md` and the image files referenced under `assets/`. Keep private learner data, App source, recordings and credentials outside it. Every included lesson needs its real review/rights metadata. Use a separate, explicit JSON map of image path to license when illustrations are included. No automatic draft-to-reviewed conversion exists.
 
@@ -9,6 +9,12 @@ python3 -B scripts/build_package.py --source /absolute/prepared-content --output
 ```
 
 The output directory must not exist. The command claims a new private directory exclusively; it never replaces an existing version. It emits `courses.zip` and `manifest.json`, reports `unsigned-not-published`, and does not alter the source. Signing must cover the unchanged manifest bytes according to [SIGNED_MANIFEST.md](SIGNED_MANIFEST.md). A successful build is not permission to publish or proof of teaching quality.
+
+## Explicit pilot draft preparation
+
+For a personal preview only, append both `--channel pilot --allow-drafts`. This preserves each source file's real `draft` status and original bytes, and adds the required format2 capability `course.pilot-draft.v1` with minimum renderer2 when any included lesson is a draft. It never inserts a reviewer or changes a draft into reviewed content. Stable plus `--allow-drafts`, or a draft without the explicit option, fails before output is created.
+
+Original/licensed rights, complete activities, actual referenced images, explicit image licenses and the existing path/size/hash checks still apply. A draft illustration brief without its final asset is ineligible. The existing TestFlight1.0(21) does not know this capability and refuses the package; a supporting authenticated-pilot client is still required. This publisher preparation does not enable an App preview or a remote channel.
 
 ## ZIP profile and native admission
 

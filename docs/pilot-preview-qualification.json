@@ -1,0 +1,26 @@
+{
+  "format": "els-pilot-preview-producer-qualification-v1",
+  "sourceBaseCommit": "079937bfc132b05fd1ba0e38e7d62a760840812c",
+  "sourceSHA256": {
+    "scripts/build_package.py": "6a7ff1b0ba0c78642e20aa5f6e447bc87ce820f9d50058d6e05b2f7eba4c018d",
+    "scripts/sign_package.py": "b8677eb20dfe890654d977c6183f6e3cb4972dfb76396493a67beef56d7cc154",
+    "scripts/course_signing.swift": "c0d5327aff6371ce631220343c505f49557ad49f1c8d9e14aed4f5d9c3df3366",
+    "scripts/validate.py": "7e033e6a2f3be0451f9c15985d61b1826a6b1714f180df583340792050ef5a9b",
+    "tests/test_pilot_preview.py": "4c0e6291081804567532b4d3e3339ce7cd9420b7f79d24d8dbc4ca54d8ba3f10",
+    "tests/test_signing.py": "9e76b5fdafe1416fdccbe19e79e5a75b33f9f97c9227ff00c0c1d2d330595573",
+    "tests/native_signing_checks.py": "77056d9fc6f7479a681bd6e35d1f510a3fa95df6931dfb7193187d65b1fb513f"
+  },
+  "pythonPassed": 42,
+  "nativePassed": 17,
+  "productionIdentityTouched": false,
+  "appPreviewEnabled": false,
+  "channelPublished": false,
+  "gate": "run-af84f7c427354ca7a84f749a79f38dc6",
+  "nativeToolSHA256": "656e607814b440f23967e17c91bd630ace1363469639889c76ddeedca5581640",
+  "editorialReviewPerformed": false,
+  "plannedLessons": 400,
+  "draftExamples": 4,
+  "reviewedLessons": 0,
+  "publishedLessons": 0,
+  "oldClientCompatibility": "TestFlight1.0(21) refuses the new required capability; supporting App pending"
+}

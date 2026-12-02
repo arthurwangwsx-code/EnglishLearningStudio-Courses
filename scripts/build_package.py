@@ -55,7 +55,9 @@ def read_regular(root, name, limit):
         finally: os.close(file)
     finally: os.close(fd)
 
-def build(root, output, content_version, sequence, media_licenses=None):
+def build(root, output, content_version, sequence, media_licenses=None, *, channel='stable', allow_drafts=False):
+    require(channel in {'stable', 'pilot'} and type(allow_drafts) is bool, 'invalid package channel or draft option')
+    require(not allow_drafts or channel == 'pilot', 'draft preview requires explicit pilot channel')
     root, output = Path(root).absolute(), Path(output).absolute()
     require(root.is_dir() and root == root.resolve(), 'input root must be a real canonical directory')
     require(not output.exists() and not output.is_symlink(), 'output is immutable and must not exist')
@@ -71,7 +73,13 @@ def build(root, output, content_version, sequence, media_licenses=None):
     for path in paths:
         name = 'lessons/' + path.name
         data = read_regular(root, name, 1048576)
-        meta, blocks = parse_lesson(data.decode('utf-8'), for_release=True)
+        meta, blocks = parse_lesson(data.decode('utf-8'), for_release=not allow_drafts)
+        if meta['status'] == 'draft':
+            require(allow_drafts and channel == 'pilot', 'draft preview requires explicit pilot channel')
+            require(meta['rights'] == 'original' or (isinstance(meta.get('license'), str)
+                    and meta['license'].strip() and meta['license'] != 'NOASSERTION'), 'licensed draft requires explicit rights')
+            capabilities.add('course.pilot-draft.v1')
+            renderer = max(renderer, 2)
         require(path.name == meta['id'] + '.md', 'lesson filename must match stable ID')
         files[name] = data
         renderer = max(renderer, meta['minRendererVersion'])
@@ -126,9 +134,11 @@ def main():
     parser.add_argument('--source',required=True,type=Path);parser.add_argument('--output',required=True,type=Path)
     parser.add_argument('--content-version',required=True);parser.add_argument('--sequence',required=True,type=int)
     parser.add_argument('--media-licenses',type=Path)
+    parser.add_argument('--channel', choices=['stable', 'pilot'], default='stable')
+    parser.add_argument('--allow-drafts', action='store_true')
     args=parser.parse_args()
     licenses=json.loads(args.media_licenses.read_text()) if args.media_licenses else None
-    result=build(args.source,args.output,args.content_version,args.sequence,licenses)
+    result=build(args.source,args.output,args.content_version,args.sequence,licenses,channel=args.channel,allow_drafts=args.allow_drafts)
     print(json.dumps({'state':'unsigned-not-published','lessons':len(result['lessons']),'assets':len(result['assets']),
                       'packageSHA256':result['packageSHA256'],'output':str(args.output)}))
 if __name__ == '__main__': main()
