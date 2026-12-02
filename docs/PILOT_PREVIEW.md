@@ -1,0 +1,20 @@
+# Four-lesson personal pilot preview
+
+This preview lets the project owner test the existing native course renderers and independent content updates. It contains the four original draft examples, not the 400 planned lessons or a reviewed curriculum. No independent teaching review is claimed.
+
+| Stable lesson ID | Preview | Native presentation |
+|---|---|---|
+| food-dining-002 | Ordering a drink and a snack | Dialogue |
+| grammar-patterns-001 | Introducing yourself with be | Paged grammar |
+| workplace-collaboration-003 | Finding your way around the office | Illustrated interaction |
+| email-messaging-008 | Agreeing a reply deadline | Paged reading and writing |
+
+Preparation copies only these lesson bytes and the one explicitly referenced office illustration into a temporary package source. It never packages this checkout, App source, keys, learner data or recordings. The manifest retains the real lesson IDs, revisions and `draft` status, declares `course.pilot-draft.v1`, and requires renderer2. Stable preparation rejects these drafts. TestFlight1.0(21) cannot consume this preview capability; a supporting App build is required.
+
+The project owner has authorized original course content and media to be distributed through the official EnglishLearningStudio course repository for the owner's personal pilot. This includes downloading, caching and displaying the draft lessons and office illustration in the App. No general open-content or third-party redistribution license is selected. The illustration was generated without third-party reference media; its exact bytes and generation record are in [the provenance record](../assets/office/office-floor-plan-v1.provenance.json). The explicit package media declaration is [pilot-media-licenses.json](../publisher/pilot-media-licenses.json). These distribution facts do not constitute teaching approval or identify a legal publisher.
+
+Version A is planned as0.1.0/pilot sequence2, using the four source examples unchanged. Version B must be a separate immutable source commit and release, with a real lesson improvement and increased lesson revision. Preserve A's source, original ZIP, manifest and envelope. Prepare A/B through the [issuance journal](ISSUANCE.md); do not reserve a sequence until the exact artifact bytes and source commit are fixed. Draft versions of the same four IDs count as four drafts, not eight completed lessons.
+
+Online acceptance remains separate: anonymous HTTPS to the fixed official source, original signature verification, A→B→repeat B→local rollback A in one App build, and preserved learner facts/media across process restart and interruption. Neither a local package nor a GitHub release establishes this acceptance. Keep stable closed and report actual TestFlight upload/processing/distribution independently.
+
+Feedback: arthur.wang.wsx@gmail.com.

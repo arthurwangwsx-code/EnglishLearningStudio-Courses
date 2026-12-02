@@ -18,6 +18,7 @@
 - [版本、审核和发布流程](docs/RELEASES.md)
 - [签名与私钥文件复用](docs/SIGNING.md)
 - [不可变签发台账与原签名恢复](docs/ISSUANCE.md)
+- [四课本人试学范围与素材声明](docs/PILOT_PREVIEW.md)
 - [课程草稿样例](examples/)
 - [办公室插画与来源记录](assets/office/) / [原始生成提示词](docs/media/office-floor-plan-v1-prompt.txt)
 - [保留的修订1格式夹具](fixtures/legacy/workplace-collaboration-003-v1.md)：缺图负例和历史兼容，不属于额外课程。
