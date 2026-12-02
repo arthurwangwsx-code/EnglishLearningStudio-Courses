@@ -1,6 +1,6 @@
 # Content version and update lifecycle — proposed
 
-No stable content releases currently exist. The 400 planned titles are not catalog entries available for installation. The three examples are drafts. This document specifies the future pipeline, not a working App updater.
+No stable content releases currently exist. The 400 planned titles are not catalog entries available for installation. The four examples are drafts, including the renderer2 reading/writing pilot. This document specifies the future pipeline, not a working App updater.
 
 ## Independent version axes
 

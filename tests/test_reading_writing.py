@@ -9,6 +9,19 @@ spec.loader.exec_module(contract)
 
 
 class ReadingWritingContractTests(unittest.TestCase):
+    def test_planned_email_pilot_has_real_tasks_but_is_not_a_release(self):
+        source = (ROOT / 'examples/email-messaging-008.md').read_text()
+        meta, blocks = contract.parse_lesson(source)
+        self.assertEqual((meta['id'], meta['categoryId'], meta['targetLevel']), ('email-messaging-008', 'email-messaging', 'A2'))
+        reading = next(b for b in blocks if b['id'] == 'reply-day')
+        writing = next(b for b in blocks if b['id'] == 'write-reply')
+        self.assertEqual(reading['skill'], 'reading')
+        self.assertEqual(reading['correctChoiceId'], 'wednesday')
+        self.assertEqual(writing['referenceActivityIds'], ['notice', 'deadline-language'])
+        self.assertIn('Room B', writing['referenceAnswer'])
+        with self.assertRaises(ValueError):
+            contract.parse_lesson(source, for_release=True)
+
     def source(self):
         return (ROOT / 'tests/fixtures/reading-writing-v2.md').read_text()
 

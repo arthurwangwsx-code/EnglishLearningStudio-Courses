@@ -181,7 +181,7 @@ def main():
     unique_ids(samples)
     for sample in samples:
         require(sample['id'] in planned and sample['categoryId'] == planned[sample['id']]['categoryId'] and sample['targetLevel'] == planned[sample['id']]['targetLevel'], 'sample differs from plan')
-    require(len(samples) == 3 and {x['presentation'] for x in samples} == {'dialogue','paged','illustrated'}, 'three template examples required')
+    require(len(samples) >= 3 and {x['presentation'] for x in samples} == {'dialogue','paged','illustrated'}, 'examples must cover all three presentations')
     print(json.dumps({'categories':categories,'plannedLessons':lessons,'formatDraftExamples':len(samples),'reviewedLessons':0,'publishedLessons':0,'localMediaPreflight':media,'appIntegrationVerified':False}))
 
 if __name__ == '__main__':
