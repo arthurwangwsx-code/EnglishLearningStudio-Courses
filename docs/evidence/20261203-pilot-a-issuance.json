@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "d4ef80244cb50aeba79cf44074e7d63dbbbfc53d",
+  "inputs": {
+    "examples/food-dining-002.md": "6d48589e59eb1f7d7871cea361d03d2285cb5839ab040411f69c4d125c9acebc",
+    "examples/grammar-patterns-001.md": "e0417a0c17a3feed25fcda5a824f0342dd5d4edb06f4f36d6003c12749d911f9",
+    "examples/workplace-collaboration-003.md": "5f0a11e2b59e6ff7798f8f7eaf85165e364e901cf0daad1e248ac6367c5bb6a9",
+    "examples/email-messaging-008.md": "7e3229b7fce40e66494b03b811ac8542dc1ceb3385748bee20073114efc709f6",
+    "assets/office/office-floor-plan-v1.png": "10ad3f656fff26be1a6f53d91e3959ae9be5fa10431d286075f7602a283fb735",
+    "publisher/pilot-media-licenses.json": "597b594206d3d93948d385f77d223206b76889bab1e4c7166271c241a323e2d5"
+  },
+  "receipt": {
+    "state": "issued-not-published",
+    "formatVersion": 1,
+    "intentSHA256": "0256435246fb9042cd213b7fc9cee134ba3b8a7245dd7e2ef84fbd44d660112c",
+    "manifestSHA256": "7484a36feae868ce2cd101518ec9230036473eb99dadbc47d688aeda40ccfff5",
+    "envelopeSHA256": "22ac09f67e698a965f8988077e4f4af99c4fd2808cbf9e4497fc2d9e5c44860b",
+    "packageSHA256": "e0064f3f4a57f8132026b98af6b2403bc831363ad901fdad848309cc975cf9d6",
+    "channel": "pilot",
+    "sequence": 2,
+    "contentVersion": "0.1.0"
+  },
+  "gate": "run-9f150b3ff22546f28230a48f03c451f0",
+  "draftLessons": 4,
+  "reviewedLessons": 0,
+  "publishedTeachingLessons": 0,
+  "originalEnvelopeReusedOnRetry": true,
+  "releaseCreated": false,
+  "channelOpened": false
+}
