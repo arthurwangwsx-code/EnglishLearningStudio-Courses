@@ -11,6 +11,8 @@
 - 提供[本机忽略文件签名工具](docs/SIGNING.md)。私钥留在工程Git忽略目录，公钥记录位于`publisher/public-keys/`；工具不自动发Release、改渠道或授权App信任。已有身份后续直接复用，不重复索要存储权限。
 - 打包与签名工具现可显式准备pilot草稿预览，保留真实draft并声明`course.pilot-draft.v1`；默认／stable仍拒绝草稿，缺图或资源授权不通过。60项Python流程与20项原生签名检查通过，追加真实原生签发／原封套重试／序号冲突检查，App预览与线上渠道尚未开放；已有TestFlight21会拒绝该新能力。见[打包说明](docs/PACKAGES.md)。
 
+- 已公开两份本人试学预发布包：[A0.1.0](https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.0)／[B0.1.1](https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.1)。仍是同四份draft，邮件修订1→2，其余三课／插画原字节不变；四项发布资产均已下载回读匹配原件。App线上渠道尚未开放，不能把资产回读当作实际客户端更新验收。
+
 ## 导航
 
 - [完整400课蓝图](planning/CURRICULUM.md) / [机器可读规划](planning/curriculum-v1.json)

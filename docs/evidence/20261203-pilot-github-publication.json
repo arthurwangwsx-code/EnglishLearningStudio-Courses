@@ -1,0 +1,55 @@
+{
+  "releases": [
+    {
+      "repositoryID": 1479453367,
+      "releaseID": 466671314,
+      "tag": "courses-v0.1.0",
+      "url": "https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.0",
+      "sourceCommit": "d4ef80244cb50aeba79cf44074e7d63dbbbfc53d",
+      "publisherCommit": "516c3c75a931846b03f6b3ebc599fe8643c352d4",
+      "sequence": 2,
+      "prerelease": true,
+      "serverImmutable": false,
+      "assetSHA256": {
+        "courses.zip": "e0064f3f4a57f8132026b98af6b2403bc831363ad901fdad848309cc975cf9d6",
+        "manifest.json": "7484a36feae868ce2cd101518ec9230036473eb99dadbc47d688aeda40ccfff5",
+        "envelope.json": "22ac09f67e698a965f8988077e4f4af99c4fd2808cbf9e4497fc2d9e5c44860b",
+        "SHA256SUMS.txt": "8ebba70a9b0bf8e29e9680e98a4950108ea07d5f366e6d536f18e95f58cca974"
+      },
+      "allRemoteBytesMatchOriginals": true,
+      "independentPublicSignatureVerified": true,
+      "privateKeysUsed": false,
+      "appTLSVerified": false,
+      "channelOpened": false,
+      "gate": "run-be974dd58bcb405aa13cecc2e4deb985"
+    },
+    {
+      "repositoryID": 1479453367,
+      "releaseID": 466671476,
+      "tag": "courses-v0.1.1",
+      "url": "https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.1",
+      "sourceCommit": "44198d2795222a009f11c1ca6f06baceb700a858",
+      "publisherCommit": "516c3c75a931846b03f6b3ebc599fe8643c352d4",
+      "sequence": 3,
+      "prerelease": true,
+      "serverImmutable": false,
+      "assetSHA256": {
+        "courses.zip": "c2cb040235eaae158c75a79c57cc476fa89883d7228ba9bccd381c1d83ceb303",
+        "manifest.json": "948305d12f457cba1e835be4b479b06fb38a2af7576b236ea4ec9a2bb091b1c4",
+        "envelope.json": "36b2505646d49ff14310584a10dc9f9128244f6ed5873ff1750569b75acf1dbc",
+        "SHA256SUMS.txt": "db93f309a92b6949cb7abf3823ce9f4331116c65fb5012bc332de9c646eb4cd0"
+      },
+      "allRemoteBytesMatchOriginals": true,
+      "independentPublicSignatureVerified": true,
+      "privateKeysUsed": false,
+      "appTLSVerified": false,
+      "channelOpened": false,
+      "gate": "run-be974dd58bcb405aa13cecc2e4deb985"
+    }
+  ],
+  "courseDraftIDs": 4,
+  "reviewedTeachingLessons": 0,
+  "stableTeachingLessons": 0,
+  "officialChannelOpened": false,
+  "actualAppHTTPSVerified": false
+}
