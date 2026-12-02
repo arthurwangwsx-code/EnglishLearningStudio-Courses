@@ -1,0 +1,46 @@
+{
+  "scope": "Simulator engineering qualification of the fixed public pilot update client; not general App, teaching or physical-device acceptance",
+  "appConfiguration": "Debug21.13",
+  "workingFormat": 18,
+  "productionPilotTrust": true,
+  "qaTrustOverride": false,
+  "fixedAnonymousHTTPS": true,
+  "publicContentRepositoryID": 1479453367,
+  "publicChannelCommit": "7d2ce561558c2d58862916843a2118efb1a19b72",
+  "a": {
+    "version": "0.1.0",
+    "sequence": 2
+  },
+  "b": {
+    "version": "0.1.1",
+    "sequence": 3
+  },
+  "nativeUIPassed": 1,
+  "nativeUIFailed": 0,
+  "nativeUISkipped": 0,
+  "precommitSIGKILLKeptAByteIdentical": true,
+  "postcommitSIGKILLKeptB": true,
+  "repeatCheckDidNotAddFacts": true,
+  "rollbackAndRestartActiveAHighest3Receipts3": true,
+  "originalSyntheticFactsUnchanged": {
+    "personalCourseIdentitiesAndSources": 19,
+    "attempts": 19,
+    "privateWritingDrafts": 5,
+    "AACFilesByteIdentical": 9,
+    "favouritesSet": true
+  },
+  "officialCourseIdentitiesAdded": 4,
+  "allAudioIsSynthetic": true,
+  "physicalMicrophoneOpened": false,
+  "learnerBodiesOrMediaIncludedInThisReceipt": false,
+  "privateKeysIncluded": false,
+  "originalPublishedAssetsChanged": false,
+  "stableOpened": false,
+  "plannedLessons": 400,
+  "draftLessons": 4,
+  "humanReviewedLessons": 0,
+  "stableTeachingReleases": 0,
+  "physicalDeviceAcceptance": "NOT_RUN",
+  "teachingAcceptance": "NOT_RUN",
+  "testFlight22": "PREPARING; verify Apple separately"
+}
