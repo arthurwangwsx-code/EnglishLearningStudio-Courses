@@ -1,0 +1,20 @@
+{
+  "gate": "run-d3094f13d378485e9997ec5c46d2cf3a",
+  "versions": [
+    "0.1.0",
+    "0.1.1"
+  ],
+  "pilotSequences": [
+    2,
+    3
+  ],
+  "draftIDs": 4,
+  "archiveFiles": 5,
+  "changedFiles": [
+    "lessons/email-messaging-008.md"
+  ],
+  "otherThreeLessonsAndOriginalImageUnchanged": true,
+  "bothOriginalSealsVerifiedWithoutResigning": true,
+  "gitCopiesMatchOriginals": true,
+  "networkPublication": false
+}
