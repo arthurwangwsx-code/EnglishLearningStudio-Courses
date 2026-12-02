@@ -6,3 +6,5 @@ build/
 *.pem
 *.p8
 .local/course-signing/
+
+publisher/issued/.issuer.lock

@@ -1,0 +1,41 @@
+{
+  "sourceBaseCommit": "7e539b18180dafbaf544fb43760f66fa32effb14",
+  "gate": "run-9bfe6d6e35a145979aeae73fc6b0106c",
+  "inputs": {
+    "scripts/course_signing.swift": "bbc3ba004e0649f8038b9579e328f893fd7be852363ce277fed1d450595d031f",
+    "scripts/sign_package.py": "9834d162419b36d84c4594b725a2c42c89b3931af7f249ad4772c80280270475",
+    "scripts/issue_package.py": "23fa4b7a1ac6de1086dcfb11a25a393c47774a04e9048c9d3ef3bce6242af57e",
+    "tests/test_issuance.py": "09e9d22958a6b835393b247ce5c5b798e96009f58e55328db914aacd73e25d03",
+    "tests/native_signing_checks.py": "bac5833fcd811e2454b79a5b2511a961a0d39abfc1e807698f7197b410f50249",
+    ".github/workflows/validate.yml": "e2dca0f45bdfd2074dc07018be7a4da05d33d049e7a48d0646e90b8e45f49fe1"
+  },
+  "pythonTests": {
+    "total": 60,
+    "passed": 60,
+    "failed": 0,
+    "skipped": 0
+  },
+  "nativeSigning": {
+    "total": 20,
+    "run": 20,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "productionKeysTouched": false
+  },
+  "realIssuerIntegration": {
+    "issuedAndVerified": true,
+    "identicalRetryPreservedOriginalSeal": true,
+    "conflictingSequenceRefused": true,
+    "onlyDisposableQAIdentityUsed": true,
+    "networkPublication": false
+  },
+  "knownOfflineReservation": {
+    "channel": "pilot",
+    "sequence": 1,
+    "contentVersion": "0.0.1"
+  },
+  "productionPrivateKeysUsed": false,
+  "releaseCreated": false,
+  "channelOpened": false
+}

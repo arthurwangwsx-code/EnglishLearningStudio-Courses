@@ -205,6 +205,28 @@ private func readManifest(_ path: String, channel: String) throws -> Data {
     }
     return bytes
 }
+private func verifyEnvelope(_ path: String, manifest: Data, record: StoredKey, identity: Identity) throws -> Data {
+    let location = URL(fileURLWithPath: path).standardizedFileURL
+    guard location.deletingLastPathComponent().resolvingSymlinksInPath() == location.deletingLastPathComponent() else { throw SigningFailure.input }
+    let descriptor = open(path, O_RDONLY | O_NOFOLLOW | O_NONBLOCK | O_CLOEXEC)
+    guard descriptor >= 0 else { throw SigningFailure.input }; defer { close(descriptor) }
+    let bytes = try readAll(descriptor, maximum: 3 * 1_048_576, privateFile: false)
+    struct Seal: Decodable {
+        let formatVersion: Int, repositoryID: Int
+        let algorithm: String, channel: String, keyID: String, manifestBase64: String, signatureBase64: String
+    }
+    let seal = try JSONDecoder().decode(Seal.self, from: bytes)
+    guard let object = try JSONSerialization.jsonObject(with: bytes) as? [String: Any],
+          Set(object.keys) == ["formatVersion", "algorithm", "repositoryID", "channel", "keyID", "manifestBase64", "signatureBase64"],
+          seal.formatVersion == 1, seal.algorithm == "Ed25519", seal.repositoryID == repositoryID,
+          seal.channel == identity.channel, seal.keyID == identity.keyID,
+          let original = Data(base64Encoded: seal.manifestBase64), original == manifest,
+          original.base64EncodedString() == seal.manifestBase64,
+          let signature = Data(base64Encoded: seal.signatureBase64), signature.count == 64,
+          signature.base64EncodedString() == seal.signatureBase64,
+          try record.key(for: identity).publicKey.isValidSignature(signature, for: message(manifest, identity: identity)) else { throw SigningFailure.input }
+    return bytes
+}
 private func writeNew(_ bytes: Data, path: String) throws {
     let target = URL(fileURLWithPath: path).standardizedFileURL, parent = target.deletingLastPathComponent()
     guard parent.resolvingSymlinksInPath() == parent else { throw SigningFailure.output }
@@ -242,7 +264,7 @@ private func selfTest(directory: String) throws {
 }
 do {
     let arguments = Array(CommandLine.arguments.dropFirst())
-    guard let command = arguments.first, ["create", "public", "sign", "self-test"].contains(command), arguments.count % 2 == 1 else { throw SigningFailure.usage }
+    guard let command = arguments.first, ["create", "public", "sign", "verify", "self-test"].contains(command), arguments.count % 2 == 1 else { throw SigningFailure.usage }
     var options: [String: String] = [:]
     for index in stride(from: 1, to: arguments.count, by: 2) {
         guard options.updateValue(arguments[index + 1], forKey: arguments[index]) == nil else { throw SigningFailure.usage }
@@ -251,7 +273,8 @@ do {
         guard Set(options.keys) == ["--key-directory"] else { throw SigningFailure.usage }
         try selfTest(directory: options["--key-directory"]!)
     } else {
-        let expected: Set<String> = command == "sign" ? ["--key-id", "--channel", "--key-directory", "--manifest", "--output"] : ["--key-id", "--channel", "--key-directory"]
+        let expected: Set<String> = Set(["--key-id", "--channel", "--key-directory"])
+            .union(command == "sign" ? ["--manifest", "--output"] : command == "verify" ? ["--manifest", "--envelope"] : [])
         guard Set(options.keys) == expected else { throw SigningFailure.usage }
         let identity = try Identity(keyID: options["--key-id"]!, channel: options["--channel"]!)
         let store = KeyStore(root: try PrivateDirectory(options["--key-directory"]!, create: command == "create"), testing: false)
@@ -263,6 +286,10 @@ do {
             let bytes = try readManifest(options["--manifest"]!, channel: identity.channel), signed = try envelope(bytes, record: record, identity: identity)
             try writeNew(signed, path: options["--output"]!)
             info["state"] = "signed-not-published"; info["manifestSHA256"] = hash(bytes); info["envelopeSHA256"] = hash(signed)
+        } else if command == "verify" {
+            let bytes = try readManifest(options["--manifest"]!, channel: identity.channel)
+            let sealed = try verifyEnvelope(options["--envelope"]!, manifest: bytes, record: record, identity: identity)
+            info["state"] = "verified-not-published"; info["manifestSHA256"] = hash(bytes); info["envelopeSHA256"] = hash(sealed)
         } else { info["state"] = "key-available-not-published" }
         try emit(info)
     }

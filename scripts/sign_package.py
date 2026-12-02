@@ -50,7 +50,7 @@ def run_signer(signer, command, directory, key_id, channel, extra=()):
         info = strict_json(result.stdout)
     except (ValueError, UnicodeError):
         raise SigningError('Signer metadata is invalid; no private data is included here') from None
-    fields = PUBLIC_FIELDS | ({'manifestSHA256', 'envelopeSHA256'} if command == 'sign' else set())
+    fields = PUBLIC_FIELDS | ({'manifestSHA256', 'envelopeSHA256'} if command in {'sign', 'verify'} else set())
     require(isinstance(info, dict) and set(info) == fields, 'signer must return only the specified public fields')
     require(type(info['formatVersion']) is int and info['formatVersion'] == 1
             and info['algorithm'] == 'Ed25519' and type(info['repositoryID']) is int
@@ -58,7 +58,7 @@ def run_signer(signer, command, directory, key_id, channel, extra=()):
             and info['channel'] == channel and info['keyID'] == key_id
             and info['storage'] == 'project-git-ignored-private-file'
             and info['independentRecoveryVerified'] is False
-            and info['state'] == ('signed-not-published' if command == 'sign' else 'key-available-not-published'),
+            and info['state'] == {'sign':'signed-not-published','verify':'verified-not-published','public':'key-available-not-published'}.get(command),
             'signer identity or state mismatch')
     public = canonical_base64(info['publicKeyBase64'], 32)
     require(hashlib.sha256(public).hexdigest() == info['publicKeySHA256'], 'signer public fingerprint mismatch')

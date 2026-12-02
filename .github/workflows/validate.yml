@@ -13,4 +13,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B scripts/validate.py
+      - run: python3 -B scripts/issue_package.py validate-ledger --ledger publisher/issued
       - run: python3 -B -m unittest discover -s tests

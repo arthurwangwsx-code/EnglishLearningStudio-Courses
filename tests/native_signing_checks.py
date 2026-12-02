@@ -107,6 +107,28 @@ class NativeSigningChecks(unittest.TestCase):
         row['minRendererVersion'] = 1; self.manifest.write_text(json.dumps(row))
         self.assertNotEqual(self.sign().returncode, 0); self.assertFalse(self.output.exists())
 
+    def test_verify_reuses_original_seal_without_rewriting_it(self):
+        self.assertEqual(self.sign().returncode, 0)
+        before = self.output.read_bytes(); key_before = self.key_file.read_bytes()
+        result = self.call('verify', extra=['--manifest', self.manifest, '--envelope', self.output])
+        self.assertEqual(result.returncode, 0); info = json.loads(result.stdout)
+        self.assertEqual(info['state'], 'verified-not-published')
+        self.assertEqual(info['envelopeSHA256'], hashlib.sha256(before).hexdigest())
+        self.assertEqual(self.output.read_bytes(), before); self.assertEqual(self.key_file.read_bytes(), key_before)
+
+    def test_verify_rejects_changed_signature_and_changed_original_bytes(self):
+        self.assertEqual(self.sign().returncode, 0); original = self.output.read_bytes()
+        row = json.loads(original); row['signatureBase64'] = base64.b64encode(bytes(64)).decode()
+        self.output.write_text(json.dumps(row))
+        self.assertNotEqual(self.call('verify', extra=['--manifest', self.manifest, '--envelope', self.output]).returncode, 0)
+        self.output.write_bytes(original); self.manifest.write_bytes(self.raw_manifest+b'\n')
+        self.assertNotEqual(self.call('verify', extra=['--manifest', self.manifest, '--envelope', self.output]).returncode, 0)
+
+    def test_verify_refuses_private_input_and_a_symlink_envelope(self):
+        self.assertNotEqual(self.call('verify', extra=['--manifest', self.manifest, '--envelope', self.key_file]).returncode, 0)
+        self.assertEqual(self.sign().returncode, 0); link = self.root/'seal-link'; link.symlink_to(self.output)
+        self.assertNotEqual(self.call('verify', extra=['--manifest', self.manifest, '--envelope', link]).returncode, 0)
+
     def test_private_file_input_is_not_encoded_into_a_public_envelope(self):
         result = self.sign(manifest=self.key_file)
         self.assertNotEqual(result.returncode, 0); self.assertFalse(self.output.exists())
