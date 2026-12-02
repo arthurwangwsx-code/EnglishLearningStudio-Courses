@@ -19,4 +19,4 @@ Online acceptance remains separate: anonymous HTTPS to the fixed official source
 
 Feedback: arthur.wang.wsx@gmail.com.
 
-Both releases and all original asset hashes have [GitHub readback evidence](evidence/20261203-pilot-github-publication.json). The pilot channel now points to the original signed A envelope for explicit client qualification. Stable remains closed; actual client HTTPS acceptance is still pending. Later new pilot content needs sequence4 or higher; retain the issued2/3 records.
+Both releases and all original asset hashes have [GitHub readback evidence](evidence/20261203-pilot-github-publication.json). The pilot channel now points to the original signed B envelope; original A and B release assets remain unchanged. Stable remains closed; actual client HTTPS acceptance is still pending. Later new pilot content needs sequence4 or higher; retain the issued2/3 records.
