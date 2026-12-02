@@ -17,6 +17,8 @@ The native verifier contract is now specified in [SIGNED_MANIFEST.md](SIGNED_MAN
 
 An unsigned deterministic payload can now be prepared with [build_package.py and the ZIP profile](PACKAGES.md). Building does not sign, publish or activate a release; draft examples remain ineligible.
 
+The [foreground download contract](DOWNLOADS.md) defines fixed official locations, redirect/response limits and cancellation. Its staged result is not an active installation, and production channels remain unprovisioned.
+
 ## Client transaction
 
 `check metadata → compatibility/trust/space check → user downloads chosen units → staging → bounded decode + all references/hashes validated → create immutable installed revision → atomic active-version switch`.
