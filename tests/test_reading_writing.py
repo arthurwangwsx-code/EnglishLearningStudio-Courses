@@ -1,0 +1,53 @@
+import importlib.util
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('contract', ROOT / 'scripts/validate.py')
+contract = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(contract)
+
+
+class ReadingWritingContractTests(unittest.TestCase):
+    def source(self):
+        return (ROOT / 'tests/fixtures/reading-writing-v2.md').read_text()
+
+    def test_explicit_reading_grammar_and_writing_are_separate(self):
+        meta, blocks = contract.parse_lesson(self.source())
+        self.assertEqual(meta['minRendererVersion'], 2)
+        self.assertEqual(blocks[1]['skill'], 'reading')
+        self.assertEqual(blocks[2]['skill'], 'grammar')
+        self.assertEqual(blocks[3]['type'], 'writing')
+        self.assertEqual(blocks[3]['referenceActivityIds'], ['notice'])
+        with self.assertRaises(ValueError):
+            contract.parse_lesson(self.source(), for_release=True)
+
+    def test_same_swift_negative_cases(self):
+        replacements = [
+            ('"minRendererVersion":2', '"minRendererVersion":1'),
+            ('"minRendererVersion":2', '"minRendererVersion":3'),
+            ('"skill":"reading"', '"skill":null'),
+            ('"skill":"reading"', '"skill":"writing"'),
+            ('"skills":["reading","writing","grammar"]', '"skills":["writing","grammar"]'),
+            ('"referenceActivityIds":["notice"]', '"referenceActivityIds":["missing"]'),
+            ('"referenceActivityIds":["notice"]', '"referenceActivityIds":["write-reply"]'),
+            ('"referenceActivityIds":["notice"]', '"referenceActivityIds":["reply-day"]'),
+            ('"referenceActivityIds":["notice"]', '"referenceActivityIds":["notice","notice"]'),
+            ('"minimumWords":20', '"minimumWords":0'),
+            ('"maximumWords":40', '"maximumWords":10'),
+        ]
+        for old, new in replacements:
+            with self.subTest(value=new):
+                self.assertIn(old, self.source())
+                with self.assertRaises(ValueError):
+                    contract.parse_lesson(self.source().replace(old, new))
+
+    def test_old_renderer_cannot_hide_skill_null(self):
+        source = (ROOT / 'examples/food-dining-002.md').read_text()
+        self.assertIn('"type": "choice"', source)
+        with self.assertRaises(ValueError):
+            contract.parse_lesson(source.replace('"type": "choice"', '"type": "choice", "skill": null'))
+
+
+if __name__ == '__main__':
+    unittest.main()

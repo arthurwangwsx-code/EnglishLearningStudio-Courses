@@ -14,6 +14,7 @@ TYPES = {
     'grammar': {'explanation', 'examples'},
     'choice': {'prompt', 'choices', 'correctChoiceId', 'explanation'},
     'speaking': {'prompt', 'successCriteria', 'referenceTurnIds'},
+    'writing': {'prompt', 'successCriteria', 'referenceActivityIds', 'referenceAnswer', 'minimumWords', 'maximumWords'},
     'illustration': {'asset', 'alt', 'brief'},
 }
 META = {'schemaVersion', 'minRendererVersion', 'id', 'revision', 'categoryId', 'title',
@@ -57,7 +58,7 @@ def parse_lesson(source, for_release=False):
     m, blocks = values[0], values[1:]
     require(META <= set(m) <= META | {'extensions', 'license', 'reviewedBy'}, 'metadata fields differ from v1')
     require(type(m['schemaVersion']) is int and m['schemaVersion'] == 1, 'unsupported schema')
-    require(type(m['minRendererVersion']) is int and m['minRendererVersion'] == 1, 'unsupported renderer')
+    require(type(m['minRendererVersion']) is int and m['minRendererVersion'] in {1, 2}, 'unsupported renderer')
     require(type(m['revision']) is int and m['revision'] > 0, 'invalid revision')
     require(type(m['minutes']) is int and 1 <= m['minutes'] <= 30, 'invalid duration')
     require(m['targetLevel'] in {'A1','A2','B1','B2'}, 'invalid level')
@@ -77,7 +78,8 @@ def parse_lesson(source, for_release=False):
         kind = b.get('type')
         require(kind in TYPES, 'unknown required block; never silently remove a task')
         required = TYPES[kind] - {'referenceTurnIds','brief'}
-        require({'id','type','page','required'} | required <= set(b) <= {'id','type','page','required','extensions'} | TYPES[kind], 'invalid block fields')
+        optional = {'skill'} if kind == 'choice' and m['minRendererVersion'] == 2 else set()
+        require({'id','type','page','required'} | required <= set(b) <= {'id','type','page','required','extensions'} | TYPES[kind] | optional, 'invalid block fields')
         require(type(b['required']) is bool and type(b['page']) is int and 1 <= b['page'] <= 20, 'invalid page/required')
         pages.add(b['page'])
         if kind == 'dialogue':
@@ -87,12 +89,23 @@ def parse_lesson(source, for_release=False):
             require(all(text(x.get('name')) for x in b['roles']), 'role name required')
             require(all(t.get('roleId') in roles and text(t.get('english')) and len(t['english']) <= 1200 and text(t.get('chinese')) for t in b['turns']), 'invalid dialogue turn')
         elif kind == 'choice':
+            if 'skill' in b:
+                require(isinstance(b['skill'], str) and b['skill'] in {'reading', 'listening', 'vocabulary', 'grammar'} and b['skill'] in m['skills'], 'invalid activity skill')
             require(2 <= len(b['choices']) <= 8, 'invalid choices')
             ids = unique_ids(b['choices'])
             require(b['correctChoiceId'] in ids and all(text(x.get('text')) for x in b['choices']) and text(b['explanation']) and text(b['prompt']), 'invalid answer/rationale')
         elif kind == 'speaking':
             require(text(b['prompt']) and 1 <= len(b['successCriteria']) <= 8 and all(text(x) for x in b['successCriteria']), 'speaking task needs criteria')
             references.extend(b.get('referenceTurnIds', []))
+        elif kind == 'writing':
+            require(m['minRendererVersion'] == 2 and 'writing' in m['skills'], 'writing requires renderer2 and declared skill')
+            require(text(b['prompt']) and len(b['prompt']) <= 20000, 'writing prompt required')
+            require(isinstance(b['successCriteria'], list) and 1 <= len(b['successCriteria']) <= 8 and all(text(x) and len(x) <= 20000 for x in b['successCriteria']), 'writing criteria required')
+            require(text(b['referenceAnswer']) and len(b['referenceAnswer']) <= 6000, 'writing reference answer required')
+            require(type(b['minimumWords']) is int and type(b['maximumWords']) is int and 1 <= b['minimumWords'] <= b['maximumWords'] <= 2000, 'invalid suggested word range')
+            ids = b['referenceActivityIds']
+            require(isinstance(ids, list) and 1 <= len(ids) <= 20 and all(text(x) for x in ids) and len(set(ids)) == len(ids), 'invalid writing references')
+            require(all(any(other['id'] == ref and other['id'] != b['id'] and other['type'] not in {'choice', 'speaking', 'writing'} and other['page'] <= b['page'] for other in blocks) for ref in ids), 'dangling or task/forward writing reference')
         elif kind == 'grammar':
             require(text(b['explanation']) and 2 <= len(b['examples']) <= 10 and all(text(x.get('english')) and text(x.get('chinese')) for x in b['examples']), 'grammar needs explanation/examples')
         elif kind == 'text':
