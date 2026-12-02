@@ -42,5 +42,5 @@
   "stableTeachingReleases": 0,
   "physicalDeviceAcceptance": "NOT_RUN",
   "teachingAcceptance": "NOT_RUN",
-  "testFlight22": "PREPARING; verify Apple separately"
+  "testFlight22": "VALID / INTERNAL_ONLY / IN_BETA_TESTING; owner-only group, one tester"
 }
