@@ -13,6 +13,8 @@ Only reviewed lesson revisions are compiled into a stable catalog. Planning mani
 
 A future manifest includes repository numeric ID, content/schema version, minimum renderer, capabilities, release sequence, declared lesson/asset counts, HTTPS asset URLs, byte sizes, SHA-256, release notes and signature/key ID. A digest detects byte corruption; it does not authenticate a maliciously replaced manifest. Production trust must include a pinned content-signing public key and verified manifest, with explicit key custody and rotation design before enabling stable downloads. GitHub CLI release attestations can help release validation but are not a substitute for implementing client verification.
 
+The native verifier contract is now specified in [SIGNED_MANIFEST.md](SIGNED_MANIFEST.md), including exact signed bytes, renderer2 declarations and scoped sequence checks. Production keys, payload validation and App installation/rollback remain unqualified; this does not enable a stable channel.
+
 ## Client transaction
 
 `check metadata → compatibility/trust/space check → user downloads chosen units → staging → bounded decode + all references/hashes validated → create immutable installed revision → atomic active-version switch`.
