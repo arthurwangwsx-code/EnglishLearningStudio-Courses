@@ -1,0 +1,17 @@
+{
+  "algorithm": "Ed25519",
+  "channel": "pilot",
+  "formatVersion": 1,
+  "independentRecoveryVerified": false,
+  "keyID": "english-courses-pilot-20261202",
+  "publicKeyBase64": "rrC48ysCKrrPd1uFDlq+xhxY8FtPmB+b/+ghoFJdUuQ=",
+  "publicKeySHA256": "435f9e756808804e47a8bd0fac043203a42f604c8ea4c466b6e4abdd6768edd5",
+  "repositoryID": 1479453367,
+  "state": "key-available-not-published",
+  "storage": "project-git-ignored-private-file",
+  "purpose": "official-pilot-publisher-identity-not-a-channel-release",
+  "localFileCopyRecoveryVerified": true,
+  "minimumNextOnlineSequence": 2,
+  "qualificationManifestVersion": "0.0.1",
+  "qualificationSequence": 1
+}

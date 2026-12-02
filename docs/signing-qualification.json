@@ -1,0 +1,28 @@
+{
+  "format": "els-local-signing-qualification-v1",
+  "sourceSHA256": {
+    "scripts/course_signing.swift": "d2db77eb6f2de71e83d999dd2e0e65c411db1a8a5b16779e54a0263b4d1edb15",
+    "scripts/sign_package.py": "c0f9fdc6c58a8858d0ea1468a93d4628c13c115aef55e5a87be552d86059e90f",
+    "tests/test_signing.py": "7773c44158b36dcb0c2e94ea947b2793209cdfc93e9bd459fdf24da5ddf9b466",
+    "scripts/build_package.py": "4e524da95738e7a6d3757e6a6ed509bee5c1246642155c576645b337e96259fb",
+    "scripts/validate.py": "7e033e6a2f3be0451f9c15985d61b1826a6b1714f180df583340792050ef5a9b",
+    "tests/native_signing_checks.py": "c32acb1e0d570fb4f406ff91f6da87f266c82692468b120497fae20ef7cf1acb"
+  },
+  "nativeToolSHA256": "dce98e324f17a112b869b446b55a64b16cd78ac63f15e153050b907b67ae4dbe",
+  "pythonWorkflowPassed": 34,
+  "nativeCLIPassed": 16,
+  "nativeAppConsumerPassed": 27,
+  "nativeAppNewProducerCases": 1,
+  "oldSnapshot16ConsumersPassed": 5,
+  "nativeConsumerFixtureSHA256": "c6ae90ac1c8a748d5c7f20d036c299e126bb5acdde6ce381703d4435b08420d5",
+  "publicKeyID": "english-courses-pilot-20261202",
+  "publicKeySHA256": "435f9e756808804e47a8bd0fac043203a42f604c8ea4c466b6e4abdd6768edd5",
+  "localPrivateFileAndCopyRecoveryVerified": true,
+  "privateKeyCommitted": false,
+  "officialChannelEnabled": false,
+  "editorialReviewPerformed": false,
+  "plannedLessons": 400,
+  "draftExamples": 4,
+  "reviewedLessons": 0,
+  "publishedLessons": 0
+}

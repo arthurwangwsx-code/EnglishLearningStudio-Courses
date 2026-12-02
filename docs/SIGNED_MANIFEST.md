@@ -2,7 +2,7 @@
 
 This is the data contract for the native verifier under development. It is not a stable content release or an enabled updater. There is no production signing key pinned in the App yet. Existing examples remain drafts, with zero reviewed or published lessons. Test keys must never become production trust roots.
 
-The signature uses Ed25519. A locally configured public key is scoped to a numeric repository ID and channels (`stable`, `pilot`). Remote data cannot add keys, change trust roots, or authorize rotation. This repository's numeric ID is `1479453367`. A publisher must establish key custody, recovery and rotation before enabling production downloads; never commit a private key or configure a real secret as part of editing this document.
+The signature uses Ed25519. A locally configured public key is scoped to a numeric repository ID and channels (`stable`, `pilot`). Remote data cannot add keys, change trust roots, or authorize rotation. This repository's numeric ID is `1479453367`. The owner chose a Git-ignored private-key file for current custody and authorized future project reuse without repeated confirmation. See [SIGNING.md](SIGNING.md) for the producer and recovery checks. Do not commit private bytes or treat this choice as enabling a channel, remote trust or automatic key rotation.
 
 ## Envelope
 

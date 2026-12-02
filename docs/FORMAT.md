@@ -1,6 +1,6 @@
 # Course Markdown contract v1 — DRAFT
 
-Renderer1 is available for local draft previews in personal TestFlight1.0(19). Renderer2 below is an unpublished client candidate and validator contract; do not publish material requiring it until a qualified supporting App is delivered. Stable publication remains disabled until the trusted updater and editorial gates pass. The three examples remain drafts.
+Renderer1 and renderer2 local draft previews are included in personal TestFlight1.0(21). This is not evidence of an enabled official course channel or completed teaching review. Stable publication remains disabled until trusted remote installation/recovery and editorial gates pass. All four examples remain drafts.
 
 UTF-8 `.md` is the authored source. A standard Markdown title and editorial prose surround one `els-meta` JSON fence and ordered `els-block` JSON fences. Markdown text inside `text.markdown` uses the existing native Markdown renderer. JSON avoids implicit YAML types and a second parser dependency. An authoring tool may produce these fences later. Do not run embedded code, HTML, JavaScript, remote templates or arbitrary directives. The current local validator checks format fixtures, not the complete security of a future App importer.
 

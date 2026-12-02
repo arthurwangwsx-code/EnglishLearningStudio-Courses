@@ -13,9 +13,11 @@ Only reviewed lesson revisions are compiled into a stable catalog. Planning mani
 
 A future manifest includes repository numeric ID, content/schema version, minimum renderer, capabilities, release sequence, declared lesson/asset counts, HTTPS asset URLs, byte sizes, SHA-256, release notes and signature/key ID. A digest detects byte corruption; it does not authenticate a maliciously replaced manifest. Production trust must include a pinned content-signing public key and verified manifest, with explicit key custody and rotation design before enabling stable downloads. GitHub CLI release attestations can help release validation but are not a substitute for implementing client verification.
 
-The native verifier contract is now specified in [SIGNED_MANIFEST.md](SIGNED_MANIFEST.md), including exact signed bytes, renderer2 declarations and scoped sequence checks. Production keys, payload validation and App installation/rollback remain unqualified; this does not enable a stable channel.
+The native verifier contract is specified in [SIGNED_MANIFEST.md](SIGNED_MANIFEST.md), including exact signed bytes, renderer2 declarations and scoped sequence checks. Personal TestFlight1.0(21) includes the qualified local package/Store installation and rollback engine; official trust/downloads and real remote recovery are not enabled. These local checks do not enable a stable channel.
 
 An unsigned deterministic payload can now be prepared with [build_package.py and the ZIP profile](PACKAGES.md). Building does not sign, publish or activate a release; draft examples remain ineligible.
+
+The [local signing tool](SIGNING.md) reuses the owner's Git-ignored private-key file. Its public identity record does not remotely configure App trust. The combined `sign_package.py` entry still requires reviewed source and explicit public fingerprint, and emits only signed-not-published artifacts. Ordinary project signing no longer waits for a keychain/recovery-location confirmation. Publication still needs its own issued-version/sequence ledger, channel pointer and client qualification.
 
 The [foreground download contract](DOWNLOADS.md) defines fixed official locations, redirect/response limits and cancellation. Its staged result is not an active installation, and production channels remain unprovisioned.
 

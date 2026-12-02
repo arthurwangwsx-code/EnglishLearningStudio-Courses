@@ -7,13 +7,15 @@
 - 20 个分类、每类 20 个具体课题，共 **400 个规划课题**，并非400节已写完或发布的课程。
 - 日常8类160节、职场8类160节、基础能力4类80节。每类4单元×5节，对应 A1/A2/B1/B2 的编辑目标；等级不是学习者测评或认证结果。
 - 4 份原创 Markdown 格式样课：对话、分页语法、插画交互及读写草稿。办公室样课修订2已附AI生成的原创插画、文字替代及来源/摘要记录；邮件008提供阅读理解、语法、写作与参考，供新版App试学。四份均待独立教学审核，不计为正式课程。
-- **0 节正式发布课；无稳定内容 Release、签名渠道或客户端下载/回退验收。** 读写样课需要支持renderer2的App，当前随共享复习页面接入候选验证。格式与媒体检查不能代替客户端实际解码、本人装机或教学审核。
+- **0 节正式发布课；无稳定内容 Release或已开放的官方签名渠道。** 本人TestFlight1.0(21)已支持renderer2和本机安装／回退底座，真实GitHub下载／中断恢复尚未验收。格式、媒体和签名工具检查不能代替本人装机或教学审核。
+- 提供[本机忽略文件签名工具](docs/SIGNING.md)。私钥留在工程Git忽略目录，公钥记录位于`publisher/public-keys/`；工具不自动发Release、改渠道或授权App信任。已有身份后续直接复用，不重复索要存储权限。
 
 ## 导航
 
 - [完整400课蓝图](planning/CURRICULUM.md) / [机器可读规划](planning/curriculum-v1.json)
 - [Markdown内容协议草案](docs/FORMAT.md)
 - [版本、审核和发布流程](docs/RELEASES.md)
+- [签名与私钥文件复用](docs/SIGNING.md)
 - [课程草稿样例](examples/)
 - [办公室插画与来源记录](assets/office/) / [原始生成提示词](docs/media/office-floor-plan-v1-prompt.txt)
 - [保留的修订1格式夹具](fixtures/legacy/workplace-collaboration-003-v1.md)：缺图负例和历史兼容，不属于额外课程。
