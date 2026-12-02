@@ -16,9 +16,14 @@ class ReadingWritingContractTests(unittest.TestCase):
         reading = next(b for b in blocks if b['id'] == 'reply-day')
         writing = next(b for b in blocks if b['id'] == 'write-reply')
         self.assertEqual(reading['skill'], 'reading')
-        self.assertEqual(reading['correctChoiceId'], 'wednesday')
+        self.assertEqual((meta['revision'], meta['status']), (2, 'draft'))
+        self.assertEqual(reading['correctChoiceId'], 'thursday')
+        notice = next(b for b in blocks if b['id'] == 'notice')['markdown']
+        self.assertIn('by Thursday', notice)
+        self.assertIn('at eleven in Room C', notice)
         self.assertEqual(writing['referenceActivityIds'], ['notice', 'deadline-language'])
-        self.assertIn('Room B', writing['referenceAnswer'])
+        self.assertIn('Room C at eleven', writing['referenceAnswer'])
+        self.assertTrue(any(b['id'] == 'reply-checklist' for b in blocks))
         with self.assertRaises(ValueError):
             contract.parse_lesson(source, for_release=True)
 
