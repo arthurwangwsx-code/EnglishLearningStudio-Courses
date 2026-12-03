@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/reading-information-014.png",
+  "byteCount" : 60035,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 900,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/reading-information-014-prompt.txt",
+  "sha256" : "2abf8efc8ab22685fb5399910c991a6245d7702b271d68baf573688c42b43baf",
+  "sourceData" : "reading-information-b1.json",
+  "width" : 900
+}

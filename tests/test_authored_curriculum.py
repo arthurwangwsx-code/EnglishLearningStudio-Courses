@@ -32,6 +32,17 @@ class AuthoredCurriculumTests(unittest.TestCase):
         meta,_=parse_lesson(material(self.row,self.plan))
         self.assertNotIn('pronunciation',meta['skills'])
 
+    def test_readable_dialogue_keeps_reading_discovery_and_assessment(self):
+        self.row['id']='reading-information-003'
+        meta,blocks=parse_lesson(material(self.row,self.plan))
+        self.assertIn('reading',meta['skills'])
+        self.assertIn('listening',meta['skills'])
+        self.assertTrue(all(b['skill']=='reading' for b in blocks if b['type']=='choice'))
+
+    def test_ordinary_listening_lesson_keeps_listening_checks(self):
+        _,blocks=parse_lesson(material(self.row,self.plan))
+        self.assertTrue(all(b['skill']=='listening' for b in blocks if b['type']=='choice'))
+
     def test_authored_demo_selection_survives_the_renderer_contract(self):
         for chosen in [['turn-01','turn-03'], []]:
             with self.subTest(chosen=chosen):

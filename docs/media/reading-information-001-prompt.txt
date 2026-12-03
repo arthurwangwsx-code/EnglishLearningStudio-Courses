@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构志愿者卡：Eva Lin，周六接待，三号室，周六九至十二点，英语与普通话。无住址或私人电话。",
+  "columns" : [
+    "Field",
+    "Information"
+  ],
+  "rows" : [
+    [
+      "Name",
+      "Eva Lin"
+    ],
+    [
+      "Role",
+      "Saturday welcome host"
+    ],
+    [
+      "Room",
+      "Three"
+    ],
+    [
+      "Time",
+      "Sat 09:00–12:00"
+    ],
+    [
+      "Languages",
+      "English \/ Mandarin"
+    ]
+  ],
+  "title" : "FICTIONAL VOLUNTEER \/ PROFILE",
+  "type" : "table"
+}

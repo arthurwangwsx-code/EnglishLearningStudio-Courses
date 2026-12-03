@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "借书顺序：选书查卡，缺卡先问；登记书名日期无需住址；卡放Out后才拿书；还书放回卡并标Returned。",
+  "columns" : [
+    "Step",
+    "Action",
+    "Check"
+  ],
+  "rows" : [
+    [
+      "1",
+      "Choose book",
+      "Card inside?"
+    ],
+    [
+      "2",
+      "Record title \/ date",
+      "No home address"
+    ],
+    [
+      "3",
+      "Card into Out box",
+      "Then take book"
+    ],
+    [
+      "Return",
+      "Replace card",
+      "Mark Returned"
+    ]
+  ],
+  "title" : "BOOK CABINET \/ BORROWING ORDER",
+  "type" : "table"
+}

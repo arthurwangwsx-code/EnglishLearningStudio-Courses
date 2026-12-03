@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "周三帮助表：上午十至十一邮件，下午十四至十五文件整理；周二结束前总台订一段。免费指导非维修，公开表不写密码。",
+  "columns" : [
+    "Slot",
+    "Time",
+    "Topic"
+  ],
+  "rows" : [
+    [
+      "Morning",
+      "10:00–11:00",
+      "Email settings"
+    ],
+    [
+      "Afternoon",
+      "14:00–15:00",
+      "Organising files"
+    ],
+    [
+      "Booking",
+      "Before Tue close",
+      "Desk \/ one slot"
+    ]
+  ],
+  "title" : "WEDNESDAY HELP \/ BOOK BY TUESDAY",
+  "type" : "table"
+}

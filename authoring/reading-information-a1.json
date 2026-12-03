@@ -1,0 +1,547 @@
+[
+  {
+    "id": "reading-information-001",
+    "titleEnglish": "Find Facts on a Profile Card",
+    "presentation": "illustrated",
+    "objectives": [
+      "定位资料卡里的姓名角色与时间",
+      "区分明示信息和未提供的私人细节"
+    ],
+    "context": "虚构社区中心志愿者资料卡，不含真实个人联系方式。先用字段查找信息，再核短文。",
+    "input": {
+      "type": "reading",
+      "title": "Meet Our Saturday Host",
+      "english": "Name: Eva Lin. Role: Saturday welcome host. Place: Oak Community Centre, Room Three. Time: Saturdays, nine to twelve. Eva helps new visitors find their activity rooms. She speaks English and Mandarin. Her favourite activity is the monthly book club. Please ask at the main desk if you need help on another day. The card does not give Eva's home address or private phone number.",
+      "chinese": "Eva Lin是周六接待员，在橡树社区中心三号室，周六九到十二点。她帮新人找活动室，会英语和普通话，喜欢每月读书会。其他日子请问总台。卡上没她住址私人电话。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "FICTIONAL VOLUNTEER / PROFILE",
+      "columns": [
+        "Field",
+        "Information"
+      ],
+      "rows": [
+        [
+          "Name",
+          "Eva Lin"
+        ],
+        [
+          "Role",
+          "Saturday welcome host"
+        ],
+        [
+          "Room",
+          "Three"
+        ],
+        [
+          "Time",
+          "Sat 09:00–12:00"
+        ],
+        [
+          "Languages",
+          "English / Mandarin"
+        ]
+      ],
+      "alt": "虚构志愿者卡：Eva Lin，周六接待，三号室，周六九至十二点，英语与普通话。无住址或私人电话。"
+    },
+    "language": {
+      "explanation": "资料卡用field字段压缩事实，先按问题找Name/Role/Time再读对应值，比逐词从头译更快。Saturdays复数表示固定周六，nine to twelve给时段。speaks English只说明语言能力，不等于出生地或国籍。读不到的信息回答not given，不按姓名或语言猜私人住址；信息查找也要保留字段与值的关系。",
+      "examples": [
+        [
+          "Her role is Saturday welcome host.",
+          "她的角色是周六接待员。"
+        ],
+        [
+          "She is there from nine to twelve.",
+          "她九到十二点在那里。"
+        ],
+        [
+          "Her home address is not given.",
+          "未提供她的住址。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "想找Eva的接待时段，最直接看哪个字段？",
+        "choices": [
+          "Favourite activity",
+          "Time",
+          "Name"
+        ],
+        "answer": 1,
+        "explanation": "问题问何时接待，应定位Time而非姓名或喜好。本卡时段为周六九至十二，字段和数值要一起读，不能只因出现book club就答每月。"
+      },
+      {
+        "prompt": "卡片提供了哪项？",
+        "choices": [
+          "Eva's private phone number",
+          "Eva's nationality",
+          "The languages Eva speaks"
+        ],
+        "answer": 2,
+        "explanation": "正文明确英语与普通话，未给私人电话或国籍。会某种语言不能推出国籍，读资料卡应区分可直接定位的信息和读者额外猜测。"
+      }
+    ],
+    "guided": {
+      "prompt": "给第一次来中心的朋友写简短说明，含Eva角色、房间、日期时段及其他日子问谁。只用资料卡事实，不补她的私人电话或住址。",
+      "criteria": [
+        "字段信息准确",
+        "时间地点完整",
+        "不补未给资料"
+      ],
+      "model": "Eva Lin is the Saturday welcome host in Room Three at Oak Community Centre. She helps visitors from nine to twelve on Saturdays. If you visit on another day, ask at the main desk. Her private contact details aren't on the card.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "看卡回答谁、在哪、何时三个问题，然后说一项卡上没提供的信息。",
+      "criteria": [
+        "定位字段正确",
+        "答句完整",
+        "未知不猜"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：资料卡写Leo Park、周二电脑帮助员、二号室、十四到十六点，会英语西班牙语。给朋友写何时找他与地点，并说明不能由语言判断国籍。",
+      "criteria": [
+        "新卡字段不混",
+        "时段准确",
+        "国籍不推测"
+      ],
+      "model": "Leo Park gives computer help in Room Two on Tuesdays from two to four. He speaks English and Spanish, but the card doesn't state his nationality. Use the time and room fields to plan your visit instead of guessing personal details.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "关卡回答：查时段看哪个字段？会普通话能推出国籍吗？核对Time与不能。明天给虚构人物写五字段卡，再只按问题定位对应值。也问自己卡没给电话时能否猜一个；不能，回答未提供。查找不是记住全部词，而是让问题、字段、事实正确对应，并把没有证据的私人推断留在答案之外。"
+  },
+  {
+    "id": "reading-information-002",
+    "titleEnglish": "Locate Times in a Notice",
+    "presentation": "paged",
+    "objectives": [
+      "区分活动开始与入场时间",
+      "根据日期和例外定位公告事实"
+    ],
+    "context": "阅读虚构成人绘画活动公告。先找要参加的日期，再核入场、开始与结束，不只挑见到的第一个时间。",
+    "input": {
+      "type": "reading",
+      "title": "Thursday Drawing Evening",
+      "english": "Drawing evening: Thursday, 14 May, in the Green Room. Doors open at six fifteen. The activity starts at six thirty and ends at eight. New visitors can ask questions at the desk before the start. Please bring a pencil. Paper is provided. This notice is for 14 May only; next week's time will be posted later. If you arrive after six thirty, enter quietly.",
+      "chinese": "五月十四日周四绿室绘画夜，六点十五开门，六点半开始，八点结束。新客可活动前总台提问；带铅笔，纸现场给。仅十四日适用，下周时间另发；六点半后静入。"
+    },
+    "language": {
+      "explanation": "公告常把doors open、starts、ends列相近位置，时间须连动作读。at用于具体点，before/after表示相对先后；for 14 May only限制适用日期，不能自动当每周固定。provided表示现场提供，区别please bring要自带。扫描关键词先确认问题问入场还是活动开始，再找相应数字。",
+      "examples": [
+        [
+          "Doors open at six fifteen.",
+          "六点十五开门。"
+        ],
+        [
+          "The activity starts at six thirty.",
+          "活动六点半开始。"
+        ],
+        [
+          "Next week's time will be posted later.",
+          "下周时间稍后公布。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "想在开始前入场提问，哪一到达时间符合公告？",
+        "choices": [
+          "Six twenty",
+          "Eight thirty",
+          "Six forty-five as before the start"
+        ],
+        "answer": 0,
+        "explanation": "六点二十在开门六点十五与开始六点半之间，可开始前提问。八点半已结束，六点四十五是开始后，不能只看到six就不看分钟关系。"
+      },
+      {
+        "prompt": "下周一定同样时间吗？",
+        "choices": [
+          "Yes, all Thursday events must start then",
+          "No, next week's time is not given yet",
+          "Yes, doors open at eight next week"
+        ],
+        "answer": 1,
+        "explanation": "公告限定五月十四且下周另发，没有提供下一周时段。日期范围是事实的一部分，不能把单次活动擅自延展成每周固定安排。"
+      }
+    ],
+    "guided": {
+      "prompt": "写给同伴的到场建议，说明十四日地点、开门和开始时间、带铅笔纸已提供，并说明下周未知。建议一个开始前到达时刻，不把开门当开课。",
+      "criteria": [
+        "三时间用途不混",
+        "用品要求准确",
+        "日期范围保留"
+      ],
+      "model": "Let's meet at six twenty in the Green Room on 14 May. Doors open at six fifteen, and drawing starts at six thirty, so we can ask questions first. Bring a pencil; paper is provided. Next week's time hasn't been posted yet.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "口头给同伴报活动时间，并明确哪个是开门哪个是开始。补一句下周是否已知。",
+      "criteria": [
+        "时间连动作",
+        "日期明确",
+        "未给不延伸"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周日六月七日修理活动十点开门十点半开始十二点结束，自带旧物，工具提供，仅该日。写到场提醒与开始前建议，不复用绘画晚间时段。",
+      "criteria": [
+        "新公告时间正确",
+        "入场开始区分",
+        "单次范围清楚"
+      ],
+      "model": "For the repair event on 7 June, doors open at ten and the session starts at ten thirty. Arrive at ten fifteen if you want time to ask questions. Bring your old item; tools are provided. The event ends at twelve and this notice covers that Sunday only.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "合文回答：开门是否就是开始？for one date only能否推出下周相同？核对不是与不能。明天自制一则三时间公告，请同伴问入场、开始、结束再定位。也问若迟到该做什么；原文要求静入。数字旁的动作与日期限制同样重要，先确认问题再取值，避免记对一个数却回答了另一件事。"
+  },
+  {
+    "id": "reading-information-003",
+    "titleEnglish": "Read Signs and Follow Their Scope",
+    "presentation": "dialogue",
+    "objectives": [
+      "理解基础场地标识的指令",
+      "保留标识适用的对象和位置"
+    ],
+    "context": "虚构博物馆公共区标识，非真实安全规范。先读两人依据标识决定行为的对话记录，再解释范围；朗读为可选支持。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Jo",
+        "b": "Finn"
+      },
+      "turns": [
+        [
+          "a",
+          "The sign says No food or drink in this gallery. We should finish our coffee outside.",
+          "牌说这展厅禁吃喝，咖啡外面喝完。"
+        ],
+        [
+          "b",
+          "Can we take our bags inside? I only see a rule about food and drink.",
+          "能带包吗？只看到吃喝规则。"
+        ],
+        [
+          "a",
+          "That sign doesn't say. Let's ask at the desk rather than guess.",
+          "此牌没说，问总台别猜。"
+        ],
+        [
+          "b",
+          "Here is another sign: Lift to all floors. The stairs are on the left.",
+          "另一牌电梯到各层，楼梯左边。"
+        ],
+        [
+          "a",
+          "And this door says Staff only. It isn't the visitor entrance.",
+          "此门仅工作人员，非访客入口。"
+        ],
+        [
+          "b",
+          "Let's use the main entrance and ask about bags there.",
+          "走主入口并问包。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "No food or drink是简短禁止结构，in this gallery限制场所。Staff only排除一般访客进入；Lift to all floors是方向服务信息而非命令所有人坐电梯。标识文字短但对象范围不能省，没提包不代表已获准或一定禁止。读懂已给规则后对未覆盖问题主动问，比把一块牌推广到全馆所有行为更准确。",
+      "examples": [
+        [
+          "No food or drink in this gallery.",
+          "本展厅禁止饮食。"
+        ],
+        [
+          "Staff only.",
+          "仅限工作人员。"
+        ],
+        [
+          "The sign doesn't mention bags.",
+          "这标识没提包。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Staff only的门适合普通访客直接走吗？",
+        "choices": [
+          "Yes, it is the main entrance",
+          "Only if they have a coffee",
+          "No, it is for staff"
+        ],
+        "answer": 2,
+        "explanation": "Staff only限定工作人员，对话也明确不是访客入口。持咖啡或看见门都不构成进入许可，标识需连人员范围理解。"
+      },
+      {
+        "prompt": "食物饮料牌能直接回答包是否可带吗？",
+        "choices": [
+          "No, it doesn't mention bags; ask at the desk",
+          "Yes, every unmentioned object is banned",
+          "Yes, every bag is approved by that sign"
+        ],
+        "answer": 0,
+        "explanation": "本牌只规定展厅饮食，没给包信息。不能把未提自动读成批准或禁令，追问总台才可获取该问题的实际场地规则。"
+      }
+    ],
+    "guided": {
+      "prompt": "给访客写一段入口提醒，说明展厅饮食禁止、Staff only非访客门、电梯覆盖楼层与包规则未给需问。不要把电梯信息写成人人必须使用。",
+      "criteria": [
+        "标识功能区分",
+        "范围对象准确",
+        "未知去问"
+      ],
+      "model": "Please finish food and drinks outside this gallery. The door marked Staff only isn't our entrance. The lift serves all floors, and the stairs are on the left. The signs don't explain the bag rule, so we'll ask at the main desk.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "读出三块标识，再用完整句给朋友解释做什么、去哪、哪些还不清楚。",
+      "criteria": [
+        "禁止与方向不同",
+        "对象范围保留",
+        "解释可行动"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：社区教室牌写Quiet room、No phone calls、Return books here。给朋友解释保持安静、别打电话、归还书地点；是否能吃点心牌没说，建议询问。",
+      "criteria": [
+        "新标识对应行为",
+        "地点信息准确",
+        "点心不猜许可"
+      ],
+      "model": "This is a quiet room, so keep your voice low and don't make phone calls here. The Return books here sign shows where to leave borrowed books. These signs don't say whether snacks are allowed, so please ask the desk before eating.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "闭书回答：Staff only限定谁？没有提包是否表示包一定获准？核对工作人员与不表示。明天找三则虚构标识分成规则、方向、服务信息，再给每则补地点或人员范围。也问自己是否把说明错当命令；理解短句既要读词也要看功能，未覆盖的实际问题用询问补齐而不是凭猜。"
+  },
+  {
+    "id": "reading-information-004",
+    "titleEnglish": "Use Rows and Columns in a Table",
+    "presentation": "illustrated",
+    "objectives": [
+      "交叉定位表格行列取值",
+      "读取单位与比较基础时段"
+    ],
+    "context": "虚构成人中心周末活动表，金额为单次英镑，不代表订阅或真实价格。",
+    "input": {
+      "type": "reading",
+      "title": "Choose One Saturday Activity",
+      "english": "The table lists three Saturday activities at the adult centre. Drawing starts at ten, lasts one hour and costs six pounds. Gardening starts at eleven, lasts two hours and costs four pounds. Board games start at two in the afternoon, last one hour and are free. The cost is per person for one session. Materials are included. You have time from ten until twelve, so check both the start and duration before choosing.",
+      "chinese": "周六绘画十点起一小时六镑；园艺十一点起两小时四镑；桌游下午两点起一小时免费。价格每人单次含材料。你十至十二点有空，要同时看开始与时长。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "SATURDAY / PER PERSON PER SESSION",
+      "columns": [
+        "Activity",
+        "Start",
+        "Hours",
+        "GBP"
+      ],
+      "rows": [
+        [
+          "Drawing",
+          "10:00",
+          "1",
+          "6"
+        ],
+        [
+          "Gardening",
+          "11:00",
+          "2",
+          "4"
+        ],
+        [
+          "Board games",
+          "14:00",
+          "1",
+          "0"
+        ]
+      ],
+      "alt": "成人中心周六表：绘画10点1小时6英镑，园艺11点2小时4英镑，桌游14点1小时0英镑；价格为每人单次含材料。"
+    },
+    "language": {
+      "explanation": "row行找活动，column列找Start/Hours/GBP，再在交叉处取值。一个数字要连列标题与单位：2在Hours是两小时，14:00是下午两点，不能混为价格。per person per session说明价格范围。结束时间需开始加时长，园艺十一加二为十三，虽开始在空闲内却结束超出十二。",
+      "examples": [
+        [
+          "Drawing costs six pounds per session.",
+          "绘画每次六镑。"
+        ],
+        [
+          "Gardening lasts two hours.",
+          "园艺持续两小时。"
+        ],
+        [
+          "It starts at eleven and ends at one.",
+          "十一点开始，一点结束。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "十点至十二点有空，哪项完整时段合适？",
+        "choices": [
+          "Gardening, because it starts before twelve",
+          "Drawing, from ten to eleven",
+          "Board games, from ten to eleven"
+        ],
+        "answer": 1,
+        "explanation": "绘画十到十一完全在空闲内。园艺十一到十三超出，桌游十四点开始；不能只看开始时间或把同行别列数字错套活动。"
+      },
+      {
+        "prompt": "表中园艺的4指什么？",
+        "choices": [
+          "Four people are required",
+          "Four hours",
+          "Four pounds per person for one session"
+        ],
+        "answer": 2,
+        "explanation": "4位于GBP列，结合表说明为每人单次英镑价格，不是人数或时长。行列交叉与单位共同定义数值，脱离标题的数字无法直接解释。"
+      }
+    ],
+    "guided": {
+      "prompt": "给朋友写选择建议，报绘画完整时段价格、园艺为何超空闲、桌游免费但时间不合。明确价格每人单次，不把免费当符合一切需求。",
+      "criteria": [
+        "行列单位准确",
+        "结束时间计算正确",
+        "建议连空闲时段"
+      ],
+      "model": "Drawing fits our ten-to-twelve free time: it runs from ten to eleven and costs six pounds each for one session. Gardening ends at one, so it is too late. Board games are free, but they start at two in the afternoon.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "看表回答一项开始、时长、价格，再计算其结束时间。说明你定位了哪行哪列。",
+      "criteria": [
+        "不串行列",
+        "单位齐全",
+        "结束时间正确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周日表中合唱九点两小时五欧元，陶艺十点一小时八欧元；你十点才到、十二点前离开。写合适选择与价格单位，不沿用英镑或周六活动。",
+      "criteria": [
+        "新表数据正确",
+        "到离时间参与选择",
+        "欧元单次明确"
+      ],
+      "model": "Choose pottery on Sunday. It starts at ten, lasts one hour and costs eight euros per person for one session. You'll arrive in time and finish before twelve. Choir begins at nine, before you get there, even though it ends at eleven.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "遮表回答：数字4没列标题能确定意义吗？活动开始在空闲内就一定完整可参加吗？核对不能与不一定。明天画新三行四列表，练先找行再找列再说单位。也问结束时间怎样算；开始加时长。读取表格不是只抄最近的数字，应让每个值与对象、单位、适用范围一起进入答案。"
+  },
+  {
+    "id": "reading-information-005",
+    "titleEnglish": "Find the Details for a Real-Life Visit",
+    "presentation": "paged",
+    "objectives": [
+      "从短文整合日期地点与所需物品",
+      "辨别预约条件和未给信息"
+    ],
+    "context": "虚构社区自行车检查站公告，练实用阅读，不构成维修或道路安全认证。",
+    "input": {
+      "type": "reading",
+      "title": "A Community Bike Check",
+      "english": "The community bike check is on Sunday, 21 June, from ten to one in the North Yard. Bring your bicycle and a small lock. Volunteers can check basic parts, but this is not a full repair service. New visitors should book a time at the centre desk by Friday. The notice does not give an online booking link. If it rains, the check moves to the covered entrance.",
+      "chinese": "六月二十一日周日十到一点北院自行车检查，带车和小锁。志愿者查基本部件，非全面修理。新人周五前在中心总台约时，公告无在线链接。下雨移有顶入口。"
+    },
+    "language": {
+      "explanation": "实用查找先按when/where/what/how列需求，再定位日期、地点、物品与预约步骤。by Friday是最晚周五前或周五截止的界限，活动周日并不表示能周日才预约。if it rains给备用地点条件，not a full repair service限定服务范围。未提供线上链接不能凭常见网址自补，需沿公告已给总台途径。",
+      "examples": [
+        [
+          "Book a time at the desk by Friday.",
+          "最晚周五在总台预约时间。"
+        ],
+        [
+          "Bring your bicycle and a small lock.",
+          "带自行车与小锁。"
+        ],
+        [
+          "If it rains, use the covered entrance.",
+          "下雨改有顶入口。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "新访客应如何预约？",
+        "choices": [
+          "At the centre desk by Friday",
+          "Using a link not shown in the notice",
+          "Only after the Sunday activity ends"
+        ],
+        "answer": 0,
+        "explanation": "公告明确总台与周五截止，线上链接未给。不能把活动日当预约截止，也不能凭常识添加看似方便但没有文本支持的网址。"
+      },
+      {
+        "prompt": "下雨时在哪？",
+        "choices": [
+          "Still in the open yard with no change",
+          "At the covered entrance",
+          "At every visitor's home"
+        ],
+        "answer": 1,
+        "explanation": "if it rains后明确covered entrance，是有条件备用地点。它不取消公告其他要求，也不表示上门服务；地点事实需连触发条件一起复述。"
+      }
+    ],
+    "guided": {
+      "prompt": "给首次参加的朋友写行动清单式小段，含周五前总台预约、周日日期时段、北院或雨天入口、带物和服务限制。不要虚构预约链接或维修保证。",
+      "criteria": [
+        "行动时间有顺序",
+        "条件地点准确",
+        "范围不夸大"
+      ],
+      "model": "Book at the centre desk by Friday for the bike check on Sunday, 21 June, from ten to one. Bring your bicycle and a small lock to the North Yard. If it rains, use the covered entrance. This is a basic check, not a full repair.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "不看原文向朋友报预约、到场、雨天变化三件事，再回看核遗漏。",
+      "criteria": [
+        "截止与活动日不混",
+        "地点条件齐全",
+        "服务范围准确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周六八月八日九至十一点图书交换在东院，周四前总台登记，带两本书，下雨改大厅，无邮寄服务。写首次参加说明，不复用自行车日期物品。",
+      "criteria": [
+        "新日期截止正确",
+        "雨天地点明确",
+        "服务限制保留"
+      ],
+      "model": "Register at the desk by Thursday for the book exchange on Saturday, 8 August, from nine to eleven. Bring two books to the East Yard. If it rains, meet in the hall instead. The notice offers an in-person exchange, not a postal service.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "不看公告回答：预约截止与活动日相同吗？雨天地点在哪？核对周五与周日不同、有顶入口。明天阅读一则新虚构公告按when、where、what、how四问记事实，再圈条件和限制。也问没有链接时如何办；用已给总台途径，不自己编。能把信息变成准确到场行动，才完成本次生活阅读任务。"
+  }
+]

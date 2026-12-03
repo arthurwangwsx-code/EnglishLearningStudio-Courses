@@ -23,6 +23,7 @@ def material(row, plan):
     require(source['type'] in {'dialogue', 'reading'}, 'authored input required')
     skills = ['grammar', 'vocabulary', 'writing', 'speaking']
     if expected['categoryId'] == 'pronunciation-listening': skills.append('pronunciation')
+    if expected['categoryId'] == 'reading-information': skills.append('reading')
     blocks = [dict(id='context', type='text', page=1, required=True, markdown=row['context'])]
     if source['type'] == 'dialogue':
         skills.append('listening')
@@ -33,7 +34,7 @@ def material(row, plan):
         blocks.append(dict(id='lesson-input', type='dialogue', page=1, required=True, roles=roles, turns=turns))
         refs = [t['id'] for t in turns[-2:]]
     else:
-        skills.append('reading')
+        if 'reading' not in skills: skills.append('reading')
         require(source['english'].strip() and source['chinese'].strip(), 'bilingual reading material required')
         blocks.append(dict(id='lesson-input', type='text', page=1, required=True,
                            markdown='## ' + source['title'] + '\n\n' + source['english'] + '\n\n' + source['chinese']))
@@ -58,7 +59,7 @@ def material(row, plan):
         blocks.append(dict(id=f'check-{i:02d}', type='choice', page=2, required=True,
                            prompt=q['prompt'], choices=[dict(id=f'option-{j+1}', text=v) for j,v in enumerate(q['choices'])],
                            correctChoiceId=f"option-{q['answer']+1}", explanation=q['explanation'],
-                           skill='listening' if source['type']=='dialogue' else 'reading'))
+                           skill='reading' if expected['categoryId']=='reading-information' or source['type']=='reading' else 'listening'))
     for key, page, name in [('guided', 3, 'guided-response'), ('transfer', 4, 'transfer-response')]:
         task = row[key]
         blocks.append(dict(id=name, type='writing', page=page, required=True, prompt=task['prompt'],

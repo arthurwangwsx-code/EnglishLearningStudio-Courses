@@ -1,0 +1,548 @@
+[
+  {
+    "id": "reading-information-016",
+    "titleEnglish": "Read an Author's Position and Qualifications",
+    "presentation": "paged",
+    "objectives": [
+      "识别作者支持程度而非二元赞反",
+      "保留may some provided等限定"
+    ],
+    "context": "虚构社区中心晚间开放评论，阅读作者立场及支持条件。不是实际营业或政策建议。",
+    "input": {
+      "type": "reading",
+      "title": "A Longer Evening, with Conditions",
+      "english": "Extending the adult centre's opening hours could make evening classes easier to attend for people who finish work late. I therefore support a limited trial on two weekdays rather than an immediate change to every night. The centre should first confirm that staff can cover the additional time without leaving daytime services short of help. Some learners have asked for later access, but the small feedback box is not a representative survey of all users.\nThe trial may also give tutors a chance to test shorter evening sessions. However, longer hours alone will not solve transport difficulties for those whose last bus leaves early. Any evaluation should record attendance, staffing demands and the reasons people still cannot come. If the trial improves access without weakening existing services, a wider extension would be worth considering. For now, I favour a reversible experiment with clear measures, not a permanent promise based only on a few enthusiastic comments. The argument is supportive, but its support depends on evidence and practical conditions.",
+      "chinese": "作者支持两工作日晚开有限试行，非立即每晚。先核人力不削日间服务，少量意见箱不代表全体；或可试短晚课，但不能解决末班车。评估出席、人手、仍难来原因。若改善且不损现服务可再扩，当前赞可逆有指标实验，支持有条件。"
+    },
+    "language": {
+      "explanation": "立场不止for/against，I support a limited trial给范围，could/may给可能，provided/if类条件限制扩展。some learners不是all，not representative限定证据强度。rather than对比作者明确排除的更大承诺。摘要应同时保留倾向与条件，不能因列风险就判全反对，也不能因support一词删掉人力交通与评估门。",
+      "examples": [
+        [
+          "The author supports a limited, reversible trial.",
+          "作者支持有限可逆试行。"
+        ],
+        [
+          "Some comments are not a representative survey.",
+          "部分意见不等于代表性调查。"
+        ],
+        [
+          "Wider adoption depends on evidence from the trial.",
+          "扩大依赖试行证据。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项最准确概括立场？",
+        "choices": [
+          "Permanent extension every night regardless of staffing",
+          "Conditional support for a limited two-weekday trial",
+          "Total opposition to any evening access"
+        ],
+        "answer": 1,
+        "explanation": "作者明确支持两工作日晚间试行，但附人手与评估条件，非全反也非无条件每晚永久。抓立场要读限定范围，不只截取support或风险句。"
+      },
+      {
+        "prompt": "哪项保留了作者的证据限定？",
+        "choices": [
+          "All users demanded later hours",
+          "A few positive comments settle the whole decision",
+          "Some requests exist, but the feedback is not representative"
+        ],
+        "answer": 2,
+        "explanation": "原文仅some learners与小意见箱，明确非全体代表。把若干评论改成全体诉求或充分决策证据，会让摘要支持强度超过作者实际表达。"
+      }
+    ],
+    "guided": {
+      "prompt": "写作者立场摘要，说明支持什么不等于什么、至少两条件、一项服务无法自动解决的问题及下一步评估。保留可能程度与样本范围，不把风险写成全部否定。",
+      "criteria": [
+        "支持范围准确",
+        "限定证据保留",
+        "评估条件可追踪"
+      ],
+      "model": "The author supports a reversible trial of later opening on two weekdays, rather than a permanent extension every night. Staffing must be sufficient without weakening daytime services, and evaluation should cover attendance and barriers. Requests from some learners are relevant but not representative of all users. Longer hours may help, yet they cannot by themselves solve early last-bus times. Wider adoption depends on the trial's evidence.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "用倾向、范围、证据限制、条件四点口头解释作者立场，不只回答赞成或反对。",
+      "criteria": [
+        "限定不丢",
+        "语气不过强",
+        "可指回文本"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：作者支持周末开放一个月借工具试点，须有人维护与登记；八条积极留言不代表全员，不能解决大件运输。写有条件立场摘要，不沿用晚课人力交通原句。",
+      "criteria": [
+        "新试点范围",
+        "样本限制清楚",
+        "独立障碍保留"
+      ],
+      "model": "The author favours a one-month weekend tool-lending pilot, provided maintenance and borrowing records are staffed. Eight positive comments show interest but cannot stand for every resident's needs. The service might improve access to tools, while leaving the transport of large items unresolved. The position is supportive and conditional: a wider scheme should depend on what the pilot reveals, not on enthusiasm alone.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "离文回答：列风险是否必然表示反对？some意见能否改为all users？核对不必然与不能。明天从新评论圈立场动词、范围词、可能词和条件，再用四句摘要保留它们。也问我是否把could改成will；语气升级会改变作者态度。高级阅读要重建支持到哪一步及依据，而不是把复杂立场压成一个赞反标签。"
+  },
+  {
+    "id": "reading-information-017",
+    "titleEnglish": "Find the Assumption behind an Argument",
+    "presentation": "dialogue",
+    "objectives": [
+      "区分论点证据和隐含假设",
+      "检验结论需要但尚未证明的前提"
+    ],
+    "context": "阅读虚构社区活动预约讨论记录。两人用反例检查推理，不因喜欢某方案就忽略隐含前提。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Ruth",
+        "b": "Ellis"
+      },
+      "turns": [
+        [
+          "a",
+          "The proposal says we should close the walk-in booking desk because most visitors already use the online form. It cites last month's records: eighty out of a hundred bookings were submitted online.",
+          "提案称多数用线上所以关现场，证据上月百单八十线上。"
+        ],
+        [
+          "b",
+          "That supports the claim that online booking is common among recorded bookings. It doesn't show that every person who needs an activity can use the form without help.",
+          "支持已记录订单线上常见，不证所有需求者能独立用表。"
+        ],
+        [
+          "a",
+          "So the move from most bookings to no desk assumes that the remaining users can switch, or have another workable way to book. The proposal hasn't demonstrated that.",
+          "从多数到无现场假设余者可转或有可行替代，未证明。"
+        ],
+        [
+          "b",
+          "Exactly. It also counts successful bookings, not people who tried and gave up. We should ask who is absent from the records before treating them as a complete picture of need.",
+          "还只数成功单，不数放弃者，先问谁缺记录。"
+        ],
+        [
+          "a",
+          "If several visitors can only book with desk support, that would weaken the claim that the desk is unnecessary. It wouldn't prove the online form is useless for everyone else.",
+          "若有人仅能靠现场，削不必要论点，不证线上全无用。"
+        ],
+        [
+          "b",
+          "Let's request evidence about those users and possible alternatives. Testing an assumption is a way to improve the decision, rather than simply choosing a side based on whether we like technology.",
+          "要该群体及替代证据，检假设改善决定而非按技术喜恶站队。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "assumption是从证据走向结论所依赖却未证明的前提，不一定是作者故意隐瞒。eighty online支持常见，但close desk还需余者可转或替代可行。weaken不等于disprove everything，反例只削相应推理桥梁。successful bookings的样本可能漏未成功者，先检查所数对象再问结论跨了哪一步，不把所有未知都随意叫假设。",
+      "examples": [
+        [
+          "The records cover successful bookings.",
+          "记录涵盖成功预约。"
+        ],
+        [
+          "The conclusion assumes other users can switch.",
+          "结论假设其余人能转。"
+        ],
+        [
+          "That counterexample weakens the claim, not every use of the form.",
+          "反例削该主张，非所有线上用途。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "关闭现场台的关键未证前提是什么？",
+        "choices": [
+          "The eighty online bookings existed",
+          "The remaining users can switch or use a workable alternative",
+          "No visitor ever uses any technology"
+        ],
+        "answer": 1,
+        "explanation": "八十线上为给定证据，结论还需余者能改方式或有替代。声称无人用技术与证据矛盾，也不是提案依赖的前提；要找证据至结论的桥梁。"
+      },
+      {
+        "prompt": "发现有人只能靠现场支持会怎样？",
+        "choices": [
+          "It proves online booking never works for anyone",
+          "It has no relevance to removing the desk",
+          "It weakens the claim that the desk is unnecessary"
+        ],
+        "answer": 2,
+        "explanation": "该群体正好挑战可完全取消的必要前提，但并不抹去八十线上成功。反例作用要限定到对应结论，避免把部分问题扩大为工具全面无效。"
+      }
+    ],
+    "guided": {
+      "prompt": "写推理评估，按论点、证据、隐含假设、样本遗漏和所需新证据组织。保留八十/百是成功预约，不能说等于八成所有居民已能独立在线。",
+      "criteria": [
+        "推理桥梁明确",
+        "样本范围准确",
+        "反例影响适度"
+      ],
+      "model": "The proposal uses eighty online bookings out of a hundred successful bookings to argue that the desk is unnecessary. That evidence shows online use is common in the records. Removing the desk also assumes other users can switch or have workable alternatives. Failed attempts may be missing from the sample. We need evidence about those users before deciding, rather than treating successful bookings as every resident's ability.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "先复述主张与证据，再说“这需要假设……”并给一个可检验反例；说明反例具体削弱哪部分。",
+      "criteria": [
+        "假设不同于证据",
+        "反例相关",
+        "不全盘夸大"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：课程经理因二十位问卷答复者十八人喜欢录播，主张取消全部现场问答；未回应者与需当场帮助者未知。写假设分析和补证问题，不把十八人喜好当全员能力。",
+      "criteria": [
+        "新调查范围",
+        "取消结论桥梁",
+        "缺样本需补证"
+      ],
+      "model": "Eighteen of twenty respondents prefer recorded lessons, but cancelling every live question session requires more than that preference count. The argument assumes people who need immediate help can use an adequate alternative, and that non-respondents have no different needs. We should ask about those groups and unresolved questions. Their existence could weaken the cancellation claim without making recorded lessons worthless for everyone.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "闭书回答：八十线上证明所有需求者能独立预约吗？反例会否让整个网络工具全无价值？核对不证明与不会。明天选一虚构建议画证据→假设→结论，再写检验假设的问题。也问数据没出现的人是谁；遗漏影响推论范围。辨假设不是猜作者动机，而是找逻辑需要的前提并寻找可支持或削弱它的事实。"
+  },
+  {
+    "id": "reading-information-018",
+    "titleEnglish": "Synthesize the Main Conclusion of a Longer Text",
+    "presentation": "paged",
+    "objectives": [
+      "整合多段信息形成核心结论",
+      "保留不同段落带来的条件和限制"
+    ],
+    "context": "原创虚构口述史项目文章。学习综合总结，不向任何真实人物收集或上传资料。",
+    "input": {
+      "type": "reading",
+      "title": "Keeping Local Stories without Losing Their Context",
+      "english": "A neighbourhood archive began recording short memories of the old street market. The organisers first focused on collecting as many stories as possible. They soon discovered that a large collection was not automatically a useful one: dates were uncertain, several recordings referred to unnamed places, and different speakers remembered the same event differently.\nThe team changed its approach. Each new recording now includes a short context note stating when it was made and which place the speaker describes. Participants choose whether their names may be shown and whether the audio may be shared. An unclear memory is labelled as recollection rather than rewritten as a confirmed historical fact.\nThese steps make the archive easier to interpret, but they do not remove every uncertainty. Some former residents cannot be contacted, and no collection can represent every experience of a changing neighbourhood. The team therefore invites additional perspectives and keeps earlier notes when corrections are added.\nThe project's main lesson is not simply to collect more audio. It is to preserve context, consent and uncertainty alongside the stories, so that later listeners can understand both what the archive contains and what it cannot establish.",
+      "chinese": "档案初求多录市场记忆，发现日期地名不清、同事异忆。改为每录附时间地点语境，参与者选姓名展示及音频共享，含糊记忆标回忆非确认史实。仍有联系不到与代表性限，邀补观点并保早注修订。核心不是更多音频，而是故事与语境同意不确定共同保存。"
+    },
+    "language": {
+      "explanation": "长文主结论要覆盖问题、回应和最终原则，不能只摘首段“收更多”。alongside强调同时保存，rather than区分回忆与确认事实。summary可删例子数量但不能删consent或uncertainty等改变主旨的条件。每段先压成一个功能，再将重复概念合并，用own words保持信息关系，不把拼接原句当综合。",
+      "examples": [
+        [
+          "Quantity alone did not make the archive useful.",
+          "数量本身没使档案可用。"
+        ],
+        [
+          "Context notes help later listeners interpret the stories.",
+          "语境注帮助后人理解。"
+        ],
+        [
+          "The conclusion combines context, consent and uncertainty.",
+          "结论综合语境、同意、不确定。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪个最贴近全文核心结论？",
+        "choices": [
+          "Collect as much audio as possible and remove all doubts",
+          "Preserve stories together with context, consent and uncertainty",
+          "Rewrite every different memory into one certain account"
+        ],
+        "answer": 1,
+        "explanation": "全文从数量问题转向语境同意与不确定共存，并明确不把回忆改事实。只求量或统一删异忆与后几段相反，不能只取开头旧做法作结论。"
+      },
+      {
+        "prompt": "保留修订前备注的作用最符合哪项？",
+        "choices": [
+          "It allows later readers to trace corrections and perspectives",
+          "It proves every old memory is accurate",
+          "It replaces the need for participants' sharing choices"
+        ],
+        "answer": 0,
+        "explanation": "保留早注与新增更正让读者追踪变化和不同观点，不证明所有原记忆真，也不替代分享同意。综合推断须与文中保语境目标一致而非扩大。"
+      }
+    ],
+    "guided": {
+      "prompt": "写全文综合摘要，含最初问题、三项新做法、仍存限制与核心原则。用自己组织的段落，不能仅列故事数量或把参与者同意写成默认公开。",
+      "criteria": [
+        "跨段主旨覆盖",
+        "同意与限制保留",
+        "例子服务核心"
+      ],
+      "model": "The archive learned that collecting more memories did not automatically create a clear historical resource. It added context notes, participant choices about identification and sharing, and labels distinguishing recollection from confirmed fact. Missing voices and conflicting memories remain, so the team invites further perspectives and preserves correction history. Its main conclusion is to keep context, consent and uncertainty with the stories, rather than present a large collection as a complete, certain account.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "用四个提示录一分钟摘要：旧目标、发现问题、改变做法、最终原则。不要逐段照读。",
+      "criteria": [
+        "跨段连贯",
+        "核心不偏",
+        "范围诚实"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：成人学习作品库初求收稿量，后发现作者目标与修订背景缺；改附创作说明、展示选择和版本记录，仍不能代表所有学员。写综合结论，不沿用口述史音频数据。",
+      "criteria": [
+        "作品库新问题",
+        "三做法有联系",
+        "代表性限制"
+      ],
+      "model": "The learning portfolio project found that a large number of submissions was not enough for meaningful interpretation. It began keeping authors' goals, revision context, display choices and version records with each work. The collection still cannot represent every learner. Its central conclusion is that useful portfolios preserve the conditions under which work was made and shared, rather than treating quantity as a complete picture of learning.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "合文回答：全文是否仍主张只求数量？同意和不确定能否从摘要删掉？核对不是与不能。明天读新四段文章每段写功能，再合成四句总述，最后检查有没有保关键条件。也问摘要是否把旧做法当最终建议；转变结构文章常用前后对比，综合必须反映作者最后得出的原则而非最先出现的想法。"
+  },
+  {
+    "id": "reading-information-019",
+    "titleEnglish": "Distinguish Missing Information from Contradiction",
+    "presentation": "illustrated",
+    "objectives": [
+      "按对象时间定义判断是否真正冲突",
+      "把未给信息与相反声明分开"
+    ],
+    "context": "虚构社区舞蹈室三份记录，只有同对象同时间同指标的相反信息才构成这里的明确冲突。",
+    "input": {
+      "type": "reading",
+      "title": "Three Notes about the Same Studio",
+      "english": "Note A, written on Monday for the coming Saturday, says Studio Red has twenty chairs available for that afternoon. Note B, written on Tuesday for the same Saturday afternoon, says Studio Red has sixteen chairs available. If both use the same meaning of available chairs, these figures conflict and require clarification. A newer note may be the update, but its date alone does not explain what changed.\nNote C is a general description of Studio Blue. It mentions a sound system and a wooden floor but says nothing about chair numbers. C does not contradict either count for Studio Red: it concerns a different room and leaves that detail unstated.\nA separate sentence says eighteen people are expected at the dance session. That figure measures participants, not chairs, so it is not another chair-count contradiction. It does show why resolving the Red-room discrepancy matters. Readers should compare room, date, time and definition before labelling statements inconsistent, and should ask for the current usable count rather than silently choose the more convenient number.",
+      "chinese": "A周一说同一周六下午Red二十可用椅，B周二同对象时段十六；定义相同则冲突需问，新日期可能更新但没解释。C是Blue只说音响木地没椅数，不反驳Red。十八是预计人非椅，不是椅数冲突，却使核清重要。先核对象日期指标，别选方便数字。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "STUDIO NOTES / SCOPE AND CONFLICT",
+      "columns": [
+        "Note",
+        "Room / time",
+        "Chair claim"
+      ],
+      "rows": [
+        [
+          "A / Monday",
+          "Red / Sat afternoon",
+          "20 available"
+        ],
+        [
+          "B / Tuesday",
+          "Red / Sat afternoon",
+          "16 available"
+        ],
+        [
+          "C / general",
+          "Blue / no date",
+          "Not stated"
+        ],
+        [
+          "Session",
+          "18 participants",
+          "Different measure"
+        ]
+      ],
+      "alt": "A/B同Red周六下午可用椅二十与十六若定义同则冲突；C另Blue没椅数不冲突；十八人数为不同指标。"
+    },
+    "language": {
+      "explanation": "contradiction需相同对象、时间和指标下不能同时成立，如同一可用椅数20对16。not stated仅缺信息，different room不同范围不能直接对冲。available可能需澄清是否含储藏椅或可用状态，但原文未解释就不自编原因。discrepancy指差异，clarify current count是后续行动；人数与椅数可比较需求却不是同指标矛盾。",
+      "examples": [
+        [
+          "The two Red-room counts conflict if their definitions match.",
+          "定义同则Red两数冲突。"
+        ],
+        [
+          "Blue's chair count is not stated.",
+          "Blue椅数未给。"
+        ],
+        [
+          "Eighteen participants is a different measure.",
+          "十八参与者是另一指标。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪两项需要作为潜在同范围冲突澄清？",
+        "choices": [
+          "A's twenty and B's sixteen available Red chairs for the same time",
+          "C's sound system and Red's wooden floor not mentioned",
+          "Eighteen participants and any room name"
+        ],
+        "answer": 0,
+        "explanation": "A/B同房同周六下午同可用椅定义下数不合，需核。C不同房且未给椅数，人数另一指标，不能所有不同词数一律叫矛盾。"
+      },
+      {
+        "prompt": "哪项最合理的下一步？",
+        "choices": [
+          "Assume C proves there are zero chairs in Red",
+          "Ask for the current usable Red-chair count and reason for the difference",
+          "Choose twenty because it is convenient for eighteen people"
+        ],
+        "answer": 1,
+        "explanation": "应澄清当前可用数与差异原因，不能按方便挑高数。未述非零、不同房信息不反证Red；真正解决需求要取得同范围可核实记录。"
+      }
+    ],
+    "guided": {
+      "prompt": "写资料核对回执，指出A/B冲突前提、C为何不冲突、十八人数与椅不同，并请求当前Red周六可用数。不要猜椅坏了或把较新自动当已验证。",
+      "criteria": [
+        "同范围比较准确",
+        "缺信息不造零",
+        "澄清行动具体"
+      ],
+      "model": "Notes A and B give different available-chair counts for Studio Red on the same Saturday afternoon: twenty and sixteen. If the definitions match, that discrepancy needs clarification. C concerns Studio Blue and gives no chair count, so it doesn't refute either Red figure. The expected eighteen participants measure demand, not chairs. Please confirm Red's current usable count and explain the difference before we commit to the room.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "用一分钟解释冲突、未给、不同指标各一例，再说需要问的准确字段。",
+      "criteria": [
+        "分类依据明确",
+        "不凭方便选数",
+        "问题可核对"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：两份同周一A室投影记录分别一台可用与无可用；B室说明未提投影；十二学员不是投影数。写差异核对，要求当前A室同日可用情况，不自编设备故障原因。",
+      "criteria": [
+        "新设备范围",
+        "未述不等于无",
+        "当前状态需确认"
+      ],
+      "model": "The two Monday records for Room A conflict if one usable projector and no usable projector refer to the same time and definition. Room B's silence about projectors is not a contradictory count for A. Twelve learners measure attendance, not equipment. We should ask for Room A's current Monday projector status and the reason for the discrepancy, rather than invent a fault or choose the convenient record.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "关图回答：C未给椅数是否等于零？十八参与者与十六椅是同一指标矛盾吗？核对不等于与不是。明天写三条新记录，用对象、时间、定义三列对齐再分类冲突或未给。也问较新日期能否解释差异原因；不能自动。先确认比较基础，再请求当前事实，避免无根据地补故事或挑满意数字。"
+  },
+  {
+    "id": "reading-information-020",
+    "titleEnglish": "Combine Sources into a Qualified Recommendation",
+    "presentation": "illustrated",
+    "objectives": [
+      "综合简报时间表与更新形成可行动建议",
+      "追踪来源与未确认条件"
+    ],
+    "context": "虚构成人学习日三份材料，练多来源综合。表内价格、日期及人数只供课程，不代表真实活动报价。",
+    "input": {
+      "type": "reading",
+      "title": "Three Sources for One Learning Day",
+      "english": "Source A is the organiser's brief for a learning day on 18 September. It requires space for twenty-four adults, a screen and access from nine until four. The budget ceiling is two hundred pounds for the room. A short walk from the station is preferred, but not essential.\nSource B is the venue comparison. Room Cedar has thirty seats, a screen and a one-hundred-and-eighty-pound day rate. It is twelve minutes from the station. Room Birch has twenty seats, a screen and a one-hundred-and-sixty-pound day rate, only four minutes away. The comparison is a list of features, not a booking confirmation.\nSource C is Cedar's reply: the room is available on 18 September from ten until four, but access at nine has not been agreed. A staff member will check whether earlier entry can be arranged. Cedar therefore meets the listed size, equipment and budget conditions, but not yet the full confirmed access requirement. Birch fails capacity despite its shorter walk. A useful recommendation should name Cedar as a candidate, identify the remaining access question and avoid treating a reply about ten o'clock as permission to arrive at nine.",
+      "chinese": "A九月十八学习日需二十四人屏幕九至十六，房费上限二百镑，近站偏好。B Cedar三十座屏幕日费一百八十走十二分，Birch二十座屏幕一百六十走四分，非预约。C Cedar当天十到十六可用，九点未同意正查。Cedar其余合但完整时段未确认，Birch容量失败；候选与九点问题须明确。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "LEARNING DAY / REQUIREMENTS AND GAPS",
+      "columns": [
+        "Room",
+        "Seats / screen",
+        "Day GBP",
+        "18 Sep access"
+      ],
+      "rows": [
+        [
+          "Cedar",
+          "30 / yes",
+          "180",
+          "10:00–16:00"
+        ],
+        [
+          "Birch",
+          "20 / yes",
+          "160",
+          "Not confirmed"
+        ],
+        [
+          "Need",
+          "24 / yes",
+          "At most 200",
+          "09:00–16:00"
+        ]
+      ],
+      "alt": "需求24座屏幕日费不超200镑九至十六。Cedar30座屏幕180当天十至十六，九点待核；Birch20座160未确认，容量不足。"
+    },
+    "language": {
+      "explanation": "多来源任务先从A提requirements，再从B比features，最后用C更新特定可用范围，来源作用不同。meets listed conditions不等于fully confirmed，not yet标未完成而非永久不可行。despite指出Birch近但容量不足，budget ceiling是上限非必须花完。建议应引用证据链并明确owner next question，不把三个来源压成一句无条件通过。",
+      "examples": [
+        [
+          "Cedar is within the two-hundred-pound ceiling.",
+          "Cedar在二百镑上限内。"
+        ],
+        [
+          "Access at nine is not yet confirmed.",
+          "九点入场尚未确认。"
+        ],
+        [
+          "Birch fails capacity despite the shorter walk.",
+          "Birch虽近但容量不足。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项综合结论最准确？",
+        "choices": [
+          "Cedar is fully booked from nine because it has enough seats",
+          "Birch is suitable because it is nearest regardless of capacity",
+          "Cedar is a candidate pending nine-o'clock access; Birch is too small"
+        ],
+        "answer": 2,
+        "explanation": "A要求九点入，C仅证十点，Cedar还缺完整时段；Birch二十不足二十四。正确综合须同时满足需求与更新，不能用B参数抹去C时间缺口。"
+      },
+      {
+        "prompt": "下一步应向谁核哪项？",
+        "choices": [
+          "Ask Cedar to confirm 18 September access from nine",
+          "Ask Birch to rename its twenty seats as thirty",
+          "Assume the budget must be spent in full"
+        ],
+        "answer": 0,
+        "explanation": "Cedar员工正在查提前入场，应问当天九点至十六明确确认。改座数名称不增容量，预算上限不要求花满；行动要对应实际缺口。"
+      }
+    ],
+    "guided": {
+      "prompt": "写多来源推荐备忘，按需求、Cedar证据、Birch排除、C更新与下一步组织，注明价格单日英镑与九点尚未同意。不得说已预约或早到许可已经获得。",
+      "criteria": [
+        "三来源各有用途",
+        "硬需偏好分开",
+        "候选与确认不同"
+      ],
+      "model": "The brief requires twenty-four seats, a screen and nine-to-four access on 18 September within a two-hundred-pound room budget. Cedar's thirty seats, screen and one-hundred-and-eighty-pound day rate meet the listed feature and cost requirements. Birch is nearer but too small. Cedar's reply confirms only ten-to-four access, so it remains a candidate. We should ask Cedar to confirm entry from nine before describing the arrangement as complete.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "模拟向组织者口头汇报三来源结论，先推荐状态再证据和缺口，最后说下一步准确问题。",
+      "criteria": [
+        "证据可追踪",
+        "范围限制保留",
+        "行动可执行"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：简报十二人设备课需十四点至十八点和投影、预算一百欧元；X十四座投影九十欧元但回复仅十五点后可用，Y十座八十欧元。写候选与待核，不沿用原日期英镑。",
+      "criteria": [
+        "新人数货币时段",
+        "X缺早一小时",
+        "Y容量失败"
+      ],
+      "model": "The workshop needs twelve seats, a projector and two-to-six access within a hundred-euro budget. X has fourteen seats, a projector and a ninety-euro rate, but its reply confirms access only after three. It is a candidate requiring confirmation of the missing first hour. Y costs less at eighty euros but has only ten seats. Ask X about two-o'clock entry before calling either option suitable or booked.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "不看三来源回答：参数符合是否等于完整时段已确认？预算上限是否必须花完？核对不等于与不是。明天为新活动建需求、来源证据、缺口、行动四栏，把每个数字带上单位日期。也问推荐状态是否比证据更强；候选不能写成已订。综合阅读的完成是给出有依据且知道尚缺什么的行动，不是把所有材料拼成乐观结论。"
+  }
+]

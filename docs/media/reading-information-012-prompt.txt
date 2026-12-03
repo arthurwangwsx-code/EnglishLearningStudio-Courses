@@ -1,0 +1,26 @@
+Original teaching diagram brief
+{
+  "alt" : "来源A三月一介绍通常周五十九点；B三月十二通知仅十四日十九点半。B没座数并非反驳A四十座。",
+  "columns" : [
+    "Source",
+    "Date",
+    "Scope",
+    "Film start"
+  ],
+  "rows" : [
+    [
+      "A brochure",
+      "1 March",
+      "Usual Fridays",
+      "19:00"
+    ],
+    [
+      "B notice",
+      "12 March",
+      "14 March only",
+      "19:30"
+    ]
+  ],
+  "title" : "TWO FICTIONAL SOURCES \/ MATCH THE QUESTION",
+  "type" : "table"
+}

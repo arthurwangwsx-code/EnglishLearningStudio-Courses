@@ -1,0 +1,540 @@
+[
+  {
+    "id": "reading-information-011",
+    "titleEnglish": "Connect Ideas across Paragraphs",
+    "presentation": "paged",
+    "objectives": [
+      "判断段落的原因对比与结果关系",
+      "用证据解释而非仅猜连接词"
+    ],
+    "context": "虚构社区屋顶花园短文，三段分别提出问题、介绍回应、总结变化与限制。",
+    "input": {
+      "type": "reading",
+      "title": "A Garden above the Street",
+      "english": "The community centre's roof used to be an empty paved space. In summer, visitors avoided it because there was nowhere to sit out of the sun. A survey of centre users suggested that people wanted a quiet place to talk after classes.\nThe volunteers therefore installed movable planters and two shaded benches. They chose containers rather than planting directly into the roof, following the building team's requirements. However, the garden cannot stay open when strong winds make the roof unsuitable for visitors.\nSince the garden opened, more class members have stayed for informal conversations. The centre has not counted every visitor, so it cannot say how much total attendance has changed. The project has responded to a reported need, while its wider effect is still being measured.",
+      "chinese": "屋顶原空铺地，夏季无荫人避，调查希望课后安静聊天。志愿者因此放移动盆栽和遮荫长椅，按建筑要求不直接种屋顶；大风不开放。开后更多组员留下聊，但未全面数客流，不能量化总出席变化。"
+    },
+    "language": {
+      "explanation": "段落关系可用功能概括：第一段问题和需求，第二段回应并补限制，第三段观察结果但限定证据。therefore标结果，however标转折，because给原因；没有连接词也可能有逻辑关系，需看内容是否真的支持。more class members不是所有访客精确增幅，结尾限制防止从观察直接跳到全中心客流结论。",
+      "examples": [
+        [
+          "The second paragraph describes a response to the problem.",
+          "第二段说明对问题的回应。"
+        ],
+        [
+          "However introduces a limit on access.",
+          "however引出开放限制。"
+        ],
+        [
+          "The final paragraph reports a change with a measurement limit.",
+          "末段报告变化并限定测量。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "第二段与第一段主要是什么关系？",
+        "choices": [
+          "It gives an unrelated historical story",
+          "It describes a response to the need identified",
+          "It proves all visitors dislike gardens"
+        ],
+        "answer": 1,
+        "explanation": "第一段说明无荫与聊天需求，第二段用因此介绍盆栽长椅回应。不是无关历史，也没证明所有人喜恶；关系由实际内容支持而非只看一个词。"
+      },
+      {
+        "prompt": "结尾未全面计数的作用是什么？",
+        "choices": [
+          "It limits claims about the size of attendance change",
+          "It cancels the existence of the benches",
+          "It proves no one used the garden"
+        ],
+        "answer": 0,
+        "explanation": "未全面计数限制可量化总客流结论，但不抹掉设施或课后交谈观察。段尾常用限制调整前面结果的范围，不能把谨慎表达读成完全没效果。"
+      }
+    ],
+    "guided": {
+      "prompt": "写三句段落功能摘要再加一句总体结论，涵盖问题、回应、观察及计数限制。用至少一个因果和一个对比连接，不宣称精确客流提升。",
+      "criteria": [
+        "三段功能对应",
+        "逻辑连接有依据",
+        "测量限制保留"
+      ],
+      "model": "The first paragraph explains why the roof was unpopular and identifies a need for a quiet meeting place. The second describes the volunteers' response, while also noting a wind-related restriction. The final paragraph reports more informal conversations but limits claims about total attendance. Overall, the garden addresses a stated need, although its wider impact has not yet been fully measured.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "只看问题、回应、限制三个提示复述文章关系，再指出哪个句子阻止过度结论。",
+      "criteria": [
+        "不是逐词复述",
+        "逻辑顺序清楚",
+        "限制有文本依据"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：图书角原太暗少人用，志愿者加台灯；之后有人停留更久但没系统计数。写三段功能的简短摘要，保留观察与量化不同，不沿用屋顶天气。",
+      "criteria": [
+        "图书角新因果",
+        "回应对应问题",
+        "不虚构增幅"
+      ],
+      "model": "The opening identifies poor lighting as a reason people avoided the reading corner. The next section explains the response: volunteers added desk lamps. The ending notes that some readers now stay longer, but no systematic count has been made. The structure moves from problem to action to a qualified observation, rather than proving a precise increase in use.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "离文回答：第二段是原因还是回应？结尾限制是否否定所有观察？核对回应与不是。明天给新三段短文各写五字功能，再用箭头连原因、对比或结果。也问连接词是否与实际内容一致；不要见therefore就接受无证据因果。段落阅读要建立信息关系，同时保留作者对结果范围的限定。"
+  },
+  {
+    "id": "reading-information-012",
+    "titleEnglish": "Compare Two Sources by Date and Scope",
+    "presentation": "illustrated",
+    "objectives": [
+      "比较不同来源的适用日期与信息范围",
+      "识别新旧资料并据问题选来源"
+    ],
+    "context": "两份虚构社区影院信息，一份介绍册一份当周通知。不是看到新日期就全盘否定旧资料，须逐项比范围。",
+    "input": {
+      "type": "reading",
+      "title": "The Brochure and the Weekly Notice",
+      "english": "Source A is the cinema's printed spring brochure, dated 1 March. It says the small screen has forty seats and that Friday films usually begin at seven. It also describes the step-free entrance beside the box office.\nSource B is the cinema's notice dated 12 March for the screening on Friday, 14 March. It says that this film begins at seven thirty because of a discussion beforehand. It confirms that the small screen is being used and asks visitors to arrive at the box office entrance. The weekly notice does not give a seat count.\nFor the exact starting time of this Friday's film, the specific weekly notice is more useful. Its silence about the seat count does not, by itself, contradict the brochure's forty-seat description.",
+      "chinese": "A三月一春册：小厅四十座，周五通常七点，售票处旁无台阶入口。B三月十二针对十四日：该片七点半开始，之前讨论，仍小厅，售票口入口，未写座数。精确本场用B，但未写座数不等于反驳四十座。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "TWO FICTIONAL SOURCES / MATCH THE QUESTION",
+      "columns": [
+        "Source",
+        "Date",
+        "Scope",
+        "Film start"
+      ],
+      "rows": [
+        [
+          "A brochure",
+          "1 March",
+          "Usual Fridays",
+          "19:00"
+        ],
+        [
+          "B notice",
+          "12 March",
+          "14 March only",
+          "19:30"
+        ]
+      ],
+      "alt": "来源A三月一介绍通常周五十九点；B三月十二通知仅十四日十九点半。B没座数并非反驳A四十座。"
+    },
+    "language": {
+      "explanation": "usually给一般规律，for the screening on…给具体一次范围；对准确本场时间，针对日期的新通知较相关。not mentioned不等于contradicted，缺一个字段不能证明另一来源错。来源比较需核作者、日期、对象与问题，更新可能只改时间，不自动使座位、入口等全部失效；不同类型信息可分别引用最适来源。",
+      "examples": [
+        [
+          "The brochure gives the usual starting time.",
+          "介绍册给通常开始点。"
+        ],
+        [
+          "The notice covers one specific screening.",
+          "通知针对单场放映。"
+        ],
+        [
+          "No seat count is given; that isn't a contradiction.",
+          "未给座数，不等于矛盾。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "十四日电影准确开始时间该用哪个？",
+        "choices": [
+          "The usual seven from A regardless of B",
+          "The specific seven thirty from B",
+          "Neither, because both must be false"
+        ],
+        "answer": 1,
+        "explanation": "B明确该场七点半且解释讨论原因，A只是通常周五。特定适用范围与较新通知使B更直接回答本场，不需因此宣布所有来源全错。"
+      },
+      {
+        "prompt": "B不写座数能推出什么？",
+        "choices": [
+          "It proves the small screen has no seats",
+          "It contradicts forty seats automatically",
+          "It leaves that detail unstated and doesn't itself refute A"
+        ],
+        "answer": 2,
+        "explanation": "B缺座数字段，并非说不是四十座，也不是零座。区分缺信息与相互矛盾，才能结合多来源而不是把沉默当反证。"
+      }
+    ],
+    "guided": {
+      "prompt": "给同伴写出发前摘要，报十四日七点半、小厅、售票口入口，说明座数来自A而B没给。解释为何用B时间，不能把A所有字段一并作废。",
+      "criteria": [
+        "来源日期范围清楚",
+        "冲突与缺省区分",
+        "实际安排准确"
+      ],
+      "model": "For the film on 14 March, use the weekly notice's seven-thirty start, rather than the brochure's usual seven. The notice confirms the small screen and box office entrance. The brochure describes forty seats, while the notice gives no count. That omission isn't a contradiction; the sources answer different questions at different levels of detail.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "用一分钟比较两来源，先说问题是什么，再选相应来源，最后说明一项未知或未冲突细节。",
+      "criteria": [
+        "按问题选来源",
+        "日期不混",
+        "不把沉默当反证"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：一月泳池册写通常八点开四泳道，二月针对某周二通知写十点开因维护、未写泳道。写访问摘要，区分该日时间变化与泳道未给，不当现实营业建议。",
+      "criteria": [
+        "泳池新来源",
+        "具体例外优先",
+        "未知不夸大"
+      ],
+      "model": "For that Tuesday, follow the specific February notice and arrive after ten, not the brochure's usual eight. The change is linked to maintenance. The January brochure describes four lanes, but the later notice doesn't mention the lane count. We should not turn that omission into a claim that the pool has no lanes or that every brochure detail is wrong.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "关图回答：通常七点能覆盖特定七点半通知吗？未写座数是否矛盾？核对本场用特定通知与不是。明天给两份虚构资料标日期、范围、来源和字段，按不同问题各选一次。也问较新是否自动更可靠所有事实；不自动，需要相关性和具体内容。比较来源要逐项做，避免非黑即白地整份接受或整份删除。"
+  },
+  {
+    "id": "reading-information-013",
+    "titleEnglish": "Match a Claim to Its Evidence",
+    "presentation": "paged",
+    "objectives": [
+      "识别观点与支持它的具体证据",
+      "判断证据能支持到什么范围"
+    ],
+    "context": "虚构成人中心可重复使用杯项目，数字仅供阅读推理，不声称真实环境研究结果。",
+    "input": {
+      "type": "reading",
+      "title": "Did the Cup Shelf Help?",
+      "english": "The centre manager argues that a shelf of reusable cups has reduced disposable cup use during evening classes. Her evidence is a simple count: in the first week, staff put out one hundred disposable cups; in the fourth week, they put out sixty. The number of evening class visitors was similar in those two weeks. Several tutors also reported that learners were taking cups from the new shelf.\nThese details support the idea that disposable cup use may have fallen at those sessions. However, the count records cups put out, not every cup actually used or thrown away. The manager has no figures for daytime events or for washing costs. A reasonable summary should keep the useful evidence and its limits, rather than claim the shelf has solved all waste problems across the whole centre.",
+      "chinese": "经理主张晚课可重复杯架减少一次杯。首周摆一百，第四周六十，访客数相近，教师观察学员拿架杯。支持晚场可能减少，但数的是摆出非实际用丢，没白天或清洗费数据，不能称全中心废物问题解决。"
+    },
+    "language": {
+      "explanation": "claim是作者想让读者接受的观点，evidence是具体数值或观察，reasoning说明二者如何相连。similar visitors减少人数差别的另一解释，但并未排除所有因素。put out不等于used/thrown away，测量对象必须原样保留。may/suggest/support限定强度，避免把局部前后比较扩大成全面因果证明。",
+      "examples": [
+        [
+          "The claim concerns evening disposable cup use.",
+          "主张针对晚课一次杯使用。"
+        ],
+        [
+          "The count records cups put out.",
+          "计数是摆出的杯。"
+        ],
+        [
+          "The evidence suggests a reduction, with limits.",
+          "证据提示减少，但有限制。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项是支持主张的具体证据？",
+        "choices": [
+          "Reusable cups are always perfect for every setting",
+          "The put-out count fell from one hundred to sixty with similar visitors",
+          "All centre waste has disappeared"
+        ],
+        "answer": 1,
+        "explanation": "首与第四周摆出数下降且人数相近为具体相关证据。完美与全废物消失是文本未给的过度断言，不能因倾向项目就把评价当测量。"
+      },
+      {
+        "prompt": "哪项是关键测量限制？",
+        "choices": [
+          "They counted cups put out, not every cup used or discarded",
+          "The centre had no classes at all",
+          "The text proves washing costs are zero"
+        ],
+        "answer": 0,
+        "explanation": "记录摆出的杯不能等同全部使用或丢弃，也没有清洗成本。限制不意味着证据全无价值，而是告诉读者可支持的结论范围。"
+      }
+    ],
+    "guided": {
+      "prompt": "写评估摘要，先主张再两条证据，最后至少两限制。保留晚课、两周比较、摆出数，不把它改成已证明垃圾或费用全面下降。",
+      "criteria": [
+        "主张证据分明",
+        "测量对象准确",
+        "结论范围适度"
+      ],
+      "model": "The manager claims the cup shelf reduced disposable cup use during evening classes. Staff put out one hundred cups in week one and sixty in week four, with similar visitor numbers; tutors also saw learners use the shelf. This supports a possible reduction, but the count measures cups put out, not all waste. Daytime use and washing costs remain unmeasured.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "口述一个观点、一条支持证据与一条限制，避免先说个人赞成就跳过数据对象。",
+      "criteria": [
+        "证据具体",
+        "推理有关联",
+        "限制不等于全盘否定"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：图书角增灯后某晚借出从二十到三十本、人数相近，但只观察两晚且未数阅读时长。写主张证据限制，不把借出数直接当学习效果。",
+      "criteria": [
+        "新借书数据",
+        "观察范围保留",
+        "学习效果不替换"
+      ],
+      "model": "The librarian suggests that the new lamps encouraged borrowing. On the two observed evenings, loans rose from twenty to thirty while visitor numbers were similar. That is relevant evidence, but two evenings cannot establish a lasting effect. The count measures borrowed books, not reading time or learning gains, so the conclusion should remain limited to the observed borrowing pattern.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "合文回答：一百到六十数的是什么？人数相近是否排除所有其他原因？核对摆出杯与没有。明天用一项虚构前后数据写主张、证据、解释、限制四句。也问我是否换了指标，把摆出当垃圾或借出当学习；指标偷换会让看似精确的结论失真。证据阅读需同时知道数据支持什么与尚未支持什么。"
+  },
+  {
+    "id": "reading-information-014",
+    "titleEnglish": "Read a Chart Together with Its Caption",
+    "presentation": "illustrated",
+    "objectives": [
+      "结合坐标单位与图注读柱状图",
+      "区分描述趋势和解释原因"
+    ],
+    "context": "原创虚构读书会四周签到人数柱图。不同周计到场人次，不跟踪每个独立学习者或成果。",
+    "input": {
+      "type": "reading",
+      "title": "Four Weeks of a Reading Club",
+      "english": "The chart shows sign-ins at four weekly adult reading-club meetings: twelve in week one, eighteen in week two, fifteen in week three and twenty-one in week four. The vertical axis begins at zero and counts people present at each meeting. A person attending every week is counted once in each week's total.\nThe caption says a reminder message was introduced before week two. It also notes that week three took place during a local festival. These details may help readers ask useful questions, but they do not isolate the reason for each change. Attendance rose overall between the first and last meetings, with a decrease in week three. The chart does not report test scores, reading ability or the number of unique people across all four weeks. Add the totals only if you want attendances, not distinct individuals.",
+      "chinese": "四周签到十二、十八、十五、二十一，纵轴零起每次到场人。每周同一人可重复计。第二周前有提醒，第三周地方节，供问原因但非隔离因果。首末总体上升，中间第三降；无分数能力或四周独立人数。相加得人次非独立人。"
+    },
+    "diagram": {
+      "type": "bars",
+      "title": "FICTIONAL READING CLUB / WEEKLY SIGN-INS",
+      "columns": [
+        "Week",
+        "People present"
+      ],
+      "rows": [
+        [
+          "Week 1",
+          "12"
+        ],
+        [
+          "Week 2",
+          "18"
+        ],
+        [
+          "Week 3",
+          "15"
+        ],
+        [
+          "Week 4",
+          "21"
+        ]
+      ],
+      "unit": "People present per meeting",
+      "yMaximum": 24,
+      "yStep": 6,
+      "alt": "零起柱状图四周签到人数十二、十八、十五、二十一；同一人可多周重复。首末增加但第三周下降；不是独立总人数或能力测评。"
+    },
+    "language": {
+      "explanation": "图表先读title、axis、unit和caption，再比较数。rose from…to…报首末，fell by three报变化量，不把by和to混用。people per meeting与unique people不同，相加六十六是到场人次不是六十六个独立人。caption里的提醒与节日是可能相关背景，不单凭同时出现就证明因果；图文共同限定可做结论。",
+      "examples": [
+        [
+          "Attendance rose from twelve to twenty-one overall.",
+          "首末到场由十二升二十一。"
+        ],
+        [
+          "It fell by three in week three.",
+          "第三周减少三人。"
+        ],
+        [
+          "The totals count attendances, not unique individuals.",
+          "总和是人次非独立个人。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪个趋势描述准确？",
+        "choices": [
+          "Attendance rose every single week",
+          "It rose overall, with a fall in week three",
+          "Week four had fewer sign-ins than week one"
+        ],
+        "answer": 1,
+        "explanation": "十二十八十五二十一首末升，但十八到十五是下降，不能说每周都升。趋势描述须保中间变化，而不只凭首末方向概括所有周。"
+      },
+      {
+        "prompt": "把四周数相加得到什么？",
+        "choices": [
+          "Sixty-six unique people proven",
+          "A pronunciation score",
+          "Sixty-six attendances, with people possibly repeated"
+        ],
+        "answer": 2,
+        "explanation": "同人每周可签到，和六十六是人次，未跟踪独立身份。图轴不测能力或发音；单位和重复计数说明决定总和能表示什么。"
+      }
+    ],
+    "guided": {
+      "prompt": "写图表摘要，报四周值、首末变化和第三周下降，说明相加是人次及提醒不能单独证因果。至少一句引用图注限制，不把图读成成绩或独立学员总数。",
+      "criteria": [
+        "值趋势完整",
+        "单位不偷换",
+        "原因谨慎解释"
+      ],
+      "model": "Weekly sign-ins were twelve, eighteen, fifteen and twenty-one. Attendance rose overall by nine, but fell by three in week three. The total of sixty-six counts attendances, not unique people. The caption mentions a new reminder and a local festival; these are useful context, but the chart alone does not prove what caused each change or measure reading gains.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "看图录一段三十秒摘要，先单位再趋势，再说一项不能由图得出的结论。",
+      "criteria": [
+        "坐标单位准确",
+        "by/to不混",
+        "限制具体"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：四次修理活动到场八、十、九、十三，同人可重复，第二次前海报宣传。写趋势与人次总和限制，不把宣传直接当唯一增长原因。",
+      "criteria": [
+        "新四数与趋势",
+        "四十人次非独立人",
+        "因果不超推"
+      ],
+      "model": "The four repair sessions recorded eight, ten, nine and thirteen attendances. The first-to-last rise was five, with a small fall at the third session. Their sum is forty attendances, not necessarily forty different people. A poster appeared before session two, but these observations alone cannot establish it as the sole reason for the changes.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "遮图回答：第三周比第二周变多少？四周相加是不是独立人数？核对少三与不是。明天画一组新四数，先说单位和起点，再说首末与中间例外。也问背景同现是否等于因果；不是。图读得准不仅是算术正确，还要保留计数方法、重复可能和图注对解释的限制。"
+  },
+  {
+    "id": "reading-information-015",
+    "titleEnglish": "Turn a Work Brief into an Accurate Action",
+    "presentation": "dialogue",
+    "objectives": [
+      "从工作说明整合要求与负责人",
+      "识别满足与不满足条件的选项"
+    ],
+    "context": "阅读虚构同事对培训场地简报的讨论记录。可选朗读，先凭文本标硬要求、偏好与待确认。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Ari",
+        "b": "Mei"
+      },
+      "turns": [
+        [
+          "a",
+          "The brief says our training group has eighteen people and needs a projector. A room near the station is preferred, but capacity is essential.",
+          "简报十八人要投影，近站优先但容量硬需。"
+        ],
+        [
+          "b",
+          "Room A has twenty seats and a projector. It is a fifteen-minute walk from the station and costs eighty pounds for the afternoon.",
+          "A二十座有投影，走十五分钟，下午八十镑。"
+        ],
+        [
+          "a",
+          "Room B is only five minutes away and costs seventy pounds, but it has sixteen seats. It doesn't meet the group-size requirement.",
+          "B五分钟七十镑但十六座，不满足人数。"
+        ],
+        [
+          "b",
+          "The brief also says we must confirm access from one until five on 9 July. Neither listing states the available date, so we still need that check.",
+          "还需七月九日一点到五点，两清单无日期需问。"
+        ],
+        [
+          "a",
+          "Then Room A is the better candidate on the listed features, not a confirmed booking. I'll ask the venue about the date and access hours.",
+          "A是已列条件更好候选，不是已订，我问日期时段。"
+        ],
+        [
+          "b",
+          "I'll prepare the request with the eighteen-person count and projector need. We shouldn't call B suitable just because its walk is shorter.",
+          "我写十八人与投影要求，别因B近就叫合适。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "brief里的needs/essential通常给硬要求，preferred给可权衡偏好；不能把近站优先压过实际坐不下。listing states与still need check区分资料已给和待确认。candidate不是booking，满足列出的容量设备也不证明指定日期可用。工作阅读可建需求→证据→缺口→行动四步，让比较直接生成准确询问。",
+      "examples": [
+        [
+          "Capacity is essential; distance is a preference.",
+          "容量硬需，距离偏好。"
+        ],
+        [
+          "Room A meets the listed size requirement.",
+          "A满足已列人数要求。"
+        ],
+        [
+          "Availability on 9 July still needs confirmation.",
+          "七月九日可用仍需确认。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "为何B虽近仍不满足简报？",
+        "choices": [
+          "It costs more than A",
+          "It has sixteen seats for eighteen people",
+          "The brief forbids every near-station room"
+        ],
+        "answer": 1,
+        "explanation": "十六座不足十八人是硬要求失败；B还更便宜，距离是偏好而非禁令。不能只选一项醒目优点忽略必须满足条件。"
+      },
+      {
+        "prompt": "A现在能称什么？",
+        "choices": [
+          "A candidate, pending the date and access check",
+          "A fully confirmed booking for 9 July",
+          "A room with no projector"
+        ],
+        "answer": 0,
+        "explanation": "容量投影合适但清单未给指定日期时段，须问后才可确认。candidate与confirmed状态不同，现有信息不能凭适配参数替代实际预约。"
+      }
+    ],
+    "guided": {
+      "prompt": "给负责人写场地阅读结论，区分硬需与偏好，对比A/B，列七月九日十三至十七可用待确认并指定下一步询问。保留每下午英镑价格，不宣称订成。",
+      "criteria": [
+        "硬需优先",
+        "数据与单位准确",
+        "状态行动明确"
+      ],
+      "model": "For eighteen people needing a projector, Room A is the stronger listed candidate: twenty seats, a projector and an eighty-pound afternoon rate. Room B is closer and cheaper at seventy pounds, but its sixteen seats are insufficient. Neither listing confirms 9 July from one to five. Ari will ask about that availability before we describe any room as booked.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "向同伴口头汇报适合哪个、为什么、还缺什么、谁去问，回看简报核四项。",
+      "criteria": [
+        "推荐有证据",
+        "限制保留",
+        "行动责任清楚"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：十二人录音培训需安静房和插座，X十四座有插座但噪声未知，Y十座安静。写候选与缺口，周三可用都未给，不把X所有条件已满足。",
+      "criteria": [
+        "新需求完整",
+        "噪声未知不跳过",
+        "日期仍待问"
+      ],
+      "model": "The session needs twelve seats, power sockets and a quiet room. X has fourteen seats and sockets, but its noise level is unknown. Y is quiet but has only ten seats, so it fails the capacity requirement. X is a candidate requiring further checks, not a confirmed solution. We must ask about noise and Wednesday availability before booking.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "不看记录回答：preferred能否随意压过essential？A合列参数是否证明已订？核对不能与不证明。明天给新简报列硬需、偏好、候选证据与缺口四栏，再写一条由负责人执行的询问。也问未知是否被我默认为满足；空白不是通过。职场资料阅读要让推荐、确认和行动状态保持一致，避免好看的比较变成错误承诺。"
+  }
+]

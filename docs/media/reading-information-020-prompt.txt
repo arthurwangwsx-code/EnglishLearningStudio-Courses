@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "需求24座屏幕日费不超200镑九至十六。Cedar30座屏幕180当天十至十六，九点待核；Birch20座160未确认，容量不足。",
+  "columns" : [
+    "Room",
+    "Seats \/ screen",
+    "Day GBP",
+    "18 Sep access"
+  ],
+  "rows" : [
+    [
+      "Cedar",
+      "30 \/ yes",
+      "180",
+      "10:00–16:00"
+    ],
+    [
+      "Birch",
+      "20 \/ yes",
+      "160",
+      "Not confirmed"
+    ],
+    [
+      "Need",
+      "24 \/ yes",
+      "At most 200",
+      "09:00–16:00"
+    ]
+  ],
+  "title" : "LEARNING DAY \/ REQUIREMENTS AND GAPS",
+  "type" : "table"
+}

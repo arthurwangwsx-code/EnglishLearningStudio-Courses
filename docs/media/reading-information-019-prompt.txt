@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "A\/B同Red周六下午可用椅二十与十六若定义同则冲突；C另Blue没椅数不冲突；十八人数为不同指标。",
+  "columns" : [
+    "Note",
+    "Room \/ time",
+    "Chair claim"
+  ],
+  "rows" : [
+    [
+      "A \/ Monday",
+      "Red \/ Sat afternoon",
+      "20 available"
+    ],
+    [
+      "B \/ Tuesday",
+      "Red \/ Sat afternoon",
+      "16 available"
+    ],
+    [
+      "C \/ general",
+      "Blue \/ no date",
+      "Not stated"
+    ],
+    [
+      "Session",
+      "18 participants",
+      "Different measure"
+    ]
+  ],
+  "title" : "STUDIO NOTES \/ SCOPE AND CONFLICT",
+  "type" : "table"
+}

@@ -77,6 +77,9 @@ def audit(rows, plan, require_complete=False):
         if p['categoryId'] == 'pronunciation-listening':
             require('pronunciation' in m['skills'] and 'listening' in m['skills'] and source['type']=='dialogue',
                     'pronunciation lessons need declared skills and playable dialogue input')
+        if p['categoryId'] == 'reading-information':
+            require('reading' in m['skills'] and all(b.get('skill')=='reading' for b in blocks if b['type']=='choice'),
+                    'reading lessons need declared reading skills and text-grounded reading checks')
         require(sum(b['type']=='writing' for b in blocks)>=2 and any(b['type']=='speaking' for b in blocks), 'missing guided/transfer or oral practice')
         if row['presentation']=='illustrated':
             if row['diagram'].get('type') == 'bars': validate_bar_data(row['diagram'])

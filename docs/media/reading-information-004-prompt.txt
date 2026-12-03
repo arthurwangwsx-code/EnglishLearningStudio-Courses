@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "成人中心周六表：绘画10点1小时6英镑，园艺11点2小时4英镑，桌游14点1小时0英镑；价格为每人单次含材料。",
+  "columns" : [
+    "Activity",
+    "Start",
+    "Hours",
+    "GBP"
+  ],
+  "rows" : [
+    [
+      "Drawing",
+      "10:00",
+      "1",
+      "6"
+    ],
+    [
+      "Gardening",
+      "11:00",
+      "2",
+      "4"
+    ],
+    [
+      "Board games",
+      "14:00",
+      "1",
+      "0"
+    ]
+  ],
+  "title" : "SATURDAY \/ PER PERSON PER SESSION",
+  "type" : "table"
+}

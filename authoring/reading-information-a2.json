@@ -1,0 +1,544 @@
+[
+  {
+    "id": "reading-information-006",
+    "titleEnglish": "Find an Email's Main Purpose",
+    "presentation": "paged",
+    "objectives": [
+      "先抓短邮件目的再找支持细节",
+      "区分主要请求与背景信息"
+    ],
+    "context": "虚构社区读书会邮件，主题并非所有细节都有同等优先级。先读开头与行动句，再核地点变化。",
+    "input": {
+      "type": "reading",
+      "title": "Subject: Please Use the Side Entrance on Tuesday",
+      "english": "Hi everyone, our Tuesday book club will meet at the usual time of seven. The main entrance is being painted, so please use the side entrance beside the garden. A volunteer will be there from six forty-five to show you the way. We are still using Room Four, and this month's book has not changed. If you arrive early, you can wait in the garden, but please keep the path clear. This change is for Tuesday only. Thanks for helping us keep the entrance work separate from the evening activity. Best, Mina.",
+      "chinese": "周二读书会仍七点，主入口刷漆，请走花园旁侧门，六点四十五起志愿者指路。四号室与本月书不变，早到可等花园但别挡路。仅周二改入口。"
+    },
+    "language": {
+      "explanation": "main purpose问作者为何发邮件，不是挑出现最多的名词。主题Please use…与开头入口施工给主要行动，usual time和still说明未改细节。for Tuesday only限制适用；so连接原因结果。先用一句话概括需要读者做什么，再补时间地点，避免把辅助信息“花园可等待”当邮件主要目标。",
+      "examples": [
+        [
+          "The main purpose is to explain a temporary entrance change.",
+          "主要目的是说明临时入口变化。"
+        ],
+        [
+          "The time and room stay the same.",
+          "时间房间不变。"
+        ],
+        [
+          "Use the side entrance on Tuesday only.",
+          "仅周二使用侧门。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "邮件主要目的是什么？",
+        "choices": [
+          "To choose a new book",
+          "To explain which entrance to use on Tuesday",
+          "To cancel the club permanently"
+        ],
+        "answer": 1,
+        "explanation": "主题和行动句集中侧门临时变化，书和时间明确未变，也无永久取消。主旨应覆盖核心请求，不能把一个背景细节或不存在的取消当总结。"
+      },
+      {
+        "prompt": "哪项保持原样？",
+        "choices": [
+          "The entrance route",
+          "The paint colour described in detail",
+          "The seven o'clock start and Room Four"
+        ],
+        "answer": 2,
+        "explanation": "原文usual time seven、still Room Four明确不变；入口暂改，漆色未给。扫描细节时要注意still/not changed等状态词，不只记数字。"
+      }
+    ],
+    "guided": {
+      "prompt": "给没读邮件的朋友写简短摘要，先一句主要行动，再补原因、七点四室不变与仅周二适用。可提志愿者时段，但不能把等花园当主要目的。",
+      "criteria": [
+        "主旨先行",
+        "变与不变清楚",
+        "临时范围保留"
+      ],
+      "model": "Use the side entrance beside the garden for Tuesday's book club because the main entrance is being painted. The session still starts at seven in Room Four, and the book is unchanged. A volunteer can guide you from six forty-five. The entrance change applies to Tuesday only.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "先用一句话说邮件目的，再口头补两个支持细节。回听是否变成无顺序地读出所有词。",
+      "criteria": [
+        "核心请求明确",
+        "支持细节准确",
+        "不添取消信息"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：绘画组邮件请周六带旧衬衫防颜料，时间十点和二号室不变，围裙本次不提供。写主旨摘要与两个细节，不沿用入口施工。",
+      "criteria": [
+        "新邮件目的明确",
+        "准备要求准确",
+        "时间房间不变"
+      ],
+      "model": "The email asks us to bring an old shirt to Saturday's painting session because aprons won't be provided this time. The activity still starts at ten in Room Two. Its purpose is to help participants prepare suitable clothing, not to change the room or announce a new starting time.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "闭文回答：主旨一定是最长一句吗？这封邮件改变时间还是入口？核对不一定与入口。明天阅读新短邮件先写读者需做什么，再找两个支持细节和一个未变项。也问only限制哪天；别把临时变化扩展为永久规定。抓主旨后再查细节，能让摘要既简短又足以指导到场。"
+  },
+  {
+    "id": "reading-information-007",
+    "titleEnglish": "Follow Instructions in the Right Order",
+    "presentation": "illustrated",
+    "objectives": [
+      "按步骤读取操作说明",
+      "识别前提条件和完成信号"
+    ],
+    "context": "虚构借书柜操作，只是英语信息排序，不要求输入真实证件或扫描任何链接。",
+    "input": {
+      "type": "reading",
+      "title": "Borrow a Book from the Community Cabinet",
+      "english": "First, choose a book and check that the borrowing card is inside its cover. If the card is missing, ask the desk before taking the book. Next, write the book title and today's date on the cabinet sheet. You don't need to write your home address. Then place the borrowing card in the box marked Out. Take the book only after these steps are complete. When you return it, put the card back inside and mark Returned on the sheet. A blank line does not mean the book has been recorded as borrowed.",
+      "chinese": "先选书查封面内借阅卡，缺卡先问总台。再在柜表写书名今日日期，不需住址。卡放Out盒后方可拿书。还书卡放回、表标Returned；空行不等于借阅已登记。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "BOOK CABINET / BORROWING ORDER",
+      "columns": [
+        "Step",
+        "Action",
+        "Check"
+      ],
+      "rows": [
+        [
+          "1",
+          "Choose book",
+          "Card inside?"
+        ],
+        [
+          "2",
+          "Record title / date",
+          "No home address"
+        ],
+        [
+          "3",
+          "Card into Out box",
+          "Then take book"
+        ],
+        [
+          "Return",
+          "Replace card",
+          "Mark Returned"
+        ]
+      ],
+      "alt": "借书顺序：选书查卡，缺卡先问；登记书名日期无需住址；卡放Out后才拿书；还书放回卡并标Returned。"
+    },
+    "language": {
+      "explanation": "first/next/then组织步骤，only after明确先完成再行动；if card missing是例外分支，不应跳过继续。marked Out里的marked说明盒标签，不是要求写住址。when return引出归还流程，与借走步骤不同。读操作文要同时找顺序、条件、记录完成标志，不因看到一个空白表格就假定已经成功登记。",
+      "examples": [
+        [
+          "Check the card before taking the book.",
+          "拿书前查卡。"
+        ],
+        [
+          "Take it only after recording the title and date.",
+          "登记书名日期后才拿。"
+        ],
+        [
+          "Mark Returned when you bring it back.",
+          "带回时标已归还。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "卡片缺失时应先做什么？",
+        "choices": [
+          "Take the book and ignore it",
+          "Write a home address",
+          "Ask at the desk"
+        ],
+        "answer": 2,
+        "explanation": "if card missing后给明确先问总台分支，不能跳到拿书。住址不需要，补私人信息也不能替代缺卡处理，步骤条件须一起读。"
+      },
+      {
+        "prompt": "什么时候可拿走书？",
+        "choices": [
+          "After the listed borrowing steps are complete",
+          "As soon as you see a blank line",
+          "Before choosing a book"
+        ],
+        "answer": 0,
+        "explanation": "only after这些步骤完成才拿书，空行不是登记完成信号。顺序词与限制共同决定行动时间，不能把出现表格等同操作成功。"
+      }
+    ],
+    "guided": {
+      "prompt": "给新读者写借走与归还简要说明，保留缺卡先问、登记书名日期、不写住址、卡入Out后取书及归还标记。用顺序词，不复制成无条件清单。",
+      "criteria": [
+        "条件分支保留",
+        "步骤有先后",
+        "完成标记清楚"
+      ],
+      "model": "First choose a book and check its card. If the card is missing, ask the desk. Next record the title and date, without your home address. Put the card in the Out box, then take the book. On return, replace the card and mark Returned on the sheet.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "看流程图口头教同伴借书，再加入缺卡怎么办。回听对方是否知道哪一步后才能拿书。",
+      "criteria": [
+        "顺序自然",
+        "例外可处理",
+        "借还不混"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：借桌游先查盒内清单，少件先问；写游戏名日期、借用牌放Borrowed盒后拿走；归还补牌并标Returned。写流程，不加入住址或收费等未给规则。",
+      "criteria": [
+        "桌游新物件",
+        "少件分支明确",
+        "借还完成信号"
+      ],
+      "model": "Choose a game and check the contents list first. If a piece is missing, ask the desk before borrowing. Record the game name and date, then put its loan tag in the Borrowed box. Take it after completing those steps. When returning it, replace the tag and mark Returned.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "关图回答：only after表达先做还是随时做？缺卡能按正常流程直接拿吗？核对先完成与不能。明天把一份新说明画成顺序加例外两条线，再找最终完成标记。也问归还流程是否和借走完全一样；并不一样。操作阅读要追踪状态变化，不能因页面出现按钮或空表就宣称已办成。"
+  },
+  {
+    "id": "reading-information-008",
+    "titleEnglish": "Separate Facts from Opinions",
+    "presentation": "dialogue",
+    "objectives": [
+      "区分可核实陈述与个人评价",
+      "识别评价中包含的事实依据"
+    ],
+    "context": "两位成人阅读虚构咖啡馆简评，练事实和意见区分。事实陈述仍可能需要来源核实，不因语气肯定就自动真实。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Nell",
+        "b": "Omar"
+      },
+      "turns": [
+        [
+          "a",
+          "This review says the cafe opens at eight and has twelve tables. Those are claims we can check with the cafe.",
+          "评论说八点开、十二桌，可向店核。"
+        ],
+        [
+          "b",
+          "It also says it is the nicest cafe in town. That's the writer's opinion, not a count we can verify in the same way.",
+          "还说全镇最好，是评价，非同样能数。"
+        ],
+        [
+          "a",
+          "The writer calls the room peaceful because there was no music during her visit. The missing music is one observation; peaceful is her response.",
+          "因当次无音乐称安宁，前是观察后是感受。"
+        ],
+        [
+          "b",
+          "Another visitor might like music and judge it differently. We shouldn't treat one person's preference as everyone's experience.",
+          "有人喜欢音乐会评价不同，别当人人体验。"
+        ],
+        [
+          "a",
+          "So we can keep the opening time separate from the rating, and check whether the time is still current.",
+          "将时间评分分开，再查时间是否现行。"
+        ],
+        [
+          "b",
+          "Yes. A factual claim can be wrong or outdated too. Calling it factual describes the kind of claim, not proof that it is true.",
+          "事实型也会错过时，分类不是证明真。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "opens at eight/twelve tables属可核实事实型陈述；nicest、peaceful常含个人评价。because后的观察可支持评价，但不把评价变成人人同意。fact claim与verified fact要区分：可查不代表已经查对，时效也会变。阅读时可用the writer thinks/says标观点归属，再把数值、观察与感受分别摘要。",
+      "examples": [
+        [
+          "The writer thinks it is the nicest cafe.",
+          "作者认为它是最好咖啡馆。"
+        ],
+        [
+          "The review says it opens at eight.",
+          "评论说八点开。"
+        ],
+        [
+          "We should check whether that time is current.",
+          "应核时间是否仍有效。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项主要是意见？",
+        "choices": [
+          "The cafe has twelve tables",
+          "The cafe opens at eight",
+          "It is the nicest cafe in town"
+        ],
+        "answer": 2,
+        "explanation": "nicest是对全镇优劣的评价，受偏好影响；桌数和开门点可核。事实型也需验证，但与评价不同，不能因都出现在评论里就全当客观结论。"
+      },
+      {
+        "prompt": "事实型陈述意味着什么？",
+        "choices": [
+          "It can be checked, but may still be wrong or outdated",
+          "It is automatically verified forever",
+          "Everyone must like the place"
+        ],
+        "answer": 0,
+        "explanation": "可核实描述声明类型，未证明真实性或永远有效。对话特别要求查时间现行，喜好也不能由时间桌数直接推出，分类和核验应分开。"
+      }
+    ],
+    "guided": {
+      "prompt": "写评论摘要，分别列时间桌数的可查声明、无音乐的当次观察、作者安宁与最好评价，并提出核时间。不要把作者观点改成普遍事实或全盘否定观察。",
+      "criteria": [
+        "事实意见分开",
+        "来源归属清楚",
+        "时效需核"
+      ],
+      "model": "The review says the cafe opens at eight and has twelve tables; those claims can be checked. The writer heard no music during her visit and found the room peaceful. Calling it the nicest cafe is her opinion. I'll confirm the current opening time before planning a visit.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "录两个可核实陈述和一个个人意见，用the writer thinks标归属，再说明哪项仍需核实。",
+      "criteria": [
+        "类型区分",
+        "观点不冒普遍",
+        "验证状态清楚"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：书评说小说二百页、去年出版、结局最感人。写摘要区分可查信息与评价，并说明个人感受可不同，不沿用咖啡馆星级或桌数。",
+      "criteria": [
+        "书评新内容",
+        "事实仍可核",
+        "评价归作者"
+      ],
+      "model": "The review says the novel has two hundred pages and was published last year. I can check those details against the book information. The claim that its ending is the most moving is the reviewer's opinion. Other readers may respond differently, so I'll keep that judgement separate from the publication details.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "闭文回答：最好咖啡馆属于哪类？可核实声明是否已经证明真？核对个人评价与没有。明天读一条虚构评论，用两栏分数值观察和评价，标作者与日期。也问同一评论能否同时有事实和意见；可以，不能整段贴一个标签就停止阅读。核实与分类分开，才能既不照单全收也不无理由否定。"
+  },
+  {
+    "id": "reading-information-009",
+    "titleEnglish": "Track What Pronouns Refer To",
+    "presentation": "paged",
+    "objectives": [
+      "根据上下文找代词所指",
+      "区分it they this的不同范围"
+    ],
+    "context": "虚构社区活动物品留言。不要总把代词指向最近一个名词，要检查数量与意义。",
+    "input": {
+      "type": "reading",
+      "title": "The Box and the Message",
+      "english": "Rosa brought a box of name cards to the welcome desk. She put it under the table so the entrance stayed clear. The cards were arranged by first name. They will be used when visitors arrive, so please don't mix them with the old cards in the drawer. Sam checked the list and noticed that two names were missing. He sent Rosa a message about the problem. This helped her prepare two extra cards before the doors opened. Here, this refers to Sam sending the message, not to the table or a single card.",
+      "chinese": "Rosa带一盒姓名卡，把盒放桌下保入口畅通。卡按名字排，访客到时用，勿混抽屉旧卡。Sam查名单发现缺两名并发消息，帮助补两卡。this指发消息这件事，不是桌或单卡。"
+    },
+    "language": {
+      "explanation": "代词所指需看前文、单复数与语义：she/her指Rosa，it在put it under…指box，they/them指cards。this可指整个前述行为，如发送消息，而不是一定最近的单个名词。回读时替换成候选对象，看句义是否通，再检查动作执行者。仅按距离选最近名词可能把“它”误配桌子而改变实际放置动作。",
+      "examples": [
+        [
+          "She put it under the table: it means the box.",
+          "她把它放桌下，it为盒。"
+        ],
+        [
+          "They will be used: they means the cards.",
+          "它们将使用，they为卡。"
+        ],
+        [
+          "This helped: sending the message helped.",
+          "这帮了忙，即发送消息。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "She put it under the table中的it是什么？",
+        "choices": [
+          "The box of name cards",
+          "The welcome desk",
+          "The entrance"
+        ],
+        "answer": 0,
+        "explanation": "Rosa带来盒子并把盒放桌下，动作和单数一致。不是把桌子放自己下面，也不是搬入口；代词所指要结合物体与动作意义。"
+      },
+      {
+        "prompt": "This helped her prepare two extra cards中的this指什么？",
+        "choices": [
+          "The table alone",
+          "Sam sending a message about the missing names",
+          "The old cards automatically becoming new"
+        ],
+        "answer": 1,
+        "explanation": "前句Sam发送问题消息，使Rosa能补卡，this回指整个行为。最近词problem只是消息内容的一部分，不能忽略完整事件与帮助结果的因果联系。"
+      }
+    ],
+    "guided": {
+      "prompt": "给同伴写不含糊的事件摘要，明确谁带盒、放哪、哪些卡要用、Sam做什么帮助Rosa。可重复名词替代代词，但不能把they指旧卡或把this指桌子。",
+      "criteria": [
+        "所指数量正确",
+        "执行者明确",
+        "因果事件完整"
+      ],
+      "model": "Rosa brought a box of name cards and put the box under the table. The new cards are for arriving visitors, not the old ones in the drawer. Sam found two missing names and messaged Rosa. Sending that message helped Rosa prepare two extra cards before opening.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "口头解释it、they、this各指什么，然后不用这些代词再说一遍原事件。",
+      "criteria": [
+        "回指有依据",
+        "替换后意义不变",
+        "人物不混"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：Lea带一袋工具，把袋放门旁；工具要明天用；Ben发现少锤子发消息，这使她补齐。写清楚摘要，并说明it、they与this可分别指谁或什么。",
+      "criteria": [
+        "工具新事件",
+        "袋与工具数一致",
+        "整事回指清楚"
+      ],
+      "model": "Lea brought a bag of tools and put it beside the door. Here, it means the bag. The tools are needed tomorrow, so they must stay together. Ben messaged Lea about a missing hammer. This means his message helped her complete the set, rather than the door itself helping.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "合文回答：it是否总指最近名词？this能否回指整件事？核对不是与可以。明天读一小段圈代词，画箭头回前文，再以完整名词替换检意义。也问they是否与复数一致；数量是线索但不够，动作语义也要通。回指清楚能避免资料读懂单词却把人物、物件和行动关系全串错。"
+  },
+  {
+    "id": "reading-information-010",
+    "titleEnglish": "Combine Information in a Practical Short Text",
+    "presentation": "illustrated",
+    "objectives": [
+      "整合预约说明与时段表",
+      "根据个人约束选择可行行动"
+    ],
+    "context": "虚构成人电脑帮助台。价格免费不代表所有服务和任意时段都可提供。",
+    "input": {
+      "type": "reading",
+      "title": "A Short Visit to the Computer Help Desk",
+      "english": "The centre offers free help with basic computer tasks on Wednesdays. The morning slot runs from ten to eleven and covers email settings. The afternoon slot runs from two to three and covers organising files. Each visitor must book one slot at the desk before Tuesday closes. Bring your own device if you want to practise on it, but do not bring passwords written on the public booking sheet. This is guided help, not a repair service. You work until noon on Wednesday and want to organise your documents, so use both the schedule and the booking rule when planning your visit.",
+      "chinese": "周三免费基础电脑帮助，十到十一邮件设置，十四到十五文件整理。每人周二结束前总台订一时段，自带设备练；勿把密码写公开表。是指导非维修。你周三工作至十二且想整理文件，应同时用表与预约规则。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "WEDNESDAY HELP / BOOK BY TUESDAY",
+      "columns": [
+        "Slot",
+        "Time",
+        "Topic"
+      ],
+      "rows": [
+        [
+          "Morning",
+          "10:00–11:00",
+          "Email settings"
+        ],
+        [
+          "Afternoon",
+          "14:00–15:00",
+          "Organising files"
+        ],
+        [
+          "Booking",
+          "Before Tue close",
+          "Desk / one slot"
+        ]
+      ],
+      "alt": "周三帮助表：上午十至十一邮件，下午十四至十五文件整理；周二结束前总台订一段。免费指导非维修，公开表不写密码。"
+    },
+    "language": {
+      "explanation": "实用综合阅读把目的、个人可用时间、服务主题与预约前提一起比对。covers指涵盖内容，must book给必要步骤，before Tuesday closes是活动前截止。free只说明费用，不取消预约或扩大维修范围。if want practise on own device说明带设备用途，do not bring passwords on public sheet保护敏感字段，不要求透露密码来完成课程。",
+      "examples": [
+        [
+          "The afternoon slot covers organising files.",
+          "下午时段讲文件整理。"
+        ],
+        [
+          "Book one slot before Tuesday closes.",
+          "周二结束前订一时段。"
+        ],
+        [
+          "Free help is not a repair service.",
+          "免费帮助不是维修。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项最符合你的时间与目的？",
+        "choices": [
+          "Morning email help while still working",
+          "Afternoon file organisation, booked by Tuesday",
+          "Any time on Thursday without booking"
+        ],
+        "answer": 1,
+        "explanation": "你十二后才空且要整理文档，下午两至三对应主题，还必须周二前订。不能只看免费选任意时段，也不能忽略主题与个人工作时间。"
+      },
+      {
+        "prompt": "公开预约表应写密码吗？",
+        "choices": [
+          "Yes, free help always requires it publicly",
+          "Only if the password is short",
+          "No, the notice says not to put passwords there"
+        ],
+        "answer": 2,
+        "explanation": "原文明确不把密码写公开表，课程也不需要真实密码。自带设备练习与公开披露凭据不同，不能为了预约擅自增加敏感信息要求。"
+      }
+    ],
+    "guided": {
+      "prompt": "写访问计划，选下午文件整理、周二结束前总台订一段、周三十四到十五到场、自带设备练但不公开密码，并保留非维修范围。让计划体现两处信息综合。",
+      "criteria": [
+        "主题时间都合适",
+        "预约先于访问",
+        "服务隐私范围准确"
+      ],
+      "model": "I'll book the afternoon slot at the desk before Tuesday closes. It covers organising files from two to three on Wednesday, after I finish work at noon. I'll bring my device for practice, but won't write passwords on the public sheet. The free session offers guidance, not hardware repair.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "不看表向朋友说明为什么选下午、何时预约、带什么与不写什么。",
+      "criteria": [
+        "选择有依据",
+        "步骤时间准确",
+        "限制明确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周六简历帮助九至十讲格式、十一至十二讲面试，每人周五前订一段。你十点才空且要练面试。写选择与预约计划，不沿用电脑密码情节。",
+      "criteria": [
+        "面试需求匹配",
+        "新截止时段",
+        "不擅增服务"
+      ],
+      "model": "I'll choose the eleven-to-twelve interview practice on Saturday because I am only free after ten and want speaking practice. I must book one slot before Friday. The nine-to-ten session is about CV formatting, so it doesn't match either my available time or my main purpose for this visit.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "关表回答：免费是否等于免预约？只看可用时间不看主题能选对吗？核对不是与不一定。明天把新短文拆成目的、时间、前提、范围四栏，再写行动顺序。也问活动日与截止日是否同一天；本例不同。综合阅读需让不同段落和表中信息一起支持决定，不是从最醒目数字挑一个答案。"
+  }
+]
