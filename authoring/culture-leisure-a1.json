@@ -1,0 +1,555 @@
+[
+  {
+    "id": "culture-leisure-001",
+    "titleEnglish": "What Do You Enjoy Doing?",
+    "presentation": "dialogue",
+    "objectives": [
+      "介绍爱好及简单原因",
+      "用后续问题延续兴趣交流"
+    ],
+    "context": "两位虚构社区成员认识彼此，交流各自爱好，不要求两人喜欢完全相同的活动。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Asha",
+        "b": "Ben"
+      },
+      "turns": [
+        [
+          "a",
+          "What do you like doing in your free time?",
+          "空闲喜欢做什么？"
+        ],
+        [
+          "b",
+          "I like drawing buildings. I take a small notebook with me when I walk.",
+          "喜欢画建筑，走路时带小本子。"
+        ],
+        [
+          "a",
+          "Do you draw every day?",
+          "每天画吗？"
+        ],
+        [
+          "b",
+          "No, usually at weekends. What about you?",
+          "不是，通常周末。你呢？"
+        ],
+        [
+          "a",
+          "I enjoy reading short stories because I can finish one on the bus.",
+          "喜欢短篇，因为坐公交能读完一篇。"
+        ],
+        [
+          "b",
+          "That sounds good. Do you have a favourite kind of story?",
+          "不错，特别喜欢哪类故事？"
+        ],
+        [
+          "a",
+          "Funny stories. Maybe you can show me a drawing, and I can tell you about a story.",
+          "有趣的故事，也许你给我看画，我给你讲故事。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "like或enjoy后可接动名词drawing、reading，说明喜欢做的事。in your free time询问空闲兴趣，What about you?把话题还给对方。because补简单原因，usually at weekends说明频率，不等于every day。交流不同爱好时可用后续问题表达兴趣，而不必假装双方有同一爱好。",
+      "examples": [
+        [
+          "I enjoy reading short stories.",
+          "我喜欢读短篇。"
+        ],
+        [
+          "I like drawing buildings at weekends.",
+          "我喜欢周末画建筑。"
+        ],
+        [
+          "What kind of story do you like?",
+          "你喜欢哪类故事？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Ben通常何时画画？",
+        "choices": [
+          "Every hour at work",
+          "At weekends",
+          "Only on the bus"
+        ],
+        "answer": 1,
+        "explanation": "Ben否定每天，说明通常周末。公交是Asha读短篇的场景，不属于Ben画画的时间；不同说话人的信息不能交换。"
+      },
+      {
+        "prompt": "Asha为何喜欢短篇？",
+        "choices": [
+          "She can finish one on the bus",
+          "She dislikes every building",
+          "Ben requires her to draw"
+        ],
+        "answer": 0,
+        "explanation": "Asha给的原因是在公交上可读完一篇，具体连接作品长度与使用场景。材料没说不喜欢建筑，也没有让她必须改成画画。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Asha给新朋友介绍兴趣，说明短篇、公交能读完、偏好有趣故事，再问对方一个爱好问题；不把Ben的建筑画说成自己的习惯。",
+      "criteria": [
+        "短篇与原因",
+        "有趣故事偏好",
+        "后续问题"
+      ],
+      "model": "I enjoy reading short stories because I can finish one on the bus. I like funny stories most. What do you enjoy doing in your free time? Do you have a favourite hobby?",
+      "words": [
+        25,
+        50
+      ]
+    },
+    "speaking": {
+      "prompt": "介绍一个虚构爱好和原因，听同伴不同爱好后问一个相关问题。",
+      "criteria": [
+        "like或enjoy搭配",
+        "原因具体",
+        "不要求喜好一致"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构人物喜欢阳台种花，因为喜欢看颜色变化，通常周日上午照顾；想问朋友是否喜欢手工。写介绍与问题，不沿用短篇公交。",
+      "criteria": [
+        "种花与颜色原因",
+        "周日通常",
+        "手工兴趣问题"
+      ],
+      "model": "I enjoy growing flowers on my balcony because I like seeing the colours change. I usually look after them on Sunday mornings. What about you? Do you like making things by hand?",
+      "words": [
+        25,
+        50
+      ]
+    },
+    "review": "合上对话回答：Ben的爱好是什么？公交读短篇是谁的习惯？核对建筑画、Asha。用enjoy加活动，再用because说原因。明天换种花或手工介绍，问一个与对方回答有关的后续问题；兴趣不同不影响交流，不需把别人的爱好或频率搬成自己的事实。"
+  },
+  {
+    "id": "culture-leisure-002",
+    "titleEnglish": "Days of the Week and Club Times",
+    "presentation": "paged",
+    "objectives": [
+      "准确说出活动星期和开始时间",
+      "区分每周安排与本周例外"
+    ],
+    "context": "阅读虚构社区活动板，时间不是现实课程表。注意一项临时变动。",
+    "input": {
+      "type": "reading",
+      "title": "This week's club board",
+      "english": "The reading club usually meets on Tuesday at six. This week, it meets on Wednesday at the same time because the room is not available on Tuesday. The drawing group meets on Saturday at ten in the morning. It has not changed. Mei wants to read with the club, so she writes 'Wednesday, six in the evening' in her diary for this week.",
+      "chinese": "读书会通常周二六点，本周房间周二不可用，改周三同时间。绘画组周六上午十点，没变。Mei想读书，本周日记记周三晚六。"
+    },
+    "language": {
+      "explanation": "on接星期，at接钟点；in the morning与in the evening标早晚。usually说明常态，this week说明当前例外，at the same time是钟点没改，不是星期也没改。has not changed只适用绘画组，不能扩到整张活动板。记录约定时把活动名、星期、钟点和例外范围一起保留。",
+      "examples": [
+        [
+          "We usually meet on Tuesday at six.",
+          "通常周二六点见。"
+        ],
+        [
+          "This week, we meet on Wednesday instead.",
+          "本周改周三。"
+        ],
+        [
+          "The drawing group is at ten in the morning.",
+          "绘画组上午十点。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Mei本周读书会应记什么？",
+        "choices": [
+          "Tuesday ten in the morning",
+          "Wednesday six in the evening",
+          "Saturday six in the evening"
+        ],
+        "answer": 1,
+        "explanation": "本周例外改周三，但钟点仍六点，Mei明确记晚间。周二是通常安排，周六十点属绘画，不能用其他行的信息混成新时间。"
+      },
+      {
+        "prompt": "哪项没改变？",
+        "choices": [
+          "The drawing group on Saturday morning",
+          "The reading club's day this week",
+          "Every booking in the town"
+        ],
+        "answer": 0,
+        "explanation": "绘画组周六上午十点不变，读书会星期有改。has not changed的对象是一项活动，不是全城所有约定，范围应按句中主语理解。"
+      }
+    ],
+    "guided": {
+      "prompt": "给想读书的朋友写本周提醒，先说常态周二晚六，再说本周周三同钟点及原因，最后注明绘画周六上午十点未变，不把两个活动合在一个时间。",
+      "criteria": [
+        "常态与例外",
+        "房间原因",
+        "绘画另列"
+      ],
+      "model": "The reading club usually meets on Tuesday at six in the evening. This week it is on Wednesday at six because the room isn't available on Tuesday. The drawing group is still on Saturday at ten in the morning.",
+      "words": [
+        30,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "读一个通常时段，再宣布本周只改星期不改钟点，请同伴复述。",
+      "criteria": [
+        "on与at区别",
+        "早晚清楚",
+        "例外只属对应活动"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：音乐组通常周五七点晚，本周改周四六点晚；电影组周日三点下午未改。写提醒，星期与钟点都核对，不沿用读书会同时间规则。",
+      "criteria": [
+        "音乐周五七改周四六",
+        "电影周日下午三不变",
+        "两种变化不漏"
+      ],
+      "model": "The music group usually meets on Friday at seven in the evening. This week it changes to Thursday at six in the evening. Both the day and the time change. The film group is still on Sunday at three in the afternoon.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "review": "不看活动板回答：same time在本题是否也表示same day？哪组没改？核对钟点相同但星期改，绘画组未改。把常态与本周各写一行再读给朋友。明天用音乐组新数据练习，检查星期和钟点两个字段，别因为一项没改就忽略另一项，也不把活动板当真实课程安排。"
+  },
+  {
+    "id": "culture-leisure-003",
+    "titleEnglish": "Describing Music You Like",
+    "presentation": "dialogue",
+    "objectives": [
+      "用简单特征描述音乐偏好",
+      "区分场景选择与对作品的好坏判断"
+    ],
+    "context": "两位虚构朋友谈社区乐队的原创想象作品，不引用真实歌词或推荐商业音乐。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Iris",
+        "b": "Leo"
+      },
+      "turns": [
+        [
+          "a",
+          "What kind of music do you like?",
+          "你喜欢什么音乐？"
+        ],
+        [
+          "b",
+          "I like quiet songs with a guitar. I often listen when I draw.",
+          "喜欢有吉他的安静歌，画画时常听。"
+        ],
+        [
+          "a",
+          "Our street band has a new slow song. Would you like to hear it at the event?",
+          "街坊乐队有新慢歌，活动时想听吗？"
+        ],
+        [
+          "b",
+          "Yes. Do they also play fast music?",
+          "想，也演奏快音乐吗？"
+        ],
+        [
+          "a",
+          "Sometimes. I like the fast songs for dancing, but I prefer quiet music when I read.",
+          "有时。我喜欢快歌跳舞，读书则偏安静。"
+        ],
+        [
+          "b",
+          "So we can enjoy different songs at different times. Quiet doesn't mean better for everyone.",
+          "不同时间可喜欢不同歌，安静不代表对人人更好。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "quiet、slow、fast描述不同特征：quiet关乎音量或安静感，slow与fast关乎速度，不应完全当同义词。with a guitar说明配器，本课不要求辨真实音色。when I draw把偏好连使用场景，prefer…when…比较情境选择。I like是个人意见，不等于作品对所有人客观更好。",
+      "examples": [
+        [
+          "I like quiet songs with a guitar.",
+          "喜欢有吉他的安静歌。"
+        ],
+        [
+          "I prefer fast music for dancing.",
+          "跳舞更喜欢快音乐。"
+        ],
+        [
+          "My choice changes with the activity.",
+          "选择随活动而变。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Leo常在什么活动时听安静歌？",
+        "choices": [
+          "Drawing",
+          "A confirmed daily concert",
+          "Running every morning"
+        ],
+        "answer": 0,
+        "explanation": "Leo说often listen when I draw，画画是给定场景。活动演出是将来的邀请，不是每日既成习惯，跑步也未出现。"
+      },
+      {
+        "prompt": "Iris读书时偏好什么？",
+        "choices": [
+          "Only the fastest songs",
+          "Quiet music",
+          "Every song at maximum volume"
+        ],
+        "answer": 1,
+        "explanation": "Iris将跳舞时快歌与读书时安静音乐分开，不同场景偏好不同。不能从她喜欢跳舞快歌推到所有活动都要最快或最大声。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Iris给朋友写音乐偏好，说明跳舞喜欢快歌、读书偏安静、社区乐队有新慢歌并邀请去听。不宣称所有人必须同样喜欢或引用真实歌词。",
+      "criteria": [
+        "两种场景选择",
+        "新慢歌与邀请",
+        "个人范围"
+      ],
+      "model": "I like fast songs for dancing, but I prefer quiet music when I read. Our street band has a new slow song for the event. Would you like to hear it with me? We don't need to like every song in the same way.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "speaking": {
+      "prompt": "用速度、安静感与一个场景介绍想象音乐，再问同伴自己的选择。",
+      "criteria": [
+        "quiet与slow不混同",
+        "观点属于本人",
+        "无须演唱真实歌词"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你喜欢颜色鲜艳的画放活动室，阅读角则偏柔和颜色；朋友可不同。写两场景偏好并邀请一起看虚构社区画展，不沿用音乐速度词。",
+      "criteria": [
+        "活动室鲜艳",
+        "阅读角柔和",
+        "邀请与不同意见"
+      ],
+      "model": "I like bright paintings in the activity room, but I prefer soft colours in a reading corner. Would you like to visit the community art show with me? Your choices can be different; we can talk about what each of us likes.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "review": "遮住对话回答：quiet是否只等于slow？Iris跳舞和读书选一样音乐吗？核对特征不同、场景选择不同。用I prefer…when写一句，再问朋友What about you。明天换画展颜色说明个人意见，不把喜好变成人人都应同意的标准；本课音乐内容为虚构，不需引用或背诵任何真实歌词。"
+  },
+  {
+    "id": "culture-leisure-004",
+    "titleEnglish": "Choosing a Film for Tonight",
+    "presentation": "paged",
+    "objectives": [
+      "比较作品简介与时长",
+      "根据双方兴趣作有限选择"
+    ],
+    "context": "两部影片与情节均为原创虚构教学材料，不是现实电影推荐或影评。",
+    "input": {
+      "type": "reading",
+      "title": "Two fictional films",
+      "english": "Moss Street is a seventy-minute story about two neighbours who find a lost garden key. It is gentle and sometimes funny. Night Map is a ninety-minute mystery about a missing town map. Jo likes mysteries, but her friend wants something short and not frightening tonight. They choose Moss Street for this evening and keep Night Map for another time. They do not say one film is better for everyone.",
+      "chinese": "Moss Street七十分钟，邻居共同找到一把遗失花园钥匙的温和有趣故事；Night Map九十分钟，镇地图失踪谜案。Jo爱谜案，但朋友今晚想短且不吓人，选Moss Street，另一以后看，不说哪部人人更好。"
+    },
+    "language": {
+      "explanation": "a story about说明内容，seventy-minute放名词前用单数minute，lasts seventy minutes则minutes复数。shorter than比较时长，不自动比较艺术质量。for tonight限定当次选择，another time表示留待以后。选择可同时照顾兴趣与情境，不把“今晚不选”误读成永远不喜欢或作品不好。",
+      "examples": [
+        [
+          "It's a seventy-minute story about neighbours.",
+          "七十分钟邻里故事。"
+        ],
+        [
+          "Moss Street is shorter than Night Map.",
+          "前者比后者短。"
+        ],
+        [
+          "Let's keep the mystery for another time.",
+          "谜案留另一天。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "今晚选Moss Street主要满足什么？",
+        "choices": [
+          "A shorter and not frightening choice",
+          "A guaranteed real cinema discount",
+          "The longest available film"
+        ],
+        "answer": 0,
+        "explanation": "朋友今晚想短、不吓人，七十分钟温和故事符合文本条件。没有真实影院优惠，最长也相反；选择理由来自当次需求而非所有人标准。"
+      },
+      {
+        "prompt": "Night Map比Moss Street长多少？",
+        "choices": [
+          "Ten minutes",
+          "Twenty minutes",
+          "Ninety minutes"
+        ],
+        "answer": 1,
+        "explanation": "九十减七十等于二十分钟。九十是整部长片时长，不是差值；作品简介的数字应区分总时长与比较差。"
+      }
+    ],
+    "guided": {
+      "prompt": "给Jo写今晚选片说明，提两片时长类型、朋友今晚需求、选Moss Street及Night Map以后可看，不作真实电影事实或全体好坏结论。",
+      "criteria": [
+        "70与90及类型",
+        "今晚短温和需求",
+        "留另一部以后"
+      ],
+      "model": "Moss Street is a gentle seventy-minute story, while Night Map is a ninety-minute mystery. Your friend wants something short and not frightening tonight, so Moss Street fits this evening. You can keep the mystery for another time rather than decide one film is better for everyone.",
+      "words": [
+        35,
+        65
+      ]
+    },
+    "speaking": {
+      "prompt": "读两部虚构影片简介后提出一个选择和原因，再接受同伴可能不同的兴趣。",
+      "criteria": [
+        "时长比较正确",
+        "理由连当晚需求",
+        "不剧透未给情节"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构短篇A二十分钟轻松花园故事，B四十分钟复杂谜案，朋友今晚只空三十分钟但平时爱推理。写选择，保留B另读而不说她不再爱推理。",
+      "criteria": [
+        "20能在30内40不够",
+        "当晚选A",
+        "B以后不否定兴趣"
+      ],
+      "model": "Your friend has thirty minutes tonight, so the twenty-minute garden story fits. The forty-minute mystery needs more time. She can choose the light story now and read the mystery later. This evening's time limit doesn't mean she has stopped enjoying mysteries.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "review": "不看简介回答：两片差几分钟？今晚不选谜案是否等于Jo不再喜欢推理？核对二十、不等于。用shorter than说比较，再用for tonight限定建议。明天换短篇阅读时间，先检查可用时间与偏好，别把一晚选择变成永久价值判断，也不把虚构作品当真实片单推荐。"
+  },
+  {
+    "id": "culture-leisure-005",
+    "titleEnglish": "A Leisure Morning That Fits",
+    "presentation": "illustrated",
+    "objectives": [
+      "结合时段与活动时长安排休闲",
+      "保留转换时间并确认参与意愿"
+    ],
+    "context": "查看虚构社区周六活动板，两位朋友十点至十二点有空。活动、价格与地点都仅为教学情境。",
+    "input": {
+      "type": "reading",
+      "title": "Two activities and a short gap",
+      "english": "On Saturday, the drawing session starts at ten and lasts one hour. The reading circle starts at eleven fifteen and lasts thirty minutes. Both are in the same community building. You and your friend are free from ten to twelve and are interested in both activities. There is a fifteen-minute gap between them. You still need to ask about places before treating the plan as booked.",
+      "chinese": "周六绘画十点一小时，读书圈十一点十五半小时，同楼。你们十至十二有空且两者都感兴趣，中间有十五分钟间隔。先问名额，计划不等于已报名。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "SATURDAY / LEISURE MORNING",
+      "columns": [
+        "Activity",
+        "Start / duration",
+        "Finish"
+      ],
+      "rows": [
+        [
+          "Drawing",
+          "10:00 / 1 hour",
+          "11:00"
+        ],
+        [
+          "Gap",
+          "15 minutes",
+          "Same building"
+        ],
+        [
+          "Reading circle",
+          "11:15 / 30 min",
+          "11:45"
+        ],
+        [
+          "Your free time",
+          "10:00–12:00",
+          "Check places first"
+        ]
+      ],
+      "alt": "周六活动表：绘画十点至十一点，十五分间隔，读书圈十一点十五至四十五，同楼；两人十至十二有空但名额待查。"
+    },
+    "language": {
+      "explanation": "starts at是开始时点，lasts是持续，finishes at是结束。a gap between them说明转换空档，both in the same building缩小移动范围但不等于不需任何过渡。free from ten to twelve说明可用区间，不表示所有课自动有位。邀请可用Would you like…?，报名在双方选择和名额确认后再说booked。",
+      "examples": [
+        [
+          "The drawing session finishes at eleven.",
+          "绘画十一点结束。"
+        ],
+        [
+          "There is a fifteen-minute gap.",
+          "有十五分钟空档。"
+        ],
+        [
+          "Would you like to try both, if places are available?",
+          "若有位想试两项吗？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "两项能否在给定空闲区间内完成？",
+        "choices": [
+          "Yes, the reading ends at eleven forty-five",
+          "No, drawing ends at two",
+          "Only if the morning lasts all night"
+        ],
+        "answer": 0,
+        "explanation": "十点至十一点绘画，十一点十五至四十五阅读，都在十至十二内。时间可行仍需名额与参与选择，不能把可排进去直接写成已经报名。"
+      },
+      {
+        "prompt": "两项之间空档多久？",
+        "choices": [
+          "Thirty minutes",
+          "Fifteen minutes",
+          "One hour"
+        ],
+        "answer": 1,
+        "explanation": "绘画十一点结束、阅读十一点十五开始，差十五分钟。三十分钟是阅读时长，一小时是绘画时长，三种时间功能不同。"
+      }
+    ],
+    "guided": {
+      "prompt": "给朋友写活动邀请，根据图说明十点绘画一小时、十一点十五阅读半小时、中间十五分且十二前结束，问是否愿意并先查名额，不直接代报名。",
+      "criteria": [
+        "时长计算正确",
+        "空档和同楼",
+        "意愿名额先确认"
+      ],
+      "model": "Would you like to join drawing at ten for an hour, then the reading circle at eleven fifteen for thirty minutes? They are in the same building with a fifteen-minute gap, and both finish before twelve. If you want to try both, we can check places before booking.",
+      "words": [
+        35,
+        70
+      ]
+    },
+    "speaking": {
+      "prompt": "看表口头邀请同伴，分别说开始、结束与空档，再问实际意愿。",
+      "criteria": [
+        "三类时间分清",
+        "不替朋友接受",
+        "名额未知保留"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周日下午一点摄影一小时，二点半手工四十五分钟，同楼，你们一至四有空。写邀请并算间隔与结束，不沿用十五分钟空档。",
+      "criteria": [
+        "一点摄影二点结束",
+        "半小时间隔三点十五手工结束",
+        "四点前及先问位"
+      ],
+      "model": "Would you like photography at one for an hour, followed by crafts at two thirty for forty-five minutes? We have a thirty-minute gap, and the crafts finish at three fifteen, within our one-to-four free time. Let's check places and decide together before booking either activity.",
+      "words": [
+        35,
+        70
+      ]
+    },
+    "review": "合上表回答：lasts thirty minutes是开始钟点吗？时间合适就等于已有名额吗？核对时长与时点不同、仍需查位。重算十一点到十一点十五，再说阅读结束时刻。明天用摄影手工数据安排，保留空档、共同意愿与确认步骤；休闲计划可以轻松清楚，不必为了凑活动把转换时间全部省掉。"
+  }
+]

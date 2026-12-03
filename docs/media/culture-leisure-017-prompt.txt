@@ -1,0 +1,54 @@
+Original teaching diagram brief
+{
+  "alt" : "原创浅色画布，左下大蓝矩形，右上较小橙椭圆，底部细灰横条，左上大量留空。不同观看者可据大小、色彩和隔离感讨论活力或不安，无唯一情绪结论。",
+  "columns" : [
+    "Element",
+    "Position",
+    "Visible feature"
+  ],
+  "rows" : [
+    [
+      "Blue rectangle",
+      "Lower left",
+      "Large"
+    ],
+    [
+      "Orange oval",
+      "Upper right",
+      "Smaller"
+    ],
+    [
+      "Grey bar",
+      "Near bottom",
+      "Thin \/ horizontal"
+    ]
+  ],
+  "shapes" : [
+    {
+      "color" : "#24708A",
+      "height" : 0.34000000000000002,
+      "kind" : "rect",
+      "width" : 0.28999999999999998,
+      "x" : 0.14000000000000001,
+      "y" : 0.41999999999999998
+    },
+    {
+      "color" : "#E69742",
+      "height" : 0.22,
+      "kind" : "ellipse",
+      "width" : 0.12,
+      "x" : 0.73999999999999999,
+      "y" : 0.17999999999999999
+    },
+    {
+      "color" : "#BCC7C8",
+      "height" : 0.014999999999999999,
+      "kind" : "rect",
+      "width" : 0.68000000000000005,
+      "x" : 0.14000000000000001,
+      "y" : 0.84999999999999998
+    }
+  ],
+  "title" : "AT THE EDGE \/ ORIGINAL COLOUR STUDY",
+  "type" : "composition"
+}

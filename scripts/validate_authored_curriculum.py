@@ -52,7 +52,14 @@ def audit(rows, plan, require_complete=False):
         require(m['categoryId']==p['categoryId'] and m['targetLevel']==p['targetLevel'] and m['title']==p['title'], 'catalog mismatch')
         require(m['status']=='draft' and not m.get('reviewedBy'), 'do not fabricate approval')
         require(sum(b['type']=='writing' for b in blocks)>=2 and any(b['type']=='speaking' for b in blocks), 'missing guided/transfer or oral practice')
-        if row['presentation']=='illustrated': validate_media(ROOT, blocks)
+        if row['presentation']=='illustrated':
+            validate_media(ROOT, blocks)
+            asset=next(b['asset'] for b in blocks if b['type']=='illustration')
+            provenance=json.loads((ROOT/asset).with_suffix('.provenance.json').read_text())
+            brief=(ROOT/provenance['prompt']).read_text(encoding='utf-8')
+            require(brief.startswith('Original teaching diagram brief\n') and
+                    json.loads(brief.partition('\n')[2])==row['diagram'],
+                    'media brief differs from authored diagram; regenerate media: '+row['id'])
     reject_reused_input(materials)
     if require_complete:
         require(set(ids)==set(plan), 'all400 planned IDs must have real authored files')

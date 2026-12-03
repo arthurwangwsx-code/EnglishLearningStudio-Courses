@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "文化体验表：展览十点至四十五每人4，步行十分钟，陶土十一点半至十二点十五每人6含材料；二人共20预算24，空闲十至十三，名额需问。",
+  "columns" : [
+    "Experience",
+    "Time",
+    "Price per person"
+  ],
+  "rows" : [
+    [
+      "Small exhibition",
+      "10:00–10:45",
+      "£4"
+    ],
+    [
+      "Walk between",
+      "10 minutes",
+      "Practice route"
+    ],
+    [
+      "Clay workshop",
+      "11:30–12:15",
+      "£6 \/ materials included"
+    ],
+    [
+      "Both people",
+      "Within10:00–13:00",
+      "£20 total \/ budget£24"
+    ]
+  ],
+  "title" : "TARA + JO \/ CULTURAL MORNING",
+  "type" : "table"
+}

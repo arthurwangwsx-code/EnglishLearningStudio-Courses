@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "文化讨论分类表：因形隔远而孤独是有细节个人解释；背景人人如此是无据概括；很忙加微笑需澄清玩笑；可见形与留白属描述，和情绪区分。",
+  "columns" : [
+    "Claim",
+    "Type",
+    "Helpful response"
+  ],
+  "rows" : [
+    [
+      "Lonely because apart",
+      "Personal reading + detail",
+      "Ask \/ compare evidence"
+    ],
+    [
+      "Your background always…",
+      "Unsupported generalisation",
+      "Return to individual view"
+    ],
+    [
+      "Very busy + smile",
+      "Intent uncertain in context",
+      "Literal or joke?"
+    ],
+    [
+      "Visible shapes + space",
+      "Description",
+      "Keep apart from emotion"
+    ]
+  ],
+  "title" : "DISCUSSION \/ RESPOND TO THE CLAIM TYPE",
+  "type" : "table"
+}

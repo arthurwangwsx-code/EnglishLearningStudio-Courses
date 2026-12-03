@@ -42,5 +42,11 @@ class AuthoredCurriculumTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'model outside'):
             audit([self.row],self.plan)
 
+    def test_changed_diagram_cannot_silently_reuse_old_rendered_material(self):
+        row=copy.deepcopy(json.loads((ROOT/'authoring/daily-connections.json').read_text())[-1])
+        row['diagram']['rows'][0][1]='A different event time that the image does not show'
+        with self.assertRaisesRegex(ValueError,'authored diagram'):
+            audit([row],self.plan)
+
 
 if __name__=='__main__': unittest.main()

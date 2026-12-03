@@ -1,0 +1,603 @@
+[
+  {
+    "id": "culture-leisure-016",
+    "titleEnglish": "Cultural Difference Without a Fixed Label",
+    "presentation": "dialogue",
+    "objectives": [
+      "区分具体活动惯例与群体刻板概括",
+      "用开放问题解释不同参与方式"
+    ],
+    "context": "原创虚构社区演出交流，不宣称任何国籍或文化群体统一如何表现。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Mira",
+        "b": "Reza"
+      },
+      "turns": [
+        [
+          "a",
+          "At tonight's small concert, some people clapped between the short pieces while others waited until the end. I almost described the quiet visitors as uninterested.",
+          "小演出有人短曲间鼓掌有人等最后，我差点把安静访客说成没兴趣。"
+        ],
+        [
+          "b",
+          "That may be an interpretation, but it isn't the only one. Someone might be listening closely, following a familiar event convention or simply prefer not to draw attention.",
+          "是解释但非唯一，可能专注、沿熟悉惯例或不想显眼。"
+        ],
+        [
+          "a",
+          "A visitor told me that in one venue she knows, applause is saved for the end. I shouldn't turn that into a claim about everyone from her country.",
+          "一访客说她熟悉某场地留最后鼓掌，不能变成同国人人如此。"
+        ],
+        [
+          "b",
+          "Exactly. A specific account gives context, not a fixed national personality. Did the host explain what was welcome at this particular event?",
+          "具体经验给背景非固定民族性格，主持说本场怎样欢迎吗？"
+        ],
+        [
+          "a",
+          "Yes, the host said people could respond between pieces or wait, as long as they let each piece finish. That helps without forcing a single style.",
+          "说每曲结束后可回应或等最后，不强一种风格。"
+        ],
+        [
+          "b",
+          "Then we can ask people how they experienced the music, rather than use volume or passport as a test of appreciation. Different responses can still be discussed respectfully without pretending we know every private reason.",
+          "可问音乐体验，不以音量或国籍测欣赏；尊重讨论而不假知每人原因。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "one possible interpretation承认解释非事实，might说明多种可能，in one venue限定经验范围。turn an account into a generalisation是把具体经验扩大，national personality更不应从一次行为推出。What was welcome here?询问当前场合约定，How did you experience…?给本人表达空间。理解差异不等于不能讨论规则，而是把规则、观察和群体标签分开。",
+      "examples": [
+        [
+          "Silence may have several meanings in this context.",
+          "此语境沉默可能多种意思。"
+        ],
+        [
+          "One venue's convention is not a national personality.",
+          "一场地惯例不是民族性格。"
+        ],
+        [
+          "How did you experience the music tonight?",
+          "今晚你怎样体验音乐？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "访客关于一个场地的经验能支持什么？",
+        "choices": [
+          "Context about that venue's applause convention",
+          "A fixed rule for every person from her country",
+          "Proof that quiet people dislike music"
+        ],
+        "answer": 0,
+        "explanation": "她只描述熟悉场地，经验范围有限。不能扩大到同国所有人或将沉默等同不喜欢；同一行为可能有不同背景，需具体理解。"
+      },
+      {
+        "prompt": "本场主持实际允许什么？",
+        "choices": [
+          "Respond after each finished piece or wait until the end",
+          "Interrupt every piece before it ends",
+          "Only one nationality may clap"
+        ],
+        "answer": 0,
+        "explanation": "主持同时允许曲结束后回应和等最后，但应让每曲演完。讨论可以确认本场具体约定，不需要以国籍分权限或假定所有文化只有一种风格。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Mira写讨论反思，说明安静未必没兴趣、某场地经验不代表同国所有人、本场两种回应皆可且等曲结束，最后提出开放体验问题，不猜所有私人动机。",
+      "criteria": [
+        "观察解释分开",
+        "范围与当前约定",
+        "开放询问无群体标签"
+      ],
+      "model": "I first read the quiet visitors as uninterested, but silence could reflect attention, a familiar convention or a personal preference. One visitor's account of a venue is not evidence about everyone from her country. Tonight's host welcomed responses after each piece or at the end, while asking us to let the music finish. I'd rather ask how people experienced the concert than use volume or nationality as a test of appreciation.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "解释一种不同参与方式，给两种可能语境，再提出非刻板的开放问题。",
+      "criteria": [
+        "不从国籍推性格",
+        "规则按具体场合",
+        "不假知私人原因"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：读书会有人当场发言有人会后写便条，一人说自己以前小组常书面回应。主持欢迎两种。写反思，别把书面偏好变成某群体天生沉默或不投入。",
+      "criteria": [
+        "口头书面均参与",
+        "经验范围有限",
+        "投入不凭单一形式判"
+      ],
+      "model": "Speaking during the reading group and writing a note afterwards are both ways to respond. A participant's experience of a previous group provides context, not proof that an entire community is naturally quiet. Since this host welcomes both forms, I would ask what each response brings to the discussion rather than equate speaking volume with engagement. We can compare the contributions without inventing everyone's private reasons.",
+      "words": [
+        55,
+        125
+      ]
+    },
+    "review": "回忆：安静是否只代表没兴趣？一场地习惯能否代表国籍性格？核对都不能。写观察、两种可能解释和一个开放问题，再单独说本场规则。明天换读书会书面回应，保留差异与讨论空间；理解文化不靠让一个人代表全部群体，也不用假装各种行为没有具体语境。"
+  },
+  {
+    "id": "culture-leisure-017",
+    "titleEnglish": "An Aesthetic View With Visible Evidence",
+    "presentation": "illustrated",
+    "objectives": [
+      "依据颜色位置和留白表达审美观点",
+      "区分画面观察与可讨论的解释"
+    ],
+    "context": "下图为本课原创代码绘制抽象构图，不模仿或引用真实画家作品。观点不设唯一情绪答案。",
+    "input": {
+      "type": "reading",
+      "title": "At the Edge: an original colour study",
+      "english": "The original study At the Edge places a large blue rectangle in the lower-left part of a pale canvas and a smaller orange oval near the upper right. A thin grey horizontal bar sits close to the bottom, while much of the upper-left area remains empty. Nia reads the blue block as an anchor and the orange shape as a point pulling attention across the space. She finds the diagonal relationship energetic. Sol sees the same arrangement as slightly uneasy because the orange shape seems isolated from the heavier block. Both can point to visible details, yet neither feeling is a measured property of the canvas. A useful discussion distinguishes where the shapes are from what those positions suggest to a viewer. It can compare size, colour contrast and empty space without requiring agreement or declaring that a different response shows poor taste. The task is to build an interpretation that another person can follow, not guess the artist's private intention.",
+      "chinese": "原创At the Edge浅底左下大蓝矩形、右上小橙椭圆，底部细灰横条，左上多留空。Nia视蓝为锚、橙拉视线跨空间，觉对角有活力；Sol因橙与重块隔离觉得略不安。细节可见，情绪非测量属性。分哪里有形与位置引何感，比较大小色对比留白，不强同意或说异议没品味，也不猜作者私意。"
+    },
+    "diagram": {
+      "type": "composition",
+      "title": "AT THE EDGE / ORIGINAL COLOUR STUDY",
+      "columns": [
+        "Element",
+        "Position",
+        "Visible feature"
+      ],
+      "rows": [
+        [
+          "Blue rectangle",
+          "Lower left",
+          "Large"
+        ],
+        [
+          "Orange oval",
+          "Upper right",
+          "Smaller"
+        ],
+        [
+          "Grey bar",
+          "Near bottom",
+          "Thin / horizontal"
+        ]
+      ],
+      "shapes": [
+        {
+          "kind": "rect",
+          "x": 0.14,
+          "y": 0.42,
+          "width": 0.29,
+          "height": 0.34,
+          "color": "#24708A"
+        },
+        {
+          "kind": "ellipse",
+          "x": 0.74,
+          "y": 0.18,
+          "width": 0.12,
+          "height": 0.22,
+          "color": "#E69742"
+        },
+        {
+          "kind": "rect",
+          "x": 0.14,
+          "y": 0.85,
+          "width": 0.68,
+          "height": 0.015,
+          "color": "#BCC7C8"
+        }
+      ],
+      "alt": "原创浅色画布，左下大蓝矩形，右上较小橙椭圆，底部细灰横条，左上大量留空。不同观看者可据大小、色彩和隔离感讨论活力或不安，无唯一情绪结论。"
+    },
+    "language": {
+      "explanation": "I read…as…说明个人解释，draws my attention to…描述视觉作用，because引可见依据。lower-left和upper-right是位置观察，energetic或uneasy是体验判断。may suggest保留另一读法，I see why…while…可承认对方依据仍保留自己观点。图像能支持解释讨论，不能直接证明作者意图或所有观众情绪，更不能用品味标签替论证。",
+      "examples": [
+        [
+          "The orange oval sits near the upper right.",
+          "橙椭圆靠右上。"
+        ],
+        [
+          "I read the blue block as an anchor because of its size and position.",
+          "因大小位置，我把蓝块看作锚。"
+        ],
+        [
+          "The separation may feel energetic to one viewer and uneasy to another.",
+          "分离可能让一人觉有活力另一人不安。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项是图中可观察位置而非情绪判断？",
+        "choices": [
+          "The orange oval is near the upper right",
+          "Every viewer feels energetic",
+          "The artist certainly intended anxiety"
+        ],
+        "answer": 0,
+        "explanation": "橙椭圆位置可直接由原创图核对。人人感受和作者一定意图不是画面测量事实，需区分可见安排与个人解释，不让确定语气越过证据。"
+      },
+      {
+        "prompt": "哪种审美论点给了可见依据？",
+        "choices": [
+          "Anyone who disagrees has poor taste",
+          "I feel tension because the small orange shape is separated from the heavier blue block",
+          "The work is best because I say so"
+        ],
+        "answer": 1,
+        "explanation": "第二项把紧张感连到大小与分离关系，别人可跟随讨论。其余靠贬低或自我断言，没有说明作品细节，不能替代有依据的观点。"
+      }
+    ],
+    "guided": {
+      "prompt": "看原创图写一段审美意见，先描述三个元素与留白，再选活力或不安的一种解释，给两个细节依据并承认另一读法；别猜作者意图或要求人人同意。",
+      "criteria": [
+        "位置颜色形状准确",
+        "观点有两条依据",
+        "观察解释分开且开放"
+      ],
+      "model": "The canvas has a large blue rectangle low on the left, a smaller orange oval high on the right and a thin grey bar near the bottom, with substantial empty space above. I read the diagonal separation as energetic because my eye moves between unequal shapes and contrasting colours. I can also see why the isolated orange shape might feel uneasy to another viewer. Neither response establishes the artist's intention or a universal emotion.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "指图先只说可见事实，再说个人解释和because依据，邀请同伴不同读法。",
+      "criteria": [
+        "不先给情绪当事实",
+        "至少两细节",
+        "异议不评人格品味"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：想象原创构图中央小黑方块、两侧大小相近浅圆、上方空白。你觉平静因近对称，朋友觉空旷。写观察与两解释，说明这是想象构图非真实名作。",
+      "criteria": [
+        "中央方与两圆布局",
+        "近对称平静依据",
+        "空旷另一读法不猜意图"
+      ],
+      "model": "In this imagined original composition, a small black square sits centrally between two similarly sized pale circles, with empty space above. I find it calm because the near-symmetry and balanced sizes make my eye pause. Another viewer might find the same space empty or distant. We can compare those readings through the arrangement rather than claim a famous artist intended one feeling or that everyone must respond alike.",
+      "words": [
+        55,
+        125
+      ]
+    },
+    "review": "合上图回答：右上位置与不安感是同类事实吗？不同感受能否都给细节依据？核对观察与解释不同、可以。先口述不含情绪的画面，再加I read…as和because。明天换想象近对称构图，承认另一读法；审美讨论不是猜唯一答案，也不靠虚构作者名望或贬低他人口味来获胜。"
+  },
+  {
+    "id": "culture-leisure-018",
+    "titleEnglish": "Understanding Humour From Context",
+    "presentation": "dialogue",
+    "objectives": [
+      "根据前后语境识别字面与玩笑差别",
+      "不确定幽默时通过澄清确认"
+    ],
+    "context": "原创虚构朋友对话，不引用真实喜剧或宣称所有英语使用者用同一种幽默。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Dana",
+        "b": "Luis"
+      },
+      "turns": [
+        [
+          "a",
+          "In the story we read, the tiny printer stopped again, and Mo said, 'What a wonderfully efficient machine.' Was he praising it?",
+          "故事小打印机又停，Mo说多么高效的机器，是赞吗？"
+        ],
+        [
+          "b",
+          "Probably not in that context. The positive words clash with the repeated failure. The next line says he smiled at his own exaggeration, so the text gives us a clue.",
+          "那语境多半非，正词与反复失败冲突；下句写他笑自己的夸张，给线索。"
+        ],
+        [
+          "a",
+          "If I heard only that sentence without the failed printing or the smile, I might take it literally.",
+          "只听该句无失败和笑，可能按字面。"
+        ],
+        [
+          "b",
+          "Exactly. Humour isn't stored in the words alone. Context and response matter, and a speaker can also be serious when the same words are true.",
+          "幽默不只词本身，语境反应重要，相同词真实时也可认真。"
+        ],
+        [
+          "a",
+          "Could I ask, 'Do you mean that literally, or are you joking?' if I'm unsure? I don't want to pretend I understood and then repeat it as a real review.",
+          "不确定可问字面还是玩笑吗？不想假装懂再当真影评传。"
+        ],
+        [
+          "b",
+          "Yes. A friendly clarification helps. Understanding one example doesn't mean we can label every positive sentence sarcasm or assume humour works the same for everyone.",
+          "可以，友善澄清有帮助；懂一例不表示所有正句都讽刺或人人幽默相同。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "literally按字面，clash with与…冲突，exaggeration夸张，joking玩笑。probably in this context保留判断范围，next line gives a clue依靠文本而非只猜音调。Do you mean…?可核实意图；相同词在别的情境可能认真，不能给某词永久讽刺标签。幽默理解需考虑对象反应与沟通，不必因不懂而假装已懂。",
+      "examples": [
+        [
+          "The praise clashes with what just happened.",
+          "赞语与刚发生事冲突。"
+        ],
+        [
+          "Do you mean that literally, or are you joking?",
+          "按字面还是开玩笑？"
+        ],
+        [
+          "The same words could be serious in another context.",
+          "同样词别语境可认真。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "本故事哪些线索支持非字面理解？",
+        "choices": [
+          "Repeated printer failure and Mo's smile at the exaggeration",
+          "A rule that every compliment is sarcastic",
+          "The word machine alone"
+        ],
+        "answer": 0,
+        "explanation": "失败与正面赞语不符，后句又写笑自己的夸张，两项上下文共同支持。machine本身无幽默，所有赞美都讽刺的规则也不存在。"
+      },
+      {
+        "prompt": "若只听一句仍不确定，哪种回应合适？",
+        "choices": [
+          "Pretend to understand and publish a literal review",
+          "Ask whether it is literal or a joke",
+          "Declare every speaker has identical humour"
+        ],
+        "answer": 1,
+        "explanation": "友善澄清可确认意图，不把猜测转成事实。假装懂或以一个例子推人人幽默相同，都忽略语境与个人差异，无法保证理解。"
+      }
+    ],
+    "guided": {
+      "prompt": "给学习伙伴解释打印机例子的幽默，引用失败与笑两个语境线索，说明脱离语境可能字面，提供澄清问句并拒绝所有赞语皆讽刺的概括。",
+      "criteria": [
+        "两线索明确",
+        "字面与语境区别",
+        "澄清及范围限制"
+      ],
+      "model": "Mo's praise is probably non-literal here because the printer has repeatedly failed, and the next line describes his smile at the exaggeration. Without those clues, the sentence could be genuine praise. If unsure, I can ask, 'Do you mean that literally, or are you joking?' This example shows why context matters; it doesn't establish that every positive sentence is sarcastic or that everyone shares the same humour.",
+      "words": [
+        55,
+        125
+      ]
+    },
+    "speaking": {
+      "prompt": "编一句原创正面表达，给认真和玩笑两种前后情境，再用澄清问句区别。",
+      "criteria": [
+        "不只靠单词猜",
+        "两种情境合理",
+        "不嘲笑不理解者"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：原创故事中角色抱一大堆书，朋友笑说“Just a little light reading”，下句确认双方笑夸张。解释为何不是重量报告，并给脱离上下文时的澄清，不推广所有little都玩笑。",
+      "criteria": [
+        "大堆书与轻松措辞反差",
+        "双方笑夸张线索",
+        "非重量事实与澄清"
+      ],
+      "model": "In this invented scene, the large pile of books contrasts with 'a little light reading', and the following line confirms that both friends laugh at the exaggeration. It is not a measurement of the books' weight. Without the surrounding scene, I would ask whether the comment is literal or a joke. The clue comes from this context, not a rule that the word little is always humorous.",
+      "words": [
+        55,
+        125
+      ]
+    },
+    "review": "不看对话回答：efficient一词本身一定讽刺吗？哪里给Mo玩笑线索？核对不是、失败与后句笑。为同一句话编两种情境，再练Do you mean that literally。明天用书堆原创例子，区分夸张与测量，不把幽默理解当作大家必须共享的固定规则，也不因别人询问就嘲笑其语言能力。"
+  },
+  {
+    "id": "culture-leisure-019",
+    "titleEnglish": "Comparing Two Angles on the Same Event",
+    "presentation": "paged",
+    "objectives": [
+      "识别报道选择的事实与叙述重点",
+      "写保留证据范围的综合说明"
+    ],
+    "context": "报道、标题、采访与数字全部虚构，不是新闻或现实社区事件。",
+    "input": {
+      "type": "reading",
+      "title": "One festival, two accounts",
+      "english": "Two invented reports describe the same community arts afternoon. Report A, titled 'A Street Finds Its Voice', focuses on music, shared drawings and interviews with five visitors who enjoyed meeting neighbours. Report B, titled 'An Afternoon With a Cleanup Cost', focuses on three residents who disliked the noise and on the volunteers who cleared the square afterwards. The event record in the exercise lists an estimated six hundred visits, not six hundred identified individual people, and says cleanup took forty minutes. Neither headline alone gives the full account. A reader can compare which details each report selects and which voices are absent without immediately deciding that one writer is lying. The positive interviews do not prove every visitor enjoyed the event, and three complaints do not establish that the entire neighbourhood opposed it. A careful combined summary reports the shared arts activity, the differing experiences and the stated cleanup information, while preserving the limits of the numbers and asking what further context would help.",
+      "chinese": "两虚构报道同一社区艺术下午：A侧重音乐画作与五位开心访客，B侧重三居民嫌噪和清场志愿者。记录估六百访问次数非确认六百独立人，清场四十分钟。标题都非全貌，可比选择缺席声音，不立刻认定一方撒谎。五正访谈非所有访客喜，三投诉非全街反对；综合说活动、不同体验、清场并保数值范围。"
+    },
+    "language": {
+      "explanation": "focuses on、emphasises、leaves out描述报道选择，不自动等于fabricates捏造。estimated visits与unique people范围不同，interviews with five不能替everyone。A presents…whereas B…比较角度，the record states…引用共同数据。综合不是机械给两观点同等证明力，而是说明各证据能支持什么，并识别还缺哪些声音或背景。",
+      "examples": [
+        [
+          "A emphasises participation, whereas B focuses on disruption and cleanup.",
+          "A重参与，B重打扰清场。"
+        ],
+        [
+          "Six hundred visits is not a verified count of six hundred unique people.",
+          "六百访问非确认六百独立人。"
+        ],
+        [
+          "Selected interviews do not establish everyone's experience.",
+          "所选采访不能证明所有人体验。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "六百这个数本题如何限定？",
+        "choices": [
+          "An estimated number of visits",
+          "A verified list of six hundred different people",
+          "A measure of how many enjoyed the music"
+        ],
+        "answer": 0,
+        "explanation": "记录写estimated visits，可能同人多次访问，未给独立人数，更不是满意度计量。转述必须保留估计和计数对象，不能因整数好看就加强。"
+      },
+      {
+        "prompt": "两报道重点不同可以直接证明什么？",
+        "choices": [
+          "One author must be lying",
+          "They select different details and voices; further context may help",
+          "Everyone had an identical experience"
+        ],
+        "answer": 1,
+        "explanation": "文本提供角度选择差别，未证明捏造。五位好评或三位投诉都不能覆盖全体，应比较各自证据范围与缺项，而非自动给作者贴真假标签。"
+      }
+    ],
+    "guided": {
+      "prompt": "为虚构事件写综合摘要，包含艺术参与、五人正面与三人噪声体验的有限范围、估六百访问非独立人数、清场四十分，说明两报道角度而非判必有骗子。",
+      "criteria": [
+        "数字范围不加强",
+        "两角度与证据",
+        "缺全体结论"
+      ],
+      "model": "The arts afternoon included music and shared drawings, with five interviewed visitors describing positive experiences. Three interviewed residents disliked the noise, and the exercise record says cleanup took forty minutes. It estimates six hundred visits, not six hundred verified individual people. Report A foregrounds participation, while B foregrounds disruption and cleanup. These selected voices show differing experiences, not universal approval or opposition, and the different emphasis alone does not prove fabrication.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "比较两个虚构标题，分别说它强调谁、略去谁和数字怎样计，再给一个补充问题。",
+      "criteria": [
+        "选择与捏造分开",
+        "不以少数代全体",
+        "数值单位与估计保留"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：两虚构学习日报道，一篇访四位开心学员，另一访两位嫌等待长者，记录估120次入场非独立人数、收拾25分。写综合角度说明，不说全体满意或反对。",
+      "criteria": [
+        "4与2只受访者",
+        "120访问估计25分",
+        "角度不同非必造假"
+      ],
+      "model": "The two fictional accounts of the learning day select different experiences: four interviewed participants enjoyed it, while two mentioned long waits. The record estimates 120 entries, not verified unique attendance, and gives a twenty-five-minute cleanup. One account highlights learning and the other highlights waiting. A combined summary should preserve those limits and ask about missing context rather than infer universal satisfaction, universal opposition or dishonesty from differing emphasis alone.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "合上报道回答：visits是否必然等于独立人数？三位投诉是否代表全街？核对都不能。给A与B各写重点和证据范围，再拟一个缺席声音问题。明天换学习日报道，区分重点选择、估计单位与情绪评价；综合阅读要准确比较证据，不靠“两个说法不同必有骗子”或“各说一半必然相等”替代分析。"
+  },
+  {
+    "id": "culture-leisure-020",
+    "titleEnglish": "A Cultural Discussion That Builds on Evidence",
+    "presentation": "illustrated",
+    "objectives": [
+      "综合回应审美分歧、文化概括和文本幽默",
+      "用澄清、依据与保留异议组织讨论"
+    ],
+    "context": "虚构讨论工作坊，作品与发言皆为本课原创，不要求对真实艺术或群体作评价。",
+    "input": {
+      "type": "reading",
+      "title": "Three claims, three different responses",
+      "english": "At a fictional discussion workshop, the group considers an original poster with a large dark square, a small bright triangle and wide empty space. One participant says, 'It feels lonely to me because the shapes are far apart.' Another replies, 'People from your background always dislike empty space.' The facilitator separates the evidence-based personal reading from the unsupported group generalisation and invites the second person to describe their own response instead. Later, someone calls the poster 'very busy' while pointing at its almost empty surface and smiling; the group asks whether the phrase is a joke before treating it as a literal description. They do not have to reach one final emotional interpretation. Their shared task is to identify the claim type, ask for relevant detail, clarify uncertain intent and let disagreement remain respectful. A good closing summary can say what the shapes visibly do, which interpretations were offered and what was not established, without turning personal taste into a fact about an entire community or assuming that humour is obvious to every listener.",
+      "chinese": "虚构工作坊看原创海报：大暗方、小亮三角和大留白。一人因形隔远觉孤独，另一说你背景的人总不爱留白。主持分个人有据读法与无据群体概括，邀后者说自己。后来有人指近空面笑称很忙，先问是否玩笑才当字面。无需统一情绪，任务是分主张、要细节、澄清意图、保尊重异议；总结可说图形与解释，不把口味变全群体事实或假幽默人人懂。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "DISCUSSION / RESPOND TO THE CLAIM TYPE",
+      "columns": [
+        "Claim",
+        "Type",
+        "Helpful response"
+      ],
+      "rows": [
+        [
+          "Lonely because apart",
+          "Personal reading + detail",
+          "Ask / compare evidence"
+        ],
+        [
+          "Your background always…",
+          "Unsupported generalisation",
+          "Return to individual view"
+        ],
+        [
+          "Very busy + smile",
+          "Intent uncertain in context",
+          "Literal or joke?"
+        ],
+        [
+          "Visible shapes + space",
+          "Description",
+          "Keep apart from emotion"
+        ]
+      ],
+      "alt": "文化讨论分类表：因形隔远而孤独是有细节个人解释；背景人人如此是无据概括；很忙加微笑需澄清玩笑；可见形与留白属描述，和情绪区分。"
+    },
+    "language": {
+      "explanation": "If I understand your point…先准确复述，what detail supports…请求依据，I read it differently because…提出异议。unsupported generalisation不是另一种等价证据，应收窄到本人观点。Do you mean that literally?澄清幽默，we don't need one interpretation保留审美多义。总结应区分描述、解释、群体主张和意图，不为和气而把错误概括写成已同意事实。",
+      "examples": [
+        [
+          "If I understand your point, the distance suggests loneliness to you.",
+          "若理解准确，距离对你暗示孤独。"
+        ],
+        [
+          "I read it differently because the contrast draws my eye.",
+          "因对比吸引视线，我读法不同。"
+        ],
+        [
+          "Could we discuss your response without generalising about a group?",
+          "可谈你回应而不泛化群体吗？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句话已给个人解释的可讨论依据？",
+        "choices": [
+          "It feels lonely to me because the shapes are far apart",
+          "Everyone from your background always dislikes it",
+          "No one may ask what busy means"
+        ],
+        "answer": 0,
+        "explanation": "第一项把to me与形间距连起来，既有限又有细节。群体always缺证据，禁止澄清也不能支持理解；尊重讨论不要求接受无据概括。"
+      },
+      {
+        "prompt": "面对very busy与近空画面、微笑的反差，下一步是什么？",
+        "choices": [
+          "Assume every positive or negative phrase is literal forever",
+          "Ask whether the comment is literal or a joke",
+          "Decide one community has no humour"
+        ],
+        "answer": 1,
+        "explanation": "语境提示可能玩笑但意图仍应问清，不自动定字面或推整个群体幽默能力。澄清帮助所有听者跟上，比假装人人懂更准确。"
+      }
+    ],
+    "guided": {
+      "prompt": "替主持人写讨论总结，描述形与留白，复述孤独读法依据，纠正背景always概括、保留其他解释，并对busy先澄清，不要求全体同一感受。",
+      "criteria": [
+        "描述解释分开",
+        "无据群体概括不默认接受",
+        "幽默澄清与异议尊重"
+      ],
+      "model": "We observed a large dark square, a small bright triangle and substantial empty space. One reader associated their separation with loneliness, offering a detail we can discuss; others may interpret it differently. The claim about everyone from a background was not established and should return to an individual response. We also need to clarify whether 'very busy' was a joke before summarising its meaning. Our aim is reasoned, respectful discussion, not one compulsory emotion or an unsupported agreement about a community.",
+      "words": [
+        65,
+        145
+      ]
+    },
+    "speaking": {
+      "prompt": "看表主持两分钟讨论，先复述一个观点，再求证据、纠正泛化、澄清玩笑，最后总结仍有异议。",
+      "criteria": [
+        "不把尊重等于全同意",
+        "每种主张回应不同",
+        "总结不加强证据范围"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构短片长静景，一人因停顿觉耐心，另一说某年龄人都爱慢片；有人笑说“so much action”意图未明。写主持总结，分场景、个人解释、年龄概括与幽默澄清。",
+      "criteria": [
+        "静景与耐心解释不同",
+        "年龄全称无据",
+        "action意图需问非强统一"
+      ],
+      "model": "The scene contains a long still shot. One viewer reads the pause as patience, which can be discussed through the timing and what happens around it. The statement that an entire age group likes slow films is unsupported; let's ask for an individual response instead. Before recording 'so much action' as literal, we should clarify the smiling speaker's intention. We can summarise the different readings respectfully without requiring one reaction or turning a preference into a fact about a group.",
+      "words": [
+        65,
+        145
+      ]
+    },
+    "review": "合上表回答：有细节个人观点与背景always概括证据一样吗？不同感受是否必须统一才算好讨论？核对不同、不必。按描述、解释、概括、幽默四类各拟一句和回应。明天换静景短片，先复述再问依据与意图；尊重异议也可明确拒绝无据群体断言，不用假共识掩盖不同类型主张的边界。"
+  }
+]

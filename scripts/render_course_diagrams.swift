@@ -20,7 +20,8 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
               let columns = diagram["columns"] as? [String], let cells = diagram["rows"] as? [[String]],
               (2...4).contains(columns.count), (1...6).contains(cells.count), cells.allSatisfy({ $0.count == columns.count }) else { fatalError("Invalid diagram data") }
         let isMap = diagram["type"] as? String == "map"
-        let width = 900, height = isMap ? 900 : 165 + (cells.count + 1) * 160
+        let isComposition = diagram["type"] as? String == "composition"
+        let width = 900, height = (isMap || isComposition) ? 900 : 165 + (cells.count + 1) * 160
         guard let bitmap = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: width, pixelsHigh: height, bitsPerSample: 8,
             samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0),
               let context = NSGraphicsContext(bitmapImageRep: bitmap) else { fatalError("Bitmap context unavailable") }
@@ -77,6 +78,22 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
                 rectangle(box,.white); label(name,box,size:36,bold:true)
             }
             label("Schematic route / not a real navigation map", CGRect(x:32,y:820,width:836,height:45),size:26)
+        } else if isComposition {
+            guard let shapes = diagram["shapes"] as? [[String:Any]], (2...8).contains(shapes.count) else { fatalError("Composition shapes required") }
+            rectangle(CGRect(x:32,y:170,width:836,height:600),NSColor(calibratedRed:0.99,green:0.98,blue:0.94,alpha:1))
+            for shape in shapes {
+                guard let kind=shape["kind"] as? String, ["rect","ellipse"].contains(kind),
+                      let x=shape["x"] as? Double, let y=shape["y"] as? Double,
+                      let w=shape["width"] as? Double, let h=shape["height"] as? Double,
+                      [x,y,w,h].allSatisfy({ $0.isFinite }), x>=0, y>=0, w>0, h>0, x+w<=1, y+h<=1,
+                      let colour=shape["color"] as? String,
+                      colour.range(of:"^#[0-9A-Fa-f]{6}$",options:.regularExpression) != nil,
+                      let hex=UInt32(colour.dropFirst(),radix:16) else { fatalError("Invalid composition shape") }
+                NSColor(calibratedRed:CGFloat((hex>>16)&255)/255,green:CGFloat((hex>>8)&255)/255,blue:CGFloat(hex&255)/255,alpha:1).setFill()
+                let rect=CGRect(x:32+x*836,y:170+y*600,width:w*836,height:h*600)
+                (kind=="ellipse" ? NSBezierPath(ovalIn:rect) : NSBezierPath(rect:rect)).fill()
+            }
+            label("Original composition / interpretations may differ",CGRect(x:32,y:820,width:836,height:45),size:26)
         } else {
         let cellWidth = 836.0 / Double(columns.count)
         for (index, name) in columns.enumerated() {

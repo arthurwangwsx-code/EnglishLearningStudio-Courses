@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "周六活动表：绘画十点至十一点，十五分间隔，读书圈十一点十五至四十五，同楼；两人十至十二有空但名额待查。",
+  "columns" : [
+    "Activity",
+    "Start \/ duration",
+    "Finish"
+  ],
+  "rows" : [
+    [
+      "Drawing",
+      "10:00 \/ 1 hour",
+      "11:00"
+    ],
+    [
+      "Gap",
+      "15 minutes",
+      "Same building"
+    ],
+    [
+      "Reading circle",
+      "11:15 \/ 30 min",
+      "11:45"
+    ],
+    [
+      "Your free time",
+      "10:00–12:00",
+      "Check places first"
+    ]
+  ],
+  "title" : "SATURDAY \/ LEISURE MORNING",
+  "type" : "table"
+}

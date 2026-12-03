@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/culture-leisure-015.png",
+  "byteCount" : 98936,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 965,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/culture-leisure-015-prompt.txt",
+  "sha256" : "123b0affefff5de7f8bf35180ba727372f292a3440c825c0cbba4363a0ebeaf3",
+  "sourceData" : "culture-leisure-b1.json",
+  "width" : 900
+}

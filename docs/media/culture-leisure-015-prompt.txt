@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构阅读推荐表：窗边座八分钟温和留座，午夜信号二十五分钟悬疑空站，四人面包十五分钟喜剧做饭；Noor今晚十分钟想平静不黑暗。",
+  "columns" : [
+    "Work",
+    "Estimated time",
+    "Tone \/ premise"
+  ],
+  "rows" : [
+    [
+      "Seat by the Window",
+      "8 min",
+      "Gentle \/ a saved seat"
+    ],
+    [
+      "Midnight Signal",
+      "25 min",
+      "Suspense \/ empty station"
+    ],
+    [
+      "Bread for Four",
+      "15 min",
+      "Comic \/ shared cooking"
+    ],
+    [
+      "Noor tonight",
+      "10 min available",
+      "Calm \/ no dark mystery"
+    ]
+  ],
+  "title" : "FICTIONAL READING \/ MATCH THE REQUEST",
+  "type" : "table"
+}
