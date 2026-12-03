@@ -7,6 +7,8 @@ import unittest
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from validate_authored_curriculum import audit, reject_reused_input, validate_bar_data
+from compile_authored_lessons import material
+from validate import parse_lesson
 
 
 class AuthoredCurriculumTests(unittest.TestCase):
@@ -18,6 +20,29 @@ class AuthoredCurriculumTests(unittest.TestCase):
         self.assertFalse(audit([self.row],self.plan)['all400Complete'])
         with self.assertRaisesRegex(ValueError,'all400'):
             audit([self.row],self.plan,True)
+
+    def test_pronunciation_lessons_are_discoverable_by_declared_skill(self):
+        self.row['id']='pronunciation-listening-001'
+        meta,blocks=parse_lesson(material(self.row,self.plan))
+        self.assertIn('pronunciation',meta['skills'])
+        self.assertIn('listening',meta['skills'])
+        self.assertTrue(any(b['type']=='dialogue' for b in blocks))
+
+    def test_other_categories_are_not_all_relabelled_as_pronunciation(self):
+        meta,_=parse_lesson(material(self.row,self.plan))
+        self.assertNotIn('pronunciation',meta['skills'])
+
+    def test_authored_demo_selection_survives_the_renderer_contract(self):
+        for chosen in [['turn-01','turn-03'], []]:
+            with self.subTest(chosen=chosen):
+                self.row['speaking']['referenceTurns']=chosen
+                _,blocks=parse_lesson(material(self.row,self.plan))
+                self.assertEqual(next(b for b in blocks if b['type']=='speaking')['referenceTurnIds'],chosen)
+
+    def test_authored_demo_cannot_reference_a_missing_turn(self):
+        self.row['speaking']['referenceTurns']=['turn-99']
+        with self.assertRaisesRegex(ValueError,'authored speaking references'):
+            material(self.row,self.plan)
 
     def test_name_changes_do_not_hide_reused_teaching_input(self):
         a='Maya takes the morning train to the museum. She buys a ticket at the desk, checks the map, and asks where the afternoon workshop begins. The assistant explains that the room is upstairs, beside the reading area.'

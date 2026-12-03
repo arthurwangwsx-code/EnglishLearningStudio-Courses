@@ -74,6 +74,9 @@ def audit(rows, plan, require_complete=False):
         text=(ROOT/'lessons'/(row['id']+'.md')).read_text(encoding='utf-8');m,blocks=parse_lesson(text)
         require(m['categoryId']==p['categoryId'] and m['targetLevel']==p['targetLevel'] and m['title']==p['title'], 'catalog mismatch')
         require(m['status']=='draft' and not m.get('reviewedBy'), 'do not fabricate approval')
+        if p['categoryId'] == 'pronunciation-listening':
+            require('pronunciation' in m['skills'] and 'listening' in m['skills'] and source['type']=='dialogue',
+                    'pronunciation lessons need declared skills and playable dialogue input')
         require(sum(b['type']=='writing' for b in blocks)>=2 and any(b['type']=='speaking' for b in blocks), 'missing guided/transfer or oral practice')
         if row['presentation']=='illustrated':
             if row['diagram'].get('type') == 'bars': validate_bar_data(row['diagram'])

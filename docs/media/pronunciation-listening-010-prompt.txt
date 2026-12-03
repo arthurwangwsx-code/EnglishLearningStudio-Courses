@@ -1,0 +1,56 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构路线北朝上：十点十B门向东三分钟服务台，再北两分钟C室约十点十五，会议十点二十，留五分钟；非真实导航。",
+  "columns" : [
+    "Part",
+    "Given time"
+  ],
+  "locations" : [
+    {
+      "id" : "gate",
+      "name" : "Gate B",
+      "x" : 0.20000000000000001,
+      "y" : 0.75
+    },
+    {
+      "id" : "desk",
+      "name" : "Help desk",
+      "x" : 0.65000000000000002,
+      "y" : 0.75
+    },
+    {
+      "id" : "room",
+      "name" : "Room C",
+      "x" : 0.65000000000000002,
+      "y" : 0.14999999999999999
+    }
+  ],
+  "paths" : [
+    {
+      "from" : "gate",
+      "label" : "3 min",
+      "to" : "desk"
+    },
+    {
+      "from" : "desk",
+      "label" : "2 min",
+      "to" : "room"
+    }
+  ],
+  "rows" : [
+    [
+      "Gate B to help desk",
+      "3 min \/ east"
+    ],
+    [
+      "Help desk to Room C",
+      "2 min \/ north"
+    ],
+    [
+      "Meeting",
+      "10:20 \/ room arrival10:15"
+    ]
+  ],
+  "title" : "FICTIONAL VENUE \/ LISTENING ROUTE",
+  "type" : "map"
+}

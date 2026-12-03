@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "咨询表：开始十四点十五即过两点一刻，非十四点五十；票十三镑五十便士非三十镑十五；时间金额分字段带单位。",
+  "columns" : [
+    "Field",
+    "Confirmed value",
+    "Useful clarification"
+  ],
+  "rows" : [
+    [
+      "Start time",
+      "14:15 \/ two fifteen",
+      "Quarter past two \/ not14:50"
+    ],
+    [
+      "Ticket price",
+      "GBP13.50",
+      "13 pounds +50 pence \/ not30.15"
+    ],
+    [
+      "Confirmation",
+      "Keep units attached",
+      "Time is not a money amount"
+    ]
+  ],
+  "title" : "FICTIONAL TALK \/ HEARD DETAILS",
+  "type" : "table"
+}

@@ -22,6 +22,7 @@ def material(row, plan):
     source = row['input']
     require(source['type'] in {'dialogue', 'reading'}, 'authored input required')
     skills = ['grammar', 'vocabulary', 'writing', 'speaking']
+    if expected['categoryId'] == 'pronunciation-listening': skills.append('pronunciation')
     blocks = [dict(id='context', type='text', page=1, required=True, markdown=row['context'])]
     if source['type'] == 'dialogue':
         skills.append('listening')
@@ -37,6 +38,12 @@ def material(row, plan):
         blocks.append(dict(id='lesson-input', type='text', page=1, required=True,
                            markdown='## ' + source['title'] + '\n\n' + source['english'] + '\n\n' + source['chinese']))
         refs = []
+    if 'referenceTurns' in row['speaking']:
+        chosen = row['speaking']['referenceTurns']
+        require(source['type']=='dialogue' and isinstance(chosen,list) and len(chosen)<=80 and
+                all(isinstance(x,str) for x in chosen) and len(set(chosen))==len(chosen) and
+                all(x in {t['id'] for t in turns} for x in chosen), 'invalid authored speaking references')
+        refs = chosen
     if row['presentation'] == 'illustrated':
         diagram = row['diagram']
         require(diagram['alt'].strip() and diagram['rows'], 'meaningful diagram and alt required')

@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "词界对照：an aim是目标问达成什么，a name是名称问叫什么；某连贯读法声音可近，需语境或澄清非假装纯音总可分。",
+  "columns" : [
+    "Phrase",
+    "Meaning here",
+    "Clarifying question"
+  ],
+  "rows" : [
+    [
+      "an aim",
+      "Purpose \/ goal",
+      "What should the work achieve?"
+    ],
+    [
+      "a name",
+      "Label \/ title",
+      "What should we call it?"
+    ],
+    [
+      "Sound may be close",
+      "Context matters",
+      "Goal or label?"
+    ]
+  ],
+  "title" : "PHRASE BOUNDARIES \/ CHECK THE MEANING",
+  "type" : "table"
+}

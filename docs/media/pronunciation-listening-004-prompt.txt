@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "数字对照：thirteen十三一三，thirty三十三零，fourteen十四一四，forty四十四零；逐位复述是核听方法非统一重音口诀。",
+  "columns" : [
+    "Word",
+    "Number",
+    "Clarification"
+  ],
+  "rows" : [
+    [
+      "thirteen",
+      "13",
+      "one \/ three"
+    ],
+    [
+      "thirty",
+      "30",
+      "three \/ zero"
+    ],
+    [
+      "fourteen",
+      "14",
+      "one \/ four"
+    ],
+    [
+      "forty",
+      "40",
+      "four \/ zero"
+    ]
+  ],
+  "title" : "NUMBER CONTRASTS \/ SAY DIGITS TO CHECK",
+  "type" : "table"
+}

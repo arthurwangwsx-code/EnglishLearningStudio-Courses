@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "主重音视觉表：teacher首部TEA，hotel第二部TEL，banana第二中部NA；大写和分隔只练习标记非正式改拼写。",
+  "columns" : [
+    "Word",
+    "Practice marking",
+    "Main part"
+  ],
+  "rows" : [
+    [
+      "teacher",
+      "TEA-cher",
+      "First"
+    ],
+    [
+      "hotel",
+      "ho-TEL",
+      "Second"
+    ],
+    [
+      "banana",
+      "ba-NA-na",
+      "Second \/ middle"
+    ]
+  ],
+  "title" : "MAIN WORD STRESS \/ VISUAL CUES",
+  "type" : "table"
+}

@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "同句焦点表：问谁可突出Mira，问哪图突出revised，问何时突出yesterday；关键差别明说对比，不从重音推出所有未说事实。",
+  "columns" : [
+    "Question",
+    "Possible focus",
+    "Meaning to check"
+  ],
+  "rows" : [
+    [
+      "Who sent it?",
+      "Mira",
+      "Person"
+    ],
+    [
+      "Which map?",
+      "revised",
+      "Version \/ object"
+    ],
+    [
+      "When?",
+      "yesterday",
+      "Time"
+    ],
+    [
+      "If critical",
+      "Say contrast explicitly",
+      "Not every unstated fact is implied"
+    ]
+  ],
+  "title" : "SAME SENTENCE \/ DIFFERENT QUESTION",
+  "type" : "table"
+}

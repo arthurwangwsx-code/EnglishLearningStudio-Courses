@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "听力笔记：Omar周二午前与Rina核两拼写，确认后改告设计，设计备周三核；中午未回报Pia不猜；本指令周二不向客发内稿。",
+  "columns" : [
+    "Action",
+    "Owner \/ input",
+    "When \/ condition"
+  ],
+  "rows" : [
+    [
+      "Check2 spellings",
+      "Omar with Rina",
+      "Tue noon"
+    ],
+    [
+      "Update + tell design",
+      "Omar",
+      "After confirmation"
+    ],
+    [
+      "Prepare final layout",
+      "Designer",
+      "For Wed review"
+    ],
+    [
+      "Report missing reply",
+      "Omar to Pia",
+      "Tue noon \/ don't guess"
+    ],
+    [
+      "Send internal draft to guests",
+      "Not allowed in this instruction",
+      "Don't send Tuesday"
+    ]
+  ],
+  "title" : "LISTENING NOTES \/ KEEP THE RELATIONSHIPS",
+  "type" : "table"
+}

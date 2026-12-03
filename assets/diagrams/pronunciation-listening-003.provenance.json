@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/pronunciation-listening-003.png",
+  "byteCount" : 58611,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 805,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/pronunciation-listening-003-prompt.txt",
+  "sha256" : "d3cffc01f032ddbd38b774a8ddc8ecc54f8f193830b891e741e82e089b6514f4",
+  "sourceData" : "pronunciation-listening-a1.json",
+  "width" : 900
+}
