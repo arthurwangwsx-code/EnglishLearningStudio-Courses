@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "房间用途表：客厅共享有沙发桌子，厨房可泡茶且在客厅旁，浴室蓝门，主人卧室白门需先敲门，客房今晚给客人。",
+  "columns" : [
+    "Place",
+    "Use",
+    "Door \/ note"
+  ],
+  "rows" : [
+    [
+      "Living room",
+      "Shared",
+      "Sofa + table"
+    ],
+    [
+      "Kitchen",
+      "Make tea",
+      "Next to living room"
+    ],
+    [
+      "Bathroom",
+      "Shared",
+      "Blue door"
+    ],
+    [
+      "My bedroom",
+      "Private",
+      "White \/ knock first"
+    ],
+    [
+      "Spare room",
+      "Guest tonight",
+      "For you"
+    ]
+  ],
+  "title" : "OUR FLAT \/ VISITOR GUIDE",
+  "type" : "table"
+}

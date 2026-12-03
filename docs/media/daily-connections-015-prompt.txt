@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构方案比较：博物馆12英镑、无台阶通道、室内；公园步行8英镑、需步行90分钟、室外；手工课18英镑、仅楼梯、室内。Liam预算最多15英镑，Priya需要无台阶且避免长走，Mei希望室内。",
+  "columns" : [
+    "Option",
+    "Cost",
+    "Access",
+    "Setting"
+  ],
+  "rows" : [
+    [
+      "Museum",
+      "£12",
+      "Step-free",
+      "Indoors"
+    ],
+    [
+      "Park walk",
+      "£8",
+      "90-min walk",
+      "Outdoors"
+    ],
+    [
+      "Craft class",
+      "£18",
+      "Stairs only",
+      "Indoors"
+    ]
+  ],
+  "title" : "FICTIONAL DAY-OUT OPTIONS",
+  "type" : "table"
+}

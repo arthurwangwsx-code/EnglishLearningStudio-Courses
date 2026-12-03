@@ -1,5 +1,7 @@
 # Course repository workflow
 
+- Latest owner decision2026-12-03: author all20 categories with at least20 complete lessons each and distribute all400 to the owner's App before waiting for human approval or teaching review.20 lessons is a production checkpoint, not completion. Keep metadata draft and use the already-authorized signed pilot channel; stable teaching release and public App publication remain separate. Real lesson bodies, rationale-backed exercises, productive transfer, review and meaningful licensed/original illustrations remain required. Never fabricate reviewedBy or count titles/templates as authored lessons.
+
 - Use master for serial development. Do not create/switch feature branches, worktrees or copy checkouts.
 - This is a separate public original-course repository, never an application-source mirror.
 - Do not upload credentials, private lessons, learner records, recordings or third-party course/media assets.

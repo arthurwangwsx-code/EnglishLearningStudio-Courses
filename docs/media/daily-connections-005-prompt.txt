@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "Maple Court欢迎告示：星期六下午2至4点，公共花园。Jo负责楼宇问题，Luis介绍散步小组；有茶和水，没有午餐。姓名卡只写名字；4点后到访应参加下次活动。",
+  "columns" : [
+    "Item",
+    "Information",
+    "Contact \/ note"
+  ],
+  "rows" : [
+    [
+      "Time",
+      "Saturday 2-4 pm",
+      "Welcome table"
+    ],
+    [
+      "Place",
+      "Shared garden",
+      "Building: Jo"
+    ],
+    [
+      "Group",
+      "Walking group",
+      "Luis"
+    ],
+    [
+      "Drinks",
+      "Tea + water",
+      "No lunch"
+    ],
+    [
+      "Name card",
+      "First name only",
+      "No full address"
+    ]
+  ],
+  "title" : "MAPLE COURT WELCOME",
+  "type" : "table"
+}

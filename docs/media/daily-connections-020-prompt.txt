@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "社区晚会流程：18:00欢迎，可用希望别人称呼的名字；18:20介绍，不拍照；18:40自愿分组；19:00休息，可以提前离开；19:20总结，不分发联系人名单。之后任何拍照仍需相关人员同意。",
+  "columns" : [
+    "Time",
+    "Activity",
+    "Participation note"
+  ],
+  "rows" : [
+    [
+      "18:00",
+      "Welcome",
+      "Preferred first names"
+    ],
+    [
+      "18:20",
+      "Introductions",
+      "No photographs"
+    ],
+    [
+      "18:40",
+      "Small groups",
+      "Joining is optional"
+    ],
+    [
+      "19:00",
+      "Break",
+      "Early departures OK"
+    ],
+    [
+      "19:20",
+      "Wrap-up",
+      "No contact list"
+    ]
+  ],
+  "title" : "COMMUNITY EVENING PLAN",
+  "type" : "table"
+}

@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "维修到达窗口与Rae时间对照：周二九至十一但住户十二点后；周三十三至十五但住户十四点半后；周五十至十二且住户上午均可。",
+  "columns" : [
+    "Day",
+    "Offered arrival",
+    "Rae available"
+  ],
+  "rows" : [
+    [
+      "Tuesday",
+      "09:00–11:00",
+      "After 12:00"
+    ],
+    [
+      "Wednesday",
+      "13:00–15:00",
+      "After 14:30"
+    ],
+    [
+      "Friday",
+      "10:00–12:00",
+      "All morning"
+    ]
+  ],
+  "title" : "REPAIR \/ ARRIVAL WINDOWS",
+  "type" : "table"
+}

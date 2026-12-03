@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/home-living-010.png",
+  "byteCount" : 89849,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 1125,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/home-living-010-prompt.txt",
+  "sha256" : "acda8be9013dee64d01ecfa8c0bfc77f74596d35174cdbca18943f7bd3ef4e3d",
+  "sourceData" : "home-living-a2.json",
+  "width" : 900
+}

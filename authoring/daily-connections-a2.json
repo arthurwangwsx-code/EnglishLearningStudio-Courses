@@ -1,0 +1,565 @@
+[
+  {
+    "id": "daily-connections-006",
+    "titleEnglish": "A normal day and one change",
+    "presentation": "dialogue",
+    "objectives": [
+      "用频率词和具体时间描述日常安排。",
+      "区分经常发生的习惯与今天临时改变的安排。"
+    ],
+    "context": "两位同事在上班前聊天。一人通常乘公交，今天却提前步行。听清为什么不同，再练习描述自己的一天；情境时间为虚构。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Rosa",
+        "b": "Dan"
+      },
+      "turns": [
+        [
+          "a",
+          "You're here early today, Dan. Do you usually start at eight?",
+          "Dan，你今天来得很早。你通常八点开始工作吗？"
+        ],
+        [
+          "b",
+          "Yes. I normally leave home at seven fifteen and take the bus. But today I'm walking because the weather is nice.",
+          "是的。我通常七点十五离家，乘公交。不过今天天气好，我步行过来。"
+        ],
+        [
+          "a",
+          "Does walking take longer? I cycle most days, but I don't know your route.",
+          "步行会花更长时间吗？我多数日子骑车，不过不熟悉你的路线。"
+        ],
+        [
+          "b",
+          "It takes about forty minutes, so I left home at seven. I had breakfast before I left.",
+          "大约四十分钟，所以我七点就出门了。我出门前吃了早餐。"
+        ],
+        [
+          "a",
+          "I usually eat here at half past eight. Then I check messages before my first meeting.",
+          "我通常八点半在这里吃早餐，然后在第一个会议前查看消息。"
+        ],
+        [
+          "b",
+          "What do you do after work? Do you go straight home?",
+          "你下班后做什么？直接回家吗？"
+        ],
+        [
+          "a",
+          "On Tuesdays I visit my sister. On other days I normally go home and cook.",
+          "星期二我去看姐姐。其他日子我通常回家做饭。"
+        ],
+        [
+          "b",
+          "That sounds good. Today I'll walk home too, but tomorrow I'll probably take my usual bus.",
+          "听起来不错。今天我回家也步行，不过明天很可能照常乘公交。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "usually、normally和most days说明频率或通常情况；today说明当前这一天，不应自动推广成每天都如此。描述习惯可用一般现在时：I usually take the bus。对话中今天的变化用I'm walking以及具体的过去出发时间交代。before和after说明动作先后，at接具体钟点，on Tuesdays表示星期二通常发生的安排。",
+      "examples": [
+        [
+          "I usually leave at seven fifteen.",
+          "我通常七点十五出门。"
+        ],
+        [
+          "Today I'm taking the train instead.",
+          "今天我改乘火车。"
+        ],
+        [
+          "I check my messages before the meeting.",
+          "我在会议前查看消息。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Why did Dan leave home earlier today?",
+        "choices": [
+          "His work starts an hour earlier.",
+          "He is walking, which takes about forty minutes.",
+          "He wants breakfast at Rosa's sister's home."
+        ],
+        "answer": 1,
+        "explanation": "Dan今天选择步行，路程约四十分钟，所以七点出门；他仍通常八点开始工作。Rosa探望姐姐是星期二的个人安排，不是Dan今天出门的原因。"
+      },
+      {
+        "prompt": "Which statement keeps the difference between habit and today's change?",
+        "choices": [
+          "Dan walks to work every day.",
+          "Rosa visits her sister every evening.",
+          "Dan normally takes the bus, but today he is walking."
+        ],
+        "answer": 2,
+        "explanation": "normally和today分别说明习惯与当天变化，第三项完整保留这种对比。Dan并非每天步行；Rosa说on Tuesdays，不能扩大成每天晚上都探亲。"
+      }
+    ],
+    "guided": {
+      "prompt": "以Dan的口吻给朋友写一段说明：平时如何上班、几点出门，今天为什么改了方式、几点离家。至少使用一个频率表达和一个对比连接词。",
+      "criteria": [
+        "平时是七点十五离家乘公交。",
+        "今天七点离家步行，原因与好天气有关。",
+        "习惯与今天的安排清楚分开。"
+      ],
+      "model": "I normally leave home at seven fifteen and take the bus to work. Today the weather is nice, so I'm walking. I left at seven because the walk takes about forty minutes.",
+      "words": [
+        25,
+        65
+      ]
+    },
+    "speaking": {
+      "prompt": "用四到五句说明自己的一个工作日，包含出门、午间或下班后的安排。再补充今天的一项变化，让听者能够区分“通常”与“今天”。",
+      "criteria": [
+        "至少给出两个时间信息。",
+        "用usually或normally描述习惯。",
+        "变化有明确的today或对比表达。"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你平时周六九点去市场，之后在家做饭；这个周六市场关闭，你十点去朋友家一起做饭。写一段消息说明正常安排和这次改变。",
+      "criteria": [
+        "旧安排和新安排不混淆。",
+        "说明市场关闭这个原因。",
+        "使用before／after或清楚的时间顺序。"
+      ],
+      "model": "I usually go to the market at nine on Saturdays and cook at home afterwards. This Saturday the market is closed, so I'm going to my friend's home at ten. We will cook together there.",
+      "words": [
+        25,
+        70
+      ]
+    },
+    "review": "## 用时间线回想\n1. normally和today分别指向什么范围？\n2. Dan今天七点出门，是否说明他的上班时间改变了？\n3. on Tuesdays能不能改成every evening？\n\n**自检线索：** 通常情况与当天安排；没有说明上班时间改变；不能任意扩大频率。请先画自己的正常日程，再改变其中一个环节，用五句英语说明原因和先后顺序。复述时检查频率词与具体钟点是否互相矛盾。"
+  },
+  {
+    "id": "daily-connections-007",
+    "titleEnglish": "An invitation with enough details",
+    "presentation": "paged",
+    "objectives": [
+      "从邀请信息中提取活动、时间、会合地点和回复方式。",
+      "发出信息完整但不过度施压的简短邀请。"
+    ],
+    "context": "你收到朋友发来的周末活动消息。先判断对方是在邀请、建议还是要求，再据此写自己的邀请，不要漏掉让对方作决定所需的信息。",
+    "input": {
+      "type": "reading",
+      "title": "A message from Priya",
+      "english": "Hi Eli! Would you like to join me at the small photography exhibition on Sunday? It opens at eleven, but I suggest we meet at the station entrance at ten forty-five. The gallery is a ten-minute walk from there. I'm planning to stay for about an hour, then have a snack nearby. You don't need to know much about photography; I just want some company. Please let me know by Friday evening if you can come. If Sunday doesn't work for you, that's fine—we can do something another time. Priya",
+      "chinese": "Eli，你好！星期日想和我一起看小型摄影展吗？展览十一点开放，不过我建议十点四十五在车站入口会合。从那里步行到画廊约十分钟。我打算看一小时左右，然后在附近吃点东西。你不必懂很多摄影，我只是想有人作伴。请在星期五晚上前告诉我能否来。如果星期日不合适也没关系，我们可以另找时间做点别的。Priya"
+    },
+    "language": {
+      "explanation": "Would you like to…?提出邀请，比直接说You must come更尊重对方选择。Let's…和I suggest we…都可提出安排，但要把建议与已经确定的事实分开：展览开放时间是eleven，会合建议是ten forty-five。by Friday evening表示回复期限，不是活动日期。完整邀请还应交代会合地点和大致时长，让对方判断是否方便。",
+      "examples": [
+        [
+          "Would you like to visit the exhibition with me?",
+          "你愿意和我一起看展览吗？"
+        ],
+        [
+          "I suggest we meet at the main entrance.",
+          "我建议在正门会合。"
+        ],
+        [
+          "Please let me know by Thursday evening.",
+          "请在星期四晚上前告诉我。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "When does Priya suggest meeting Eli?",
+        "choices": [
+          "Sunday at ten forty-five.",
+          "Friday at eleven.",
+          "Sunday at the end of the exhibition."
+        ],
+        "answer": 0,
+        "explanation": "活动在星期日，建议会合时间是十点四十五。星期五晚上是回复期限；十一点是展览开放时间，不能把这些不同用途的时间合并成会合安排。"
+      },
+      {
+        "prompt": "Which invitation leaves Eli a real choice?",
+        "choices": [
+          "You must come because I need company.",
+          "You don't know photography, so you cannot come.",
+          "Would you like to join me? If Sunday doesn't work, that's fine."
+        ],
+        "answer": 2,
+        "explanation": "第三项保留邀请和婉拒空间，符合原消息语气。原文没有要求Eli必须陪同，也没有把摄影知识作为参加条件，另外两项都改变了信息与人际含义。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Priya写一个更短的邀请，保留星期日摄影展、十点四十五车站入口会合和星期五晚上前回复三个关键信息，并说明对方不方便也可以拒绝。",
+      "criteria": [
+        "活动与会合信息齐全。",
+        "回复期限和活动日期分开。",
+        "语气给对方选择空间。"
+      ],
+      "model": "Would you like to visit the photography exhibition with me on Sunday? Let's meet at the station entrance at ten forty-five. Please let me know by Friday evening. If you can't come, that's completely fine.",
+      "words": [
+        28,
+        70
+      ]
+    },
+    "speaking": {
+      "prompt": "向伙伴发出一次完整邀请，说明做什么、哪天几点、在哪里会合和大约多久。最后留出拒绝或提出其他时间的空间，再听伙伴复述安排。",
+      "criteria": [
+        "邀请信息足够具体。",
+        "不把建议说成必须服从的要求。",
+        "复述后能发现漏掉的细节。"
+      ]
+    },
+    "transfer": {
+      "prompt": "你想邀请同学星期六参加河边素描活动，九点半在游客中心会合，活动约两小时，请星期四中午前回复。写一则新的邀请，避免沿用摄影展和车站信息。",
+      "criteria": [
+        "新活动、时间和地点准确。",
+        "回复期限明确。",
+        "语气友好且可拒绝。"
+      ],
+      "model": "Would you like to join the riverside sketching activity on Saturday? We can meet at the visitor centre at nine thirty and stay for about two hours. Please let me know by Thursday lunchtime. No problem if you're busy.",
+      "words": [
+        30,
+        75
+      ]
+    },
+    "review": "## 邀请的信息清单\n1. 活动时间、会合时间和回复期限有什么区别？\n2. 哪个表达能自然发出邀请？\n3. 为什么给出拒绝空间很重要？\n\n**自检线索：** 分别决定何时参加、何时见面和何时答复；Would you like to…?；邀请需要尊重对方选择。重新写一条你自己的活动邀请，再遮住原文让伙伴提问：Where、When、How long、Reply by when？检查是否每项都有答案。"
+  },
+  {
+    "id": "daily-connections-008",
+    "titleEnglish": "Saying yes or no, politely",
+    "presentation": "dialogue",
+    "objectives": [
+      "区别明确接受、明确拒绝和提出替代安排。",
+      "婉拒时表达感谢和简短理由，避免含糊承诺。"
+    ],
+    "context": "朋友邀请你参加周五晚餐，但你已经有安排。练习礼貌而清楚地拒绝，再讨论替代时间，不必为了显得友善而答应自己做不到的事。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Jack",
+        "b": "Mei"
+      },
+      "turns": [
+        [
+          "a",
+          "We're having a few friends over for dinner on Friday. Would you like to come?",
+          "我们周五请几位朋友来家里吃晚餐。你想来吗？"
+        ],
+        [
+          "b",
+          "Thanks for inviting me. I'd love to, but I can't make it this Friday. I'm helping my cousin move.",
+          "谢谢邀请。我很想来，但这周五没法参加。我要帮表亲搬家。"
+        ],
+        [
+          "a",
+          "No problem. We might play games afterwards, so you could come later if you're free.",
+          "没关系。之后我们可能玩游戏，如果有空你可以晚点来。"
+        ],
+        [
+          "b",
+          "That's kind of you, but I don't know what time we'll finish. I don't want you to wait for me.",
+          "你真好，不过我不知道我们几点能结束。我不想让你们等我。"
+        ],
+        [
+          "a",
+          "I understand. Shall we meet for coffee on Sunday instead?",
+          "明白。要不我们改成星期日喝咖啡？"
+        ],
+        [
+          "b",
+          "Sunday morning works for me. Is ten at the café near your house OK?",
+          "星期日上午我可以。十点在你家附近的咖啡馆好吗？"
+        ],
+        [
+          "a",
+          "Yes, let's do that. I'll send you the name of the café.",
+          "好，就这么定。我把咖啡馆名字发给你。"
+        ],
+        [
+          "b",
+          "Great, thank you. Have a lovely dinner on Friday, and I'll see you on Sunday.",
+          "太好了，谢谢。祝你们周五晚餐愉快，星期日见。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "I'd love to, but…先回应邀请的善意，再清楚说明不能参加。I can't make it指无法赴约，不是不能制作某件东西。拒绝可以给简短理由，不必详细解释私人安排。Sunday morning works for me说明替代时间合适。也要分清可能性与承诺：不知道几点结束，不应让朋友误以为自己一定会晚些到场。",
+      "examples": [
+        [
+          "Thanks for inviting me, but I can't make it.",
+          "谢谢邀请，不过我没法参加。"
+        ],
+        [
+          "Could we meet on Sunday instead?",
+          "我们能改成星期日见面吗？"
+        ],
+        [
+          "Ten o'clock works for me.",
+          "十点我可以。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What has Mei agreed to do?",
+        "choices": [
+          "Join Friday's dinner after helping her cousin.",
+          "Meet Jack for coffee on Sunday morning.",
+          "Play games on Friday at ten."
+        ],
+        "answer": 1,
+        "explanation": "Mei清楚拒绝了星期五，并确定星期日上午喝咖啡。Jack提出过晚点来玩游戏的可能，但Mei没有接受，不能把别人的提议当成她的承诺。"
+      },
+      {
+        "prompt": "Why does Mei avoid promising to come later on Friday?",
+        "choices": [
+          "She dislikes all of Jack's friends.",
+          "The café has not opened yet.",
+          "She does not know when the move will finish."
+        ],
+        "answer": 2,
+        "explanation": "她说I don't know what time we'll finish，无法确定结束时间，所以不想让对方等待。材料没有提到她不喜欢朋友，也没有说咖啡馆的营业问题。"
+      }
+    ],
+    "guided": {
+      "prompt": "用Mei的身份写一则答复：感谢周五晚餐邀请，明确拒绝并简述搬家安排，再确认星期日十点喝咖啡；不要留下周五还可能出现的暗示。",
+      "criteria": [
+        "感谢与拒绝都清楚。",
+        "理由简短，不编造额外隐私。",
+        "替代安排确认到具体时间。"
+      ],
+      "model": "Thanks for inviting me to dinner, Jack. I can't make it on Friday because I'm helping my cousin move. Sunday at ten works for me for coffee. Please send me the café name when you have time.",
+      "words": [
+        28,
+        75
+      ]
+    },
+    "speaking": {
+      "prompt": "先练习真诚接受一次邀请，再练习明确而礼貌地拒绝另一次邀请。拒绝时加一个简短理由，并提出你确实能做到的替代安排。",
+      "criteria": [
+        "听者能判断你是接受还是拒绝。",
+        "不作无法兑现的模糊承诺。",
+        "替代安排具有具体时间。"
+      ]
+    },
+    "transfer": {
+      "prompt": "同事邀请你周六远足，但你要照顾家人。你可以周三午休一起散步。写一则新的婉拒信息，感谢邀请并提出周三替代，不必详细描述家人的情况。",
+      "criteria": [
+        "明确周六不能参加。",
+        "尊重个人隐私，理由适量。",
+        "提出不同活动和具体可行时段。"
+      ],
+      "model": "Thank you for inviting me on the hike. I can't join you on Saturday because I need to help my family. Could we take a short walk during our lunch break on Wednesday instead? I'd enjoy catching up then.",
+      "words": [
+        30,
+        80
+      ]
+    },
+    "review": "## 接受与承诺核对\n1. I'd love to, but I can't make it算接受吗？\n2. 别人提出“晚点来也行”，是否表示你已经答应？\n3. works for me常用来确认什么？\n\n**自检线索：** 这是礼貌拒绝；提议与接受分开；确认某个安排对自己合适。请把一条含糊的Maybe I'll come改成清楚的接受或拒绝，并检查是否有人会因为你的措辞而不必要地等待。"
+  },
+  {
+    "id": "daily-connections-009",
+    "titleEnglish": "Catching up without asking too much",
+    "presentation": "paged",
+    "objectives": [
+      "从近况消息中识别变化、原因与接下来的计划。",
+      "用开放但不过度私人的问题接续对方的近况。"
+    ],
+    "context": "你与几个月没见的朋友重新联系。阅读近况消息，选择一个对方已经主动提及的话题继续，而不是要求解释全部私人情况。",
+    "input": {
+      "type": "reading",
+      "title": "An update from Malik",
+      "english": "Hi Jess, it's lovely to hear from you. Things are a little different now. I started a new job at a local museum last month. The first few weeks were busy because I was learning the ticket system, but I feel more comfortable now. I work some weekends, so I don't go to the Saturday swimming group as often. I'm hoping to try the evening session next week. My family is doing well, although my brother has moved to another city. What have you been up to? Are you still learning to play the guitar? Malik",
+      "chinese": "Jess，很高兴收到你的消息。现在有些变化了。我上个月开始在当地博物馆工作。最初几周忙着学习售票系统，不过现在自在多了。我有时周末上班，因此不再像以前那样经常参加星期六游泳小组。我希望下星期试试晚间时段。家人都不错，不过弟弟搬去了另一个城市。你最近在做什么？还在学吉他吗？Malik"
+    },
+    "language": {
+      "explanation": "How have you been?和What have you been up to?可用来重启久未联系的交流，前者较宽泛，后者常问近来做了什么。对方主动说出新工作、时间安排或兴趣时，可以选择一个话题跟进。last month说明已发生的时间；I'm hoping to…表达打算或期待，不等于事情已经完成。回应时先承认变化，再问具体而不冒犯的问题。",
+      "examples": [
+        [
+          "How have you been since we last met?",
+          "上次见面之后你过得怎么样？"
+        ],
+        [
+          "How is the new job going?",
+          "新工作进展如何？"
+        ],
+        [
+          "I'm hoping to join the evening class next week.",
+          "我希望下星期参加晚间课程。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Why does Malik go to the Saturday swimming group less often?",
+        "choices": [
+          "He works on some weekends.",
+          "He has already stopped swimming completely.",
+          "His brother uses his ticket."
+        ],
+        "answer": 0,
+        "explanation": "Malik直接把周末有时工作与较少参加周六游泳联系起来。他还打算尝试晚间时段，并没有说彻底停止游泳；弟弟搬家与游泳票也没有关联。"
+      },
+      {
+        "prompt": "Which reply follows a topic Malik has chosen to share?",
+        "choices": [
+          "You must explain all your family problems.",
+          "Why didn't you tell me every detail earlier?",
+          "How is the new museum job going now?"
+        ],
+        "answer": 2,
+        "explanation": "新博物馆工作是Malik主动分享的近况，询问目前进展能自然接续。另两项要求大量私人解释或带有责备，不符合这封友好更新的内容与语气。"
+      }
+    ],
+    "guided": {
+      "prompt": "给Malik写一段友好回复，回应他新工作的变化，再问一个有关工作或晚间游泳计划的问题，并简短回答他对吉他学习的关心。吉他近况可自行设定。",
+      "criteria": [
+        "回应具体近况，不只写I'm fine。",
+        "只跟进已分享的话题。",
+        "区分已经发生的事与未来计划。"
+      ],
+      "model": "It's great to hear that you're feeling more comfortable at the museum. What do you enjoy most about the new job? I hope the evening swimming session works for you. I'm still learning the guitar and can now play two short songs.",
+      "words": [
+        30,
+        85
+      ]
+    },
+    "speaking": {
+      "prompt": "想象与三个月未见的朋友联系，说明一个已经发生的变化和一个尚未实现的计划，再请对方说说近况。练习给回应留出空间，不连续追问私人细节。",
+      "criteria": [
+        "变化与计划分别表达。",
+        "提问自然、具体而有边界。",
+        "包含双向分享。"
+      ]
+    },
+    "transfer": {
+      "prompt": "朋友告诉你：她刚搬到新城市，工作没变，想下个月参加合唱团。请回复并提出一个与新生活或合唱计划有关的问题，不要误写成她已经参加合唱团。",
+      "criteria": [
+        "正确保留搬家与工作的信息。",
+        "合唱团仍是未来计划。",
+        "问题来自对方已分享内容。"
+      ],
+      "model": "I'm glad you're settling into the new city while keeping your job. What do you like about the area so far? Joining a choir next month sounds exciting. Have you found a group you would like to try?",
+      "words": [
+        30,
+        85
+      ]
+    },
+    "review": "## 时间与回应范围\n1. Malik哪些事情已经发生，哪些仍是计划？\n2. 为什么较少参加周六游泳不能等于彻底不游泳？\n3. 哪一种跟进问题比较尊重对方？\n\n**自检线索：** 新工作已开始，晚间游泳尚待尝试；频率降低不代表完全停止；选择已主动分享的话题。请写一段自己的近况消息，再分别圈出过去事实、现在状态和未来计划，检查听者是否容易区分。"
+  },
+  {
+    "id": "daily-connections-010",
+    "titleEnglish": "Finding a weekend plan that really fits",
+    "presentation": "illustrated",
+    "objectives": [
+      "根据三个人的时间限制与活动信息找出共同可行安排。",
+      "提出并确认周末计划，说明备选和必要的限制条件。"
+    ],
+    "context": "三位朋友讨论周末见面。先结合图表和补充信息排除不可能的组合，再写一条可以直接执行的确认消息；所有地点和安排都是本课虚构情境。",
+    "input": {
+      "type": "reading",
+      "title": "Three calendars, one shared plan",
+      "english": "Ava, Ben and Clara want to spend ninety minutes together this weekend. Ava works until one on Saturday, and she is free after that. Ben can meet on Saturday afternoon, but he needs to leave by five. Clara is busy all Saturday and is free from ten to one on Sunday. On Sunday, Ava and Ben are both free from eleven until three. The café near the park opens at ten on Sunday, and all three friends can get there easily. An outdoor picnic is possible too, but Clara prefers an indoor plan if it rains. They still need to choose the exact meeting time.",
+      "chinese": "Ava、Ben和Clara想在周末一起待九十分钟。Ava周六工作到一点，之后有空。Ben周六下午可以见面，但五点前必须离开。Clara整个周六都忙，周日上午十点到一点有空。周日Ava和Ben都在十一点到三点之间有空。公园旁咖啡馆周日十点开门，三人都容易到达。也可以野餐，但如果下雨，Clara更想选室内活动。他们还需要确定准确的会合时间。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "SUNDAY AVAILABILITY",
+      "columns": [
+        "Person",
+        "Free from",
+        "Must finish by"
+      ],
+      "rows": [
+        [
+          "Ava",
+          "11 am",
+          "3 pm"
+        ],
+        [
+          "Ben",
+          "11 am",
+          "3 pm"
+        ],
+        [
+          "Clara",
+          "10 am",
+          "1 pm"
+        ]
+      ],
+      "alt": "星期日时间表：Ava和Ben都从上午11点到下午3点有空；Clara从上午10点到下午1点有空。咖啡馆上午10点开放，可作为室内方案。三个人需要共同连续九十分钟。"
+    },
+    "language": {
+      "explanation": "安排活动时要同时检查开始和结束条件。free from eleven直到three，不表示任何三点前开始的活动都能参加；还需看活动多长。leave by five中的by表示最晚边界。How about meeting at…?用于提出方案，Does that work for everyone?用于确认。if it rains提出条件下的备选，不应在尚未确定天气时把野餐当作唯一计划。",
+      "examples": [
+        [
+          "I'm free from eleven until three.",
+          "我从十一点到三点有空。"
+        ],
+        [
+          "How about meeting at eleven thirty?",
+          "十一点半见面怎么样？"
+        ],
+        [
+          "If it rains, let's meet inside the café.",
+          "如果下雨，我们就在咖啡馆里面见。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which Sunday meeting fits ninety minutes for all three people?",
+        "choices": [
+          "Ten to eleven thirty.",
+          "Twelve to one thirty.",
+          "Eleven thirty to one."
+        ],
+        "answer": 2,
+        "explanation": "三人的共同空档是十一点到一点，十一点半至一点正好九十分钟。十点开始时Ava与Ben还没空；十二点至一点半会超过Clara必须结束的时间。"
+      },
+      {
+        "prompt": "What still needs to be confirmed?",
+        "choices": [
+          "Whether the café opens at ten.",
+          "The exact meeting time and agreement on the plan.",
+          "Whether Clara is free all Saturday."
+        ],
+        "answer": 1,
+        "explanation": "材料已给出咖啡馆开放时间，也说明Clara周六忙；尚未确定的是具体会合时间及大家是否接受方案。不能把已有信息当成仍待询问的问题。"
+      }
+    ],
+    "guided": {
+      "prompt": "给三位朋友写确认建议：周日十一点半到一点在公园旁咖啡馆见面，说明为什么适合共同时间，并请大家确认；如果提到下雨，使用条件表达而非假定必下雨。",
+      "criteria": [
+        "起止时间都在共同空档。",
+        "地点具体且有室内选择。",
+        "明确询问大家是否同意。"
+      ],
+      "model": "How about meeting at the café near the park on Sunday from eleven thirty to one? That gives us ninety minutes before Clara needs to leave. If it rains, we can stay inside. Does that work for everyone?",
+      "words": [
+        30,
+        85
+      ]
+    },
+    "speaking": {
+      "prompt": "先根据图表口头解释一个不合适的时间为什么不可行，再提出一个九十分钟的可行安排，并分别向另外两位朋友确认；不要只报出一个开始时间。",
+      "criteria": [
+        "说明具体冲突而非笼统说不行。",
+        "安排包含时长或结束时间。",
+        "给每位参与者确认机会。"
+      ]
+    },
+    "transfer": {
+      "prompt": "新组合：三人周六共同有空的时间只有下午两点到四点，其中一人三点半必须离开。你们想聊天一小时，地点是社区大厅。提出一个可行时间，并解释为什么四点结束不合适。",
+      "criteria": [
+        "一小时完整落在两点到三点半之间。",
+        "明确地点与结束边界。",
+        "用新时间解释被排除的方案。"
+      ],
+      "model": "Let's meet at the community hall from two to three on Saturday. We will have a full hour together, and everyone can leave on time. Finishing at four would not work because one of us has to leave by three thirty.",
+      "words": [
+        35,
+        90
+      ]
+    },
+    "review": "## 不看表重新计算\n1. 三人在星期日共同有空的完整时段是什么？\n2. 为什么十二点到一点半不符合九十分钟要求？\n3. Does that work for everyone?在安排中有什么作用？\n\n**自检线索：** 十一点到一点；超过Clara的一点边界；给大家确认或提出冲突的机会。请换一组三个人的日历，再做一次“找交集—计算时长—选地点—确认”的完整安排，而不是记住原来答案。"
+  }
+]

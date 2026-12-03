@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构房源比较：A总月费1240共享工作角通勤20分钟；B1180另加未知暖气有书房通勤35分钟；C总月费1290有书房通勤50分钟。总预算1300，Hugo希望单程不超40分钟。",
+  "columns" : [
+    "Flat",
+    "Monthly cost",
+    "Work area",
+    "Hugo's journey"
+  ],
+  "rows" : [
+    [
+      "A",
+      "£1,240 total",
+      "Shared corner",
+      "20 min"
+    ],
+    [
+      "B",
+      "£1,180 + heating?",
+      "Separate study",
+      "35 min"
+    ],
+    [
+      "C",
+      "£1,290 total",
+      "Separate study",
+      "50 min"
+    ]
+  ],
+  "title" : "FICTIONAL FLAT SHORTLIST",
+  "type" : "table"
+}

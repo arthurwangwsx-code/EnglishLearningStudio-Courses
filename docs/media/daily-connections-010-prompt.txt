@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "星期日时间表：Ava和Ben都从上午11点到下午3点有空；Clara从上午10点到下午1点有空。咖啡馆上午10点开放，可作为室内方案。三个人需要共同连续九十分钟。",
+  "columns" : [
+    "Person",
+    "Free from",
+    "Must finish by"
+  ],
+  "rows" : [
+    [
+      "Ava",
+      "11 am",
+      "3 pm"
+    ],
+    [
+      "Ben",
+      "11 am",
+      "3 pm"
+    ],
+    [
+      "Clara",
+      "10 am",
+      "1 pm"
+    ]
+  ],
+  "title" : "SUNDAY AVAILABILITY",
+  "type" : "table"
+}

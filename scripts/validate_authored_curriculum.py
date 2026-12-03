@@ -1,0 +1,73 @@
+"""Audit substantive authored material separately from planning and human review."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+import re
+from pathlib import Path
+from validate import ROOT, parse_lesson, require, validate_media, unique_json
+
+
+def english_words(value): return re.findall(r"[A-Za-z]+(?:['’-][A-Za-z]+)*", value)
+
+
+def reject_reused_input(materials):
+    """Reject exact reuse and near-identical prose even after small name swaps."""
+    previous = []
+    for identity, value in materials:
+        words = english_words(value.lower())
+        normalized = ' '.join(words)
+        shingles = set(zip(words, words[1:], words[2:]))
+        for other, other_text, other_shingles in previous:
+            union = shingles | other_shingles
+            similarity = len(shingles & other_shingles) / len(union) if union else 0
+            require(normalized != other_text and similarity < 0.70,
+                    'reused or near-identical input material: '+other+' / '+identity)
+        previous.append((identity, normalized, shingles))
+
+
+def audit(rows, plan, require_complete=False):
+    ids = [r['id'] for r in rows]
+    require(len(set(ids))==len(ids), 'duplicate authored identity')
+    materials=[];counts=Counter();presentations=Counter();levels=Counter()
+    for row in rows:
+        require(row['id'] in plan, 'unknown authored ID')
+        p=plan[row['id']];counts[p['categoryId']]+=1;levels[p['targetLevel']]+=1;presentations[row['presentation']]+=1
+        source=row['input'];spoken=' '.join(t[1] for t in source['turns']) if source['type']=='dialogue' else source['english']
+        materials.append((row['id'],spoken))
+        require(len(english_words(spoken)) >= {'A1':45,'A2':75,'B1':105,'B2':140}[p['targetLevel']], 'input too short for a complete situation: '+row['id'])
+        require(len(row['language']['examples'])>=3 and len(row['language']['explanation'])>=70, 'language point lacks explanation/examples: '+row['id'])
+        require(len(row['review'])>=110 and row['review'].count('?')+row['review'].count('？')>=2, 'retrieval review lacks questions: '+row['id'])
+        require(len(row['questions'])>=2, 'missing applications')
+        for q in row['questions']:
+            require(len(q['choices'])>=3 and len(set(q['choices']))==len(q['choices']) and
+                    type(q['answer']) is int and 0<=q['answer']<len(q['choices']) and
+                    len(q['explanation'])>=35, 'ambiguous options or missing rationale')
+        for name in ['guided','transfer']:
+            t=row[name];n=len(english_words(t['model']))
+            require(t['words'][0]<=n<=t['words'][1], 'model outside suggested range: '+row['id']+'/'+name)
+            require(len(t['criteria'])>=3 and len(t['prompt'])>=40, 'productive task missing meaningful criteria')
+        require(row['guided']['model']!=row['transfer']['model'] and row['guided']['prompt']!=row['transfer']['prompt'], 'transfer repeats guided task')
+        text=(ROOT/'lessons'/(row['id']+'.md')).read_text(encoding='utf-8');m,blocks=parse_lesson(text)
+        require(m['categoryId']==p['categoryId'] and m['targetLevel']==p['targetLevel'] and m['title']==p['title'], 'catalog mismatch')
+        require(m['status']=='draft' and not m.get('reviewedBy'), 'do not fabricate approval')
+        require(sum(b['type']=='writing' for b in blocks)>=2 and any(b['type']=='speaking' for b in blocks), 'missing guided/transfer or oral practice')
+        if row['presentation']=='illustrated': validate_media(ROOT, blocks)
+    reject_reused_input(materials)
+    if require_complete:
+        require(set(ids)==set(plan), 'all400 planned IDs must have real authored files')
+        require(len(counts)>=20 and all(n>=20 for n in counts.values()), 'each category needs20 complete lessons')
+        require(set(presentations)=={'dialogue','paged','illustrated'}, 'missing a native presentation')
+    return {'authoredLessons':len(rows),'selfCheckedForPersonalPreview':len(rows),'humanReviewedLessons':0,
+            'categoryCounts':dict(sorted(counts.items())),'levelCounts':dict(sorted(levels.items())),
+            'presentations':dict(sorted(presentations.items())),'all400Complete':len(rows)==len(plan)}
+
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--require-complete',action='store_true');args=ap.parse_args()
+    plan={x['id']:x for x in json.loads((ROOT/'planning/curriculum-v1.json').read_text())['lessons']}
+    rows=[r for p in sorted((ROOT/'authoring').glob('*.json')) for r in json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique_json)]
+    print(json.dumps(audit(rows,plan,args.require_complete),ensure_ascii=False))
+
+
+if __name__=='__main__': main()

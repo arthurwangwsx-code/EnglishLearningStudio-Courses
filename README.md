@@ -4,14 +4,15 @@
 
 ## 当前真实进度
 
-- 20 个分类、每类 20 个具体课题，共 **400 个规划课题**，并非400节已写完或发布的课程。
+- 目标是20 个分类、每类20节，共400节完整可学课程。用户2026-12-03决定先全部制作并分发本人App，不等待人工审批；未审试用状态如实保留。
+- **40／400实质课程已逐课制作并自检**：日常沟通20、家庭居住20；16对话、16分页、8插画，8张原创教学图。66项工具测试通过。当前这批分发0、人工审校0；剩余18类持续制作，不在40课检查点停止。见[制作台账](docs/CONTENT_PRODUCTION_STATUS.md)、[实际课程](lessons/)与[逐课素材](authoring/)。
 - 日常8类160节、职场8类160节、基础能力4类80节。每类4单元×5节，对应 A1/A2/B1/B2 的编辑目标；等级不是学习者测评或认证结果。
 - 4 份原创 Markdown 格式样课：对话、分页语法、插画交互及读写草稿。办公室样课修订2已附AI生成的原创插画、文字替代及来源/摘要记录；邮件008提供阅读理解、语法、写作与参考，供新版App试学。四份均待独立教学审核，不计为正式课程。
-- **0 节正式发布课；无稳定内容 Release或已开放的官方签名渠道。** 本人TestFlight1.0(21)已支持renderer2和本机安装／回退底座，真实GitHub下载／中断恢复尚未验收。格式、媒体和签名工具检查不能代替本人装机或教学审核。
+- **0节稳定教学发布课。** 本人TestFlight1.0(22)已固定既有pilot公钥并开放本人试用渠道；同一工程候选已实测固定HTTPS A→B→重复B→回退A与两次强杀保全。实际22本人装机、真人听感和教学反馈仍独立记录，不能用工程检查替代。
 - 提供[本机忽略文件签名工具](docs/SIGNING.md)。私钥留在工程Git忽略目录，公钥记录位于`publisher/public-keys/`；工具不自动发Release、改渠道或授权App信任。已有身份后续直接复用，不重复索要存储权限。
-- 打包与签名工具现可显式准备pilot草稿预览，保留真实draft并声明`course.pilot-draft.v1`；默认／stable仍拒绝草稿，缺图或资源授权不通过。60项Python流程与20项原生签名检查通过，追加真实原生签发／原封套重试／序号冲突检查，App预览与线上渠道尚未开放；已有TestFlight21会拒绝该新能力。见[打包说明](docs/PACKAGES.md)。
+- 打包与签名工具可显式准备pilot草稿预览，保留真实draft并声明`course.pilot-draft.v1`；默认／stable仍拒绝草稿，缺图或资源授权不通过。66项Python流程通过，既有20项原生签名检查保留。TestFlight22已支持pilot所需能力，旧21会拒绝该能力。见[打包说明](docs/PACKAGES.md)。
 
-- 已公开两份本人试学预发布包：[A0.1.0](https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.0)／[B0.1.1](https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.1)。仍是同四份draft，邮件修订1→2，其余三课／插画原字节不变；四项发布资产均已下载回读匹配原件。App线上渠道尚未开放，不能把资产回读当作实际客户端更新验收。
+- 已公开两份本人试学预发布包：[A0.1.0](https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.0)／[B0.1.1](https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.1.1)。仍是同四份draft，邮件修订1→2，其余三课／插画原字节不变；四项发布资产均已下载回读匹配原件。当前pilot仍指向原B，新400课程包尚未签发或分发。后续新内容使用序号至少4，保全原件和回退能力。
 
 ## 导航
 

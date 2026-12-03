@@ -1,0 +1,575 @@
+[
+  {
+    "id": "daily-connections-001",
+    "titleEnglish": "Hello, and see you later",
+    "presentation": "dialogue",
+    "objectives": [
+      "按上午见面的情境打招呼，并介绍自己。",
+      "用合适的简短句结束第一次见面，而不把告别当问候。"
+    ],
+    "context": "你第一次参加社区读书小组，在门口遇到组织者。先听清两个人的名字和下一步安排，再练习开场与告别。人物和活动均为原创练习情境。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Maya",
+        "b": "Owen"
+      },
+      "turns": [
+        [
+          "a",
+          "Good morning. Is this the book group?",
+          "早上好。这是读书小组吗？"
+        ],
+        [
+          "b",
+          "Yes, it is. Welcome! I'm Owen. What's your name?",
+          "是的，欢迎！我叫欧文。你叫什么名字？"
+        ],
+        [
+          "a",
+          "I'm Maya. It's my first day here.",
+          "我叫玛雅。今天是我第一次来。"
+        ],
+        [
+          "b",
+          "Nice to meet you, Maya. Your seat is by the window.",
+          "很高兴认识你，玛雅。你的座位在窗边。"
+        ],
+        [
+          "a",
+          "Nice to meet you too. Is it OK to sit there now?",
+          "我也很高兴认识你。我现在可以坐过去吗？"
+        ],
+        [
+          "b",
+          "Of course. I need to get the books. See you in a minute.",
+          "当然可以。我得去拿书。一会儿见。"
+        ],
+        [
+          "a",
+          "Great, thank you. See you in a minute.",
+          "好的，谢谢。一会儿见。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "Good morning用于上午见面；Hello可用于更多时段。第一次认识某人可说Nice to meet you，对方回应时加too。See you in a minute表示很快再次见面，适合暂时离开；它不是初次见面时的问候。I'm是I am的缩写。选择表达时，先判断现在是在开始交谈还是结束交谈。",
+      "examples": [
+        [
+          "Hello. I'm Amir.",
+          "你好。我叫阿米尔。"
+        ],
+        [
+          "Nice to meet you too.",
+          "我也很高兴认识你。"
+        ],
+        [
+          "I need to go now. See you later.",
+          "我现在得走了。回头见。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Where is Maya's seat?",
+        "choices": [
+          "By the door.",
+          "By the window.",
+          "Next to the books."
+        ],
+        "answer": 1,
+        "explanation": "Owen明确说Your seat is by the window，因此选窗边。门口只是两人见面的地点，拿书是Owen接下来要做的事，都不是座位位置。"
+      },
+      {
+        "prompt": "Which sentence fits the end of this short conversation?",
+        "choices": [
+          "See you in a minute.",
+          "Good morning.",
+          "What's your name?"
+        ],
+        "answer": 0,
+        "explanation": "两个人还会马上见面，因此用See you in a minute结束这段交谈。Good morning用于开场，What's your name用于询问名字，都不承担这里的告别功能。"
+      }
+    ],
+    "guided": {
+      "prompt": "你是首次参加读书小组的Maya。用英语写两到三句：回应Owen的自我介绍，表达很高兴认识他，再用适合马上见面的方式暂时告别。",
+      "criteria": [
+        "回应认识对方，可用too。",
+        "名字与角色不混淆。",
+        "告别表达适合很快再见。"
+      ],
+      "model": "Nice to meet you too, Owen. Thank you for your help. See you in a minute.",
+      "words": [
+        8,
+        35
+      ]
+    },
+    "speaking": {
+      "prompt": "扮演Maya，从门口打招呼开始说一遍。然后更换自己的真实名字重新表达，练习把首次认识和暂时告别两种功能清楚地区分开。",
+      "criteria": [
+        "开头有问候和名字。",
+        "回应对方的欢迎。",
+        "结尾有自然告别，不只重复Hello。"
+      ]
+    },
+    "transfer": {
+      "prompt": "换一个情境：你在下午第一次参加烹饪小组，组织者叫Leah。请问候、自我介绍，然后说明自己先去洗手，一会儿再见；不要照抄上午的问候。",
+      "criteria": [
+        "使用适合下午或通用的问候。",
+        "说明先去洗手这个新动作。",
+        "告别表明很快回来。"
+      ],
+      "model": "Hello, Leah. I'm Ben. Nice to meet you. I need to wash my hands. See you in a minute.",
+      "words": [
+        10,
+        40
+      ]
+    },
+    "review": "## 合上前页再回想\n1. 上午见面可用什么问候？\n2. 第一次认识对方，如何回应Nice to meet you？\n3. 只是离开一分钟，应怎样告别？\n\n**自检线索：** Good morning；Nice to meet you too；See you in a minute。不要把所有句子都当成Hello的同义句。最后换一个自己的活动场景，说出开场、名字和告别；可以换词，交际功能要保持清楚。"
+  },
+  {
+    "id": "daily-connections-002",
+    "titleEnglish": "Names, spelling and where you are from",
+    "presentation": "paged",
+    "objectives": [
+      "从简单自我介绍中区分姓名、来源地和当前居住地。",
+      "礼貌询问姓名的拼写，并用from介绍来源。"
+    ],
+    "context": "小组新成员填写一张自我介绍卡。先读清楚卡片及补充说明，再替组织者核对信息。下列城市仅为人物背景，不要求你透露自己的详细住址。",
+    "input": {
+      "type": "reading",
+      "title": "A new member's card",
+      "english": "Hello! My name is Hana Ali. Hana is H-A-N-A. I am from Malaysia, and I live in Bristol now. I speak English and Malay. At the group, please call me Hana. My friend Leo is from Chile. He lives in Bristol too, but his family is in Santiago. We are both new members. Please ask us if a name is not clear.",
+      "chinese": "你好！我叫Hana Ali。Hana拼作H-A-N-A。我来自马来西亚，现在住在布里斯托尔。我说英语和马来语。在小组里，请叫我Hana。我的朋友Leo来自智利。他也住在布里斯托尔，但他的家人在圣地亚哥。我们都是新成员。如果名字没听清，请问我们。"
+    },
+    "language": {
+      "explanation": "My name is…和I'm…都能介绍姓名。Where are you from?询问来源，回答用I'm from…；I live in…说明目前居住地，两者可以不同。How do you spell your name?用于确认拼写，不能靠自己的猜测改写对方名字。Please call me…是在说明希望别人怎样称呼自己，不等于宣布这是唯一正式姓名。",
+      "examples": [
+        [
+          "I'm from Peru. I live in Leeds now.",
+          "我来自秘鲁，现在住在利兹。"
+        ],
+        [
+          "How do you spell Hana?",
+          "Hana怎么拼？"
+        ],
+        [
+          "My name is Robert. Please call me Rob.",
+          "我叫Robert，请叫我Rob。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What does Hana say about Bristol?",
+        "choices": [
+          "She is from Bristol.",
+          "Her family lives in Bristol.",
+          "She lives in Bristol now."
+        ],
+        "answer": 2,
+        "explanation": "Hana说I live in Bristol now，说明现在住在哪里。她的来源地是Malaysia；材料没有说明她家人的居住地，不能把Leo的家庭信息套到她身上。"
+      },
+      {
+        "prompt": "You are not sure how to write Hana's name. What can you ask?",
+        "choices": [
+          "How do you spell your name?",
+          "Where do you live?",
+          "Please call me Hana."
+        ],
+        "answer": 0,
+        "explanation": "问题是姓名的书写方式，应询问How do you spell your name。Where do you live问居住地；Please call me Hana是自我称呼说明，不是询问别人的拼写。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Hana写一段简短介绍，说明她来自哪里、目前住在哪里，并告诉小组成员应怎样称呼她；不要把Leo的家庭所在地写进Hana的介绍。",
+      "criteria": [
+        "正确区分Malaysia与Bristol。",
+        "使用第三人称时搭配she。",
+        "明确日常称呼Hana。"
+      ],
+      "model": "This is Hana Ali. She is from Malaysia, and she lives in Bristol now. Please call her Hana.",
+      "words": [
+        12,
+        40
+      ]
+    },
+    "speaking": {
+      "prompt": "先以Hana身份说出姓名、拼写和目前居住地，再用自己愿意分享的虚构或真实信息重说一遍；只需城市或国家，不必提供详细地址。",
+      "criteria": [
+        "姓名拼写按字母说。",
+        "来源与当前居住地分开。",
+        "称呼信息前后一致。"
+      ]
+    },
+    "transfer": {
+      "prompt": "新成员Mika来自芬兰，现在住在Manchester，希望大家叫她Mika。写两到三句介绍，并加一句向她确认Mika拼写的问题；这是新的信息核对任务。",
+      "criteria": [
+        "使用from和live分别表达两类地点。",
+        "用问题确认拼写。",
+        "不擅自增加姓氏或住址。"
+      ],
+      "model": "Mika is from Finland, and she lives in Manchester now. How do you spell your name, Mika?",
+      "words": [
+        12,
+        45
+      ]
+    },
+    "review": "## 不看材料完成信息核对\n1. from和live in分别告诉你什么？\n2. 没听清姓名时，应猜写还是问拼写？\n3. Please call me Rob说明了什么？\n\n**自检线索：** 来源地与当前居住地可以不同；How do you spell…?用来核对字母；日常称呼应尊重对方选择。请再准备一张只有姓名、来源和当前城市的介绍卡，读给另一人听，并让对方复述，检查信息有没有串人。"
+  },
+  {
+    "id": "daily-connections-003",
+    "titleEnglish": "Asking a little, not everything",
+    "presentation": "dialogue",
+    "objectives": [
+      "用简单问题询问工作和兴趣，并接续一个相关问题。",
+      "在对方不愿分享信息时，接受回应并更换话题。"
+    ],
+    "context": "你在公共花园的志愿活动中认识新朋友。了解对方不需要一次问完所有私人信息；练习根据回答继续问一个合适的问题。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Nina",
+        "b": "Sam"
+      },
+      "turns": [
+        [
+          "a",
+          "Hi, I'm Nina. Do you work near this garden?",
+          "你好，我是Nina。你在这个花园附近工作吗？"
+        ],
+        [
+          "b",
+          "Yes, I do. I work in a small shop across the road.",
+          "是的。我在马路对面的一家小店工作。"
+        ],
+        [
+          "a",
+          "Oh, what do you do there?",
+          "哦，你在那里做什么工作？"
+        ],
+        [
+          "b",
+          "I sell books. I like talking to readers.",
+          "我卖书。我喜欢和读者聊天。"
+        ],
+        [
+          "a",
+          "That sounds nice. Do you read a lot after work?",
+          "听起来不错。你下班后经常看书吗？"
+        ],
+        [
+          "b",
+          "Sometimes. I also like walking. What about you?",
+          "有时会。我也喜欢散步。你呢？"
+        ],
+        [
+          "a",
+          "I like walking too. Do you live on this street?",
+          "我也喜欢散步。你住在这条街上吗？"
+        ],
+        [
+          "b",
+          "I'd rather not share that, but I come to this garden often.",
+          "我不太想分享这个，不过我常来这个花园。"
+        ],
+        [
+          "a",
+          "No problem. What's your favourite place in the garden?",
+          "没问题。你最喜欢花园里的哪个地方？"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "Do you…?可以询问一般情况或习惯，简短肯定回答常用Yes, I do。What do you do?通常问工作内容，而不是问对方此刻正在做什么。What about you?把相同话题交还给对方。对方不愿分享某项信息时，用No problem接受，再换成活动或兴趣等话题；这比重复追问地址更自然。",
+      "examples": [
+        [
+          "Do you work here? Yes, I do.",
+          "你在这里工作吗？是的。"
+        ],
+        [
+          "What do you do? I teach music.",
+          "你做什么工作？我教音乐。"
+        ],
+        [
+          "I like swimming. What about you?",
+          "我喜欢游泳。你呢？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "What does Sam do at the shop?",
+        "choices": [
+          "He sells books.",
+          "He plants flowers.",
+          "He teaches readers."
+        ],
+        "answer": 0,
+        "explanation": "Sam明确说I sell books，工作是卖书。在花园参加活动不等于他的工作是种花；他喜欢与读者交谈，也不表示他教读者课程。"
+      },
+      {
+        "prompt": "Sam does not want to share where he lives. Which reply fits?",
+        "choices": [
+          "Please tell me your street number.",
+          "No problem. What's your favourite place here?",
+          "But do you live on this street?"
+        ],
+        "answer": 1,
+        "explanation": "合适回应是接受边界，再转向共同活动。继续追问门牌或重复原问题都会忽略对方已经表达的不愿分享，不能因为语法正确就认为交际上合适。"
+      }
+    ],
+    "guided": {
+      "prompt": "你是Nina。写一段简短回应，先接住Sam喜欢读书的信息，再问一个相关兴趣问题；不要询问住址，也不要在一句里连续追问三件事。",
+      "criteria": [
+        "回应已经听到的兴趣信息。",
+        "只提出一个相关问题。",
+        "不追问对方不愿分享的信息。"
+      ],
+      "model": "You sell books and like talking to readers. That sounds interesting. Do you read stories at home?",
+      "words": [
+        12,
+        40
+      ]
+    },
+    "speaking": {
+      "prompt": "先问对方一个关于工作或兴趣的问题，听完后复述一个关键信息，再提一个跟进问题。最后练习回应对方说“不想分享这个”的情况。",
+      "criteria": [
+        "问题与回答相关。",
+        "给对方回应空间。",
+        "听到拒绝后自然换题。"
+      ]
+    },
+    "transfer": {
+      "prompt": "你在绘画课遇到Alex。他说自己在学校工作，喜欢画动物，但不想谈年龄。用英语回应并问一个有关绘画的问题，避免追问年龄。",
+      "criteria": [
+        "接住画动物这个新信息。",
+        "问句与绘画活动有关。",
+        "不把拒绝当成需要说服的事情。"
+      ],
+      "model": "No problem, Alex. You like drawing animals. That sounds fun. Do you draw birds in this class?",
+      "words": [
+        12,
+        40
+      ]
+    },
+    "review": "## 回想问题的功能\n1. Do you…?适合询问哪类信息？\n2. What about you?如何帮助双向交流？\n3. 对方不愿分享信息后，你可以怎样接话？\n\n**自检线索：** 一般情况或习惯；把同一话题还给对方；先接受再换到共同活动。用三轮小对话检验自己：一个问题、一个相关跟进、一次尊重边界的换题。不要把问得越多当成交流越好。"
+  },
+  {
+    "id": "daily-connections-004",
+    "titleEnglish": "Likes, dislikes and one shared activity",
+    "presentation": "paged",
+    "objectives": [
+      "从简短信息中区分喜欢、不喜欢与愿意尝试。",
+      "用like加名词或动词-ing表达偏好，并提出兼顾双方的活动。"
+    ],
+    "context": "你和两位新朋友准备选一个周末活动。阅读各人的偏好，不要把不喜欢跑步理解成不喜欢所有户外活动。",
+    "input": {
+      "type": "reading",
+      "title": "What can we do together?",
+      "english": "I am Eva. I like cooking and quiet cafés. I don't like running, but I like walking by the river. My friend Tom likes football and cooking. He doesn't like crowded cafés. Our new friend Imani likes drawing and walking. She wants to try cooking with us. On Saturday we have two hours together. We want one activity that is comfortable for all three of us.",
+      "chinese": "我是Eva。我喜欢做饭和安静的咖啡馆。我不喜欢跑步，但喜欢在河边散步。我的朋友Tom喜欢足球和做饭。他不喜欢拥挤的咖啡馆。新朋友Imani喜欢画画和散步。她想试试和我们一起做饭。星期六我们有两个小时共处时间，想选择一项三个人都感到舒服的活动。"
+    },
+    "language": {
+      "explanation": "表达偏好可用like加名词，也可用like加动词-ing，例如like cooking。I don't like running只否定跑步，不自动否定散步。but连接两种有对比的信息。want to try表示想尝试，和已经长期喜欢不同；读材料时要保留这个区别。提出共同活动时，需要照顾每个人的信息，而不只选自己最喜欢的活动。",
+      "examples": [
+        [
+          "I like music, and I like singing.",
+          "我喜欢音乐，也喜欢唱歌。"
+        ],
+        [
+          "I don't like running, but I like walking.",
+          "我不喜欢跑步，但喜欢散步。"
+        ],
+        [
+          "Would you like to try cooking with us?",
+          "你想试试和我们一起做饭吗？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Which activity best matches the information about all three friends?",
+        "choices": [
+          "Running for two hours.",
+          "A crowded café visit.",
+          "Cooking together."
+        ],
+        "answer": 2,
+        "explanation": "Eva和Tom都喜欢做饭，Imani也想尝试，因此一起做饭兼顾了三人。Eva不喜欢跑步，Tom不喜欢拥挤咖啡馆，另外两个选项都忽略了明确偏好。"
+      },
+      {
+        "prompt": "What does Eva say about outdoor activities?",
+        "choices": [
+          "She dislikes all outdoor activities.",
+          "She dislikes running but likes walking by the river.",
+          "She likes running and football."
+        ],
+        "answer": 1,
+        "explanation": "材料把running和walking分开说明，不能把不喜欢一项活动扩大成不喜欢所有户外活动。足球是Tom的兴趣，不能错误地归到Eva身上。"
+      }
+    ],
+    "guided": {
+      "prompt": "给这三位朋友写一段活动建议，说明为什么一起做饭适合大家。保留Imani是“想尝试”的意思，不要把她写成已经很擅长做饭。",
+      "criteria": [
+        "提出一起做饭。",
+        "说明Eva和Tom的偏好。",
+        "准确表达Imani愿意尝试。"
+      ],
+      "model": "Let's cook together on Saturday. Eva and Tom like cooking, and Imani wants to try it with us.",
+      "words": [
+        12,
+        40
+      ]
+    },
+    "speaking": {
+      "prompt": "说出你喜欢的一项活动、不喜欢的一项活动，以及愿意尝试的一项新活动；再向伙伴提出一个能兼顾双方偏好的共同活动建议。",
+      "criteria": [
+        "区分喜欢与愿意尝试。",
+        "至少使用一次but或and连接信息。",
+        "建议有对方的偏好依据。"
+      ]
+    },
+    "transfer": {
+      "prompt": "换成新的两人组合：你喜欢安静的地方，朋友喜欢画画但不喜欢吵闹的室内活动。提议去安静的公园画画，并用一句英语解释理由。",
+      "criteria": [
+        "建议回应两人的偏好。",
+        "包含画画与安静环境。",
+        "不用旧材料的人物偏好代替新信息。"
+      ],
+      "model": "Let's draw in the quiet park. You like drawing, and I like quiet places. We can spend an hour there.",
+      "words": [
+        12,
+        40
+      ]
+    },
+    "review": "## 从信息到共同选择\n1. I don't like running是否等于不喜欢散步？\n2. want to try和like表达的状态相同吗？\n3. 为什么只读一个人的偏好不够？\n\n**自检线索：** 不等于；前者是愿意尝试，后者是喜好；共同决定要照顾所有参与者。请写三张新的偏好卡，每张包含喜欢与不喜欢，再提出一个各方都能接受的活动，并检查理由是否确实来自卡片。"
+  },
+  {
+    "id": "daily-connections-005",
+    "titleEnglish": "Meeting a new neighbour at the welcome table",
+    "presentation": "illustrated",
+    "objectives": [
+      "结合活动告示找出时间、地点与可以接触的人。",
+      "在新邻居见面情境中组合问候、介绍和一个实际问题。"
+    ],
+    "context": "你刚搬进Maple Court。看欢迎活动告示，再读组织者的说明。所有时间地点都是本课虚构信息，练习中不需要提供真实门牌。",
+    "input": {
+      "type": "reading",
+      "title": "Welcome to Maple Court",
+      "english": "Welcome, new neighbours! On Saturday, our welcome table is open from two to four in the afternoon in the shared garden. Jo can answer questions about the building. Luis can introduce the walking group. Please bring your first name, not your full address, for the name card. There is tea and water, but no lunch. If you arrive after four, please come to the next event instead.",
+      "chinese": "欢迎新邻居！星期六下午两点到四点，我们在公共花园设置欢迎桌。Jo可以回答有关楼宇的问题，Luis可以介绍散步小组。姓名卡只需要名字，不需要完整地址。现场有茶和水，但不提供午餐。如果四点后才到，请参加下次活动。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "MAPLE COURT WELCOME",
+      "columns": [
+        "Item",
+        "Information",
+        "Contact / note"
+      ],
+      "rows": [
+        [
+          "Time",
+          "Saturday 2-4 pm",
+          "Welcome table"
+        ],
+        [
+          "Place",
+          "Shared garden",
+          "Building: Jo"
+        ],
+        [
+          "Group",
+          "Walking group",
+          "Luis"
+        ],
+        [
+          "Drinks",
+          "Tea + water",
+          "No lunch"
+        ],
+        [
+          "Name card",
+          "First name only",
+          "No full address"
+        ]
+      ],
+      "alt": "Maple Court欢迎告示：星期六下午2至4点，公共花园。Jo负责楼宇问题，Luis介绍散步小组；有茶和水，没有午餐。姓名卡只写名字；4点后到访应参加下次活动。"
+    },
+    "language": {
+      "explanation": "综合见面任务需要先找到实际信息，再开始交谈。from two to four表示从两点到四点；Where is…?询问地点；Who can help me with…?询问谁能提供帮助。姓名卡中的first name是名字，不等于完整地址。不要把告示中的人物职责交换，也不要根据茶和水推断活动提供午餐。",
+      "examples": [
+        [
+          "The table is open from two to four.",
+          "欢迎桌开放时间是两点到四点。"
+        ],
+        [
+          "Who can help me with the building rules?",
+          "谁能帮我了解楼宇规则？"
+        ],
+        [
+          "Hi, I'm Kim. Where is the shared garden?",
+          "你好，我是Kim。公共花园在哪里？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "You want to know about the walking group. Who should you speak to?",
+        "choices": [
+          "Luis.",
+          "Jo.",
+          "A lunch organiser."
+        ],
+        "answer": 0,
+        "explanation": "告示把Walking与Luis对应，阅读说明也明确由Luis介绍散步小组。Jo负责楼宇问题，材料并没有午餐组织者，而且明确说不提供午餐。"
+      },
+      {
+        "prompt": "Which visit matches the welcome-table information?",
+        "choices": [
+          "Saturday at five for lunch.",
+          "Sunday at two with a full address card.",
+          "Saturday at three, using a first-name card."
+        ],
+        "answer": 2,
+        "explanation": "星期六三点位于2至4点的开放时段，first-name card也符合要求。五点已超过活动时间；星期日和完整地址卡都与给出的信息不一致。"
+      }
+    ],
+    "guided": {
+      "prompt": "你叫Kim，星期六三点来到欢迎桌。写出向Luis打招呼、介绍自己，并询问散步小组的一段英语；只使用图文中确实提供的信息。",
+      "criteria": [
+        "称呼正确的联系人Luis。",
+        "提供名字而非详细住址。",
+        "问题聚焦散步小组。"
+      ],
+      "model": "Hello, Luis. I'm Kim, a new neighbour. Nice to meet you. Can you tell me about the walking group?",
+      "words": [
+        12,
+        45
+      ]
+    },
+    "speaking": {
+      "prompt": "把图文告示当作真实任务卡，先向组织者打招呼并自我介绍，再询问一个楼宇或散步问题；最后以适合结束短交谈的方式告别。",
+      "criteria": [
+        "根据问题选择对应联系人。",
+        "使用清楚的问候和名字。",
+        "结束时不再加入未核实的新信息。"
+      ]
+    },
+    "transfer": {
+      "prompt": "新的社区告示写着：Sunday 10-12，library entrance，Ana介绍读书小组，只有水。你十一点到达，请写一段向Ana介绍自己并询问小组的英语，不要沿用旧地点。",
+      "criteria": [
+        "使用新联系人Ana。",
+        "把任务放在图书馆入口情境。",
+        "不请求告示没有提供的午餐或茶。"
+      ],
+      "model": "Good morning, Ana. I'm Lee. I'm new here. Is this the library entrance? Can you tell me about the book group?",
+      "words": [
+        15,
+        50
+      ]
+    },
+    "review": "## 综合迁移自检\n1. 图中的活动在哪一天、哪个时段开放？\n2. 想问楼宇问题与散步活动，分别找谁？\n3. first name only是否要求填写完整住址？\n\n**自检线索：** 星期六2至4点；Jo与Luis分别负责两类信息；只写名字。现在遮住图，用自己的话复述三项实际安排，再对照检查。复述后换一张社区活动告示，重新组织问候、问题和告别，不只背诵人物姓名。"
+  }
+]

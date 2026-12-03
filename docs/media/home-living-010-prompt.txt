@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "周五入住清单：十点办公室领钥匙，中午前检查两把钥匙，十四至十六点公寓收家具，网络安装待确认，房间照片私人保存。",
+  "columns" : [
+    "Time \/ item",
+    "Plan",
+    "Status"
+  ],
+  "rows" : [
+    [
+      "10:00 keys",
+      "Building office",
+      "Arranged"
+    ],
+    [
+      "Before 12:00",
+      "Check both keys",
+      "To do"
+    ],
+    [
+      "14:00–16:00",
+      "Furniture at flat",
+      "Booked"
+    ],
+    [
+      "Internet",
+      "Ask for appointment",
+      "Unconfirmed"
+    ],
+    [
+      "Room photos",
+      "Private record",
+      "To do"
+    ]
+  ],
+  "title" : "FRIDAY \/ MOVING IN",
+  "type" : "table"
+}
