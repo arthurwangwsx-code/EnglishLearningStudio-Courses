@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/grammar-patterns-003.png",
+  "byteCount" : 63078,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 965,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/grammar-patterns-003-prompt.txt",
+  "sha256" : "3894bffb55fa7a001235e8e31bae1014a19bcbb629c933469d8d4ac8afa82f2a",
+  "sourceData" : "grammar-patterns-a1.json",
+  "width" : 900
+}

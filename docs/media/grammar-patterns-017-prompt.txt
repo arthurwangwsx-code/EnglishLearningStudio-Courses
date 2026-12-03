@@ -1,0 +1,26 @@
+Original teaching diagram brief
+{
+  "alt" : "时间线：六点前排椅；六点Theo到；六点十五返回时谱已移动；六点半排练。过去完成时相对于某过去观察点更早，不用于所有随后事件。",
+  "columns" : [
+    "Before six",
+    "Six o'clock",
+    "By six fifteen",
+    "Six thirty"
+  ],
+  "rows" : [
+    [
+      "Chairs arranged",
+      "Theo arrived",
+      "Folder had moved",
+      "Rehearsal began"
+    ],
+    [
+      "Past perfect",
+      "Past viewpoint",
+      "Earlier than return",
+      "Next event"
+    ]
+  ],
+  "title" : "REHEARSAL \/ PAST TIME RELATIONS",
+  "type" : "table"
+}

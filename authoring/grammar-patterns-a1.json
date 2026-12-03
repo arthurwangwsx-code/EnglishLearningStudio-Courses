@@ -1,0 +1,550 @@
+[
+  {
+    "id": "grammar-patterns-001",
+    "titleEnglish": "Introduce People with Be",
+    "presentation": "dialogue",
+    "objectives": [
+      "根据主语选择am is are",
+      "用be介绍身份地点和状态"
+    ],
+    "context": "成人社区夜校第一次见面。先听同伴的自我介绍，注意单人和多人主语与be搭配，再介绍自己。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Nora",
+        "b": "Luis"
+      },
+      "turns": [
+        [
+          "a",
+          "Hello, I'm Nora. I am a new student in the evening class.",
+          "你好，我是诺拉，是夜校的新学生。"
+        ],
+        [
+          "b",
+          "Hi, I'm Luis. I am a designer, and this is my friend Eva.",
+          "你好，我是路易斯，做设计，这是朋友伊娃。"
+        ],
+        [
+          "a",
+          "Is Eva a student here too? She is near the window.",
+          "伊娃也是这里的学生吗？她在窗边。"
+        ],
+        [
+          "b",
+          "Yes, she is. We are in the same class, but we are not colleagues.",
+          "是的。我们同班，但不是同事。"
+        ],
+        [
+          "a",
+          "Our teacher is at the door. The room is ready now.",
+          "老师在门边，教室准备好了。"
+        ],
+        [
+          "b",
+          "Great. You and I are early. Let's choose two seats.",
+          "好，我们来得早，选两个座位吧。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "be在这里连接主语与身份、地点或状态：I am，单数he/she/it及一个人名用is，you/we/they及并列主语用are。I’m/you’re是常见缩写。否定在be后加not，问句将be移到主语前；不要用普通动词问句的do再叠be。a designer表示一位设计师，身份名词前的冠词也要保留。",
+      "examples": [
+        [
+          "I am a new student.",
+          "我是一名新学生。"
+        ],
+        [
+          "Eva is near the window.",
+          "伊娃在窗边。"
+        ],
+        [
+          "Nora and Luis are early.",
+          "诺拉和路易斯来得早。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "填空：Nora and Luis ___ in the evening class.",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 2,
+        "explanation": "Nora and Luis是两个人组成的并列主语，使用are。am只与I搭配，is用于本课的第三人称单数，不能只看离空最近的Luis判断。"
+      },
+      {
+        "prompt": "哪句正确询问伊娃是否也是学生？",
+        "choices": [
+          "Does Eva is a student too?",
+          "Is Eva a student too?",
+          "Are Eva a student too?"
+        ],
+        "answer": 1,
+        "explanation": "be作谓语时直接把is放主语Eva前构成一般疑问句，不再加does。Eva单人搭配is，are不适用；too表达也，置句末自然。"
+      }
+    ],
+    "guided": {
+      "prompt": "以夜校新同学身份写一段介绍，含自己的姓名职业、一位朋友和两人的班级。至少正确使用一次am、is、are；可使用虚构资料，不需要提供真实个人信息。",
+      "criteria": [
+        "三种be搭配正确",
+        "身份地点有具体信息",
+        "句子完整易懂"
+      ],
+      "model": "I am Nora, a new student in the evening class. My friend is Eva. She is a designer. We are in the same room tonight, and our teacher is near the door. We are ready to begin.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "录一段自我介绍，再介绍虚构同伴与两人的共同情况。回听I am、she/he is、we are是否都与主语相配。",
+      "criteria": [
+        "主语be匹配",
+        "身份可理解",
+        "用完整介绍"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你在周末读书会接待两个新人，向他们介绍主持人和场地。写一段欢迎词，使用you are、the host is、we are，不再照搬夜校同学职业。",
+      "criteria": [
+        "读书会新语境",
+        "三类主语准确",
+        "欢迎信息有用"
+      ],
+      "model": "Welcome to our book club. You are in Room Two. The host is Maya, and she is beside the bookshelf. We are a small group today. I am your contact for questions, and the first activity is ready.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "合上例句想一想：I后面用哪个be？两个人名并列时用is还是are？核对am与are，再自己说一单数一复数介绍。明天换成读书会角色重做，不只记住原人名。问句把be提前，否定在后加not；若说Does she is…，要删多余助动词并改成Is she…? 最后核职业名词前a是否保留。"
+  },
+  {
+    "id": "grammar-patterns-002",
+    "titleEnglish": "Describe a Routine with the Present Simple",
+    "presentation": "paged",
+    "objectives": [
+      "区分I与第三人称单数的动词形式",
+      "用频率与时间组织日常行为"
+    ],
+    "context": "阅读一位成人面包店员工与室友的日常，不把今天一次临时动作当长期习惯。",
+    "input": {
+      "type": "reading",
+      "title": "Two Different Mornings",
+      "english": "I work in a small bakery. I start at seven and make bread before the shop opens. My flatmate Owen works at a library. He starts at nine and usually walks to work. We eat breakfast at different times, but we cook dinner together on Fridays. Owen reads in the evening. I listen to music after work. Our routines are different, and that is fine.",
+      "chinese": "我在小面包店工作，七点开始，开店前做面包。室友欧文在图书馆工作，九点开始，通常走路上班。我们早餐时间不同，但周五一起做晚饭。他晚上阅读，我下班听音乐。作息不同也没有关系。"
+    },
+    "language": {
+      "explanation": "一般现在时可描述习惯：I/we/you/they后用work、start等原形，he/she/it后通常加-s，如works、reads；部分词变-es或-y为-ies，后续逐步积累。usually常放实义动词前，on Fridays表示每逢周五。主语改变时动词要一起改，不能把所有现在发生的动作都用同一习惯句解释。",
+      "examples": [
+        [
+          "I start at seven.",
+          "我七点开始。"
+        ],
+        [
+          "He usually walks to work.",
+          "他通常走路上班。"
+        ],
+        [
+          "We cook dinner on Fridays.",
+          "我们周五做晚饭。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "改成Owen作主语：I work at a library.",
+        "choices": [
+          "Owen work at a library.",
+          "Owen works at a library.",
+          "Owen working at a library."
+        ],
+        "answer": 1,
+        "explanation": "Owen是第三人称单数，习惯句中work变works。working单独不能在此充当完整谓语；只有更换人名却不改动词会漏掉主谓一致。"
+      },
+      {
+        "prompt": "哪项是文中两人共同的固定活动？",
+        "choices": [
+          "Starting work at seven every day",
+          "Eating breakfast at the same time",
+          "Cooking dinner together on Fridays"
+        ],
+        "answer": 2,
+        "explanation": "原文明确周五一起做饭，工作开始与早餐时间不同。on Fridays表达重复习惯，不能把两个人分别的工作安排合并成共同日程。"
+      }
+    ],
+    "guided": {
+      "prompt": "写一段对比自己的虚构日常与一位室友，说明各自上班时间、一个经常做的动作和共同活动。至少用一个第三人称单数动词，不只堆时间表。",
+      "criteria": [
+        "I与he/she形式区别",
+        "频率时间清楚",
+        "共同与个人活动分开"
+      ],
+      "model": "I start work at eight and take the bus. My flatmate works in a library and usually walks there. She reads after dinner. We cook together on Sundays, but we eat breakfast at different times during the week.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "不用看稿说自己的工作日，再说虚构朋友的工作日。回听start与starts、work与works有没有随主语变化。",
+      "criteria": [
+        "习惯表达一致",
+        "第三人称词尾",
+        "作息有顺序"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：介绍周末社区花园的日常分工，你负责浇水，Alex每周检查工具，大家周日种植。写介绍使用I、Alex和we，保留每项频率，不沿用工作通勤。",
+      "criteria": [
+        "花园分工具体",
+        "checks等形式正确",
+        "频率与人对应"
+      ],
+      "model": "I water the plants every Saturday. Alex checks the tools once a week and keeps them in the shed. We plant new seeds on Sundays. He usually brings gloves, and I bring water for our small weekend team.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "不看正文回答：he后通常用work还是works？on Fridays表达单次还是习惯？核对works和重复周五。明天选两个真实或虚构的人，换主语描述同一活动，再检查动词是否同步。不要把自己的I形式整段直接贴给she；先核主语，再核词尾，最后用明确频率或时段让作息能被理解。"
+  },
+  {
+    "id": "grammar-patterns-003",
+    "titleEnglish": "Count Objects and Choose Articles",
+    "presentation": "illustrated",
+    "objectives": [
+      "用a an与复数描述可数物品",
+      "区分首次提及和已知特定物品"
+    ],
+    "context": "为社区绘画活动整理物品。图中数量是本次虚构库存，用来练冠词与名词，不要求购买。",
+    "input": {
+      "type": "reading",
+      "title": "At the Art Table",
+      "english": "There is a notebook on the art table. The notebook is for visitors. Beside it, there are two pencils and three brushes. I also have an orange bag. The bag is under my chair. Please take a pencil and write your name in the notebook. The brushes are for the next activity, so leave them on the table for now.",
+      "chinese": "美术桌上有一本给访客用的本子，旁边两支铅笔、三把画笔。我有一个橙色包，在椅子下。请拿一支铅笔在那本本子写姓名，画笔留待下一活动。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "ART TABLE / COUNT AND REFER",
+      "columns": [
+        "First mention",
+        "Quantity",
+        "Known item"
+      ],
+      "rows": [
+        [
+          "a notebook",
+          "1",
+          "the notebook"
+        ],
+        [
+          "a pencil",
+          "2 pencils",
+          "the pencils"
+        ],
+        [
+          "a brush",
+          "3 brushes",
+          "the brushes"
+        ],
+        [
+          "an orange bag",
+          "1",
+          "the bag"
+        ]
+      ],
+      "alt": "美术桌物品：一本本子、两支铅笔、三把画笔、一个橙色包；首次提及用a或an，明确所指后用the，数量大于一使用复数。"
+    },
+    "language": {
+      "explanation": "单数可数名词首次泛指常用a/an，选择看后面紧接的发音：an orange bag中orange以元音音素开头，并非只看bag的首字母。已经明确的同一本本子可说the notebook。复数常加-s，brush变brushes；不要说two pencil或a pencils。the可配单数和复数，表达特定所指，不单表示数量一。",
+      "examples": [
+        [
+          "There is a notebook on the table.",
+          "桌上有一本本子。"
+        ],
+        [
+          "I have an orange bag.",
+          "我有一个橙色包。"
+        ],
+        [
+          "The brushes are for the next activity.",
+          "那些画笔用于下一活动。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确描述三把画笔？",
+        "choices": [
+          "There are three brush.",
+          "There is a brushes.",
+          "There are three brushes."
+        ],
+        "answer": 2,
+        "explanation": "three要求复数brushes，并与are搭配；brush词尾加-es。a不能直接修饰复数，把数量、名词和be一起检查才能得到完整正确句。"
+      },
+      {
+        "prompt": "为什么第二次可说the notebook？",
+        "choices": [
+          "The speaker refers to the already introduced notebook",
+          "The always means more than one notebook",
+          "Every noun beginning with n requires the"
+        ],
+        "answer": 0,
+        "explanation": "已介绍桌上那一本，双方能识别所指，所以the自然。它不是复数标记，也不由n字母决定；a/an的发音选择和the的特指功能需分开。"
+      }
+    ],
+    "guided": {
+      "prompt": "写桌上物品说明，首次介绍一本本子、一个橙色包、两支铅笔与三把画笔，再指回本子用途。冠词、复数与数量都要对应，不能只写购物清单。",
+      "criteria": [
+        "a/an首次提及正确",
+        "数量复数一致",
+        "the指回明确"
+      ],
+      "model": "There is a notebook and an orange bag beside our art table. We have two pencils and three brushes. The notebook is for visitors' names. Please use a pencil first and leave the brushes for the painting activity later.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "看图口头介绍物品，然后遮图再次指回其中两项。注意冠词不是每次都随机换，听者应知道你说哪一件。",
+      "criteria": [
+        "数量说对",
+        "冠词用途清楚",
+        "复数可辨"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：布置阅读角，有一把椅子、一个空盒和四本书。写初次介绍并再指回空盒装书用途，注意an empty box与four books，不沿用绘画库存。",
+      "criteria": [
+        "阅读角新物品",
+        "empty前an",
+        "特定盒子可识别"
+      ],
+      "model": "There is a chair in our reading corner. An empty box is beside it, and four books are on the floor. Please put the books in the box after the reading session. The chair is for our guest today.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "关图回答：three之后brush怎样变？an orange bag为什么用an？核对brushes与紧接发音。明天用新房间物品做首次提及和再次指回，不只背a、an、the顺序。再问：the能配复数吗？可以，the brushes表示特定那些画笔。数量词、复数和所指一起检查，避免句子词形正确却不知道在说哪一组。"
+  },
+  {
+    "id": "grammar-patterns-004",
+    "titleEnglish": "Ask and Answer Simple Questions",
+    "presentation": "dialogue",
+    "objectives": [
+      "区分be问句与do does问句",
+      "用don't doesn't作习惯否定"
+    ],
+    "context": "两位成人报名周末游泳课程，问工作日与周末空闲情况。只练语言，课程安排为虚构信息。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Tess",
+        "b": "Marco"
+      },
+      "turns": [
+        [
+          "a",
+          "Are you free on Saturday morning, Marco?",
+          "马可，你周六早上有空吗？"
+        ],
+        [
+          "b",
+          "Yes, I am. Do you go to the pool every week?",
+          "有。你每周去泳池吗？"
+        ],
+        [
+          "a",
+          "I do, but I don't swim on Mondays. The pool is busy then.",
+          "去，但周一不游，那天人多。"
+        ],
+        [
+          "b",
+          "Does your sister come with you?",
+          "你姐姐和你一起吗？"
+        ],
+        [
+          "a",
+          "No, she doesn't. She works on Saturdays, and she isn't free in the morning.",
+          "不，她周六工作，早上没空。"
+        ],
+        [
+          "b",
+          "Then let's ask about the class for two people. We don't need three places.",
+          "那问两人班级，不需要三个名额。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "形容词free跟be，问Are you free?，否定She isn’t free。实义动词go/work的一般现在时问句用do/does，否定用don’t/doesn’t，后面动词恢复原形：Does she work? 不是Does she works? 简短回答与问题助动词一致，Yes, I am或No, she doesn’t，不能不看句型统一回答yes I do。",
+      "examples": [
+        [
+          "Are you free on Saturday?",
+          "你周六有空吗？"
+        ],
+        [
+          "Does she work on Saturdays?",
+          "她周六工作吗？"
+        ],
+        [
+          "She doesn't come with us.",
+          "她不和我们一起来。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确询问姐姐是否工作？",
+        "choices": [
+          "Does she works on Saturdays?",
+          "Does she work on Saturdays?",
+          "Is she work on Saturdays?"
+        ],
+        "answer": 1,
+        "explanation": "work是实义动词，用does提问后保留原形work，第三人称变化由does承担。直接is加work不构成本课的习惯问句，works会重复标记单数。"
+      },
+      {
+        "prompt": "为什么只需两名额？",
+        "choices": [
+          "The sister is free and needs the third place",
+          "The pool is closed every Saturday",
+          "The sister works on Saturdays and doesn't join them"
+        ],
+        "answer": 2,
+        "explanation": "姐姐周六工作不参加，两位对话人去，所以不订三位。原文只说周一人多，没说周六关门；理解否定句须联系实际参与者。"
+      }
+    ],
+    "guided": {
+      "prompt": "给课程管理员写说明，你周六有空、每周去泳池但周一不去；姐姐周六工作不参加，只问两位。至少包含一个be句和一个doesn't或don't否定句。",
+      "criteria": [
+        "两位需求准确",
+        "否定动词原形",
+        "be句完整"
+      ],
+      "model": "I am free on Saturday morning. I go to the pool every week, but I don't swim on Mondays. My sister works on Saturdays and doesn't join us. Could you tell me about the class for two people, please?",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "录两个问题：问朋友是否有空，问其家人是否周末工作，再给两种句型各一个简答。",
+      "criteria": [
+        "be与do区分",
+        "does后原形",
+        "简答助动词匹配"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：朋友周日想去摄影展，你有空但同伴周日不看展。写两问一答段落，问朋友是否准备好、是否常看展，说明只要两张票，不复用泳池日程。",
+      "criteria": [
+        "展览新情境",
+        "Are与Do问题正确",
+        "否定与人数一致"
+      ],
+      "model": "Are you ready for the photo exhibition on Sunday? Do you visit exhibitions often? I am free that afternoon. My flatmate doesn't visit galleries on Sundays, so we only need two tickets. Please tell me when you want to meet.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "闭书回答：问free用Are还是Do？Does she后用work还是works？核对Are、work，再自己造两个不同句型。明天把主语换I、she和they，问句否定句各说一次。简答先听问题里的be或do，不靠固定yes句应付；解释不参加时保留真实时间与人数，语法服务于安排而不是只做变形。"
+  },
+  {
+    "id": "grammar-patterns-005",
+    "titleEnglish": "Put Basic Grammar into a Personal Introduction",
+    "presentation": "paged",
+    "objectives": [
+      "整合be习惯冠词和问题",
+      "发现并修订基础主谓错误"
+    ],
+    "context": "用一段社区活动报名介绍做A1综合任务。先读懂身份作息与提问，再写自己的虚构介绍。",
+    "input": {
+      "type": "reading",
+      "title": "A New Member's Message",
+      "english": "Hello, I am Asha. I am an office assistant, and I live near the community centre. My brother lives in another town. He visits on Sundays. We enjoy simple board games, but we don't play late at night. I have a small game and two notebooks for the group. Is the Saturday activity in Room Six? Do new members need to bring anything else?",
+      "chinese": "我是阿莎，办公室助理，住社区中心附近。哥哥在另一个镇，周日来。我们喜欢简单桌游但不玩到深夜。我为小组带一个小游戏和两本本子。周六活动在六号室吗？新人还需带什么吗？"
+    },
+    "language": {
+      "explanation": "完整介绍同时用be说身份、一般现在时说习惯，并用冠词复数描述用品。I live与he lives主语不同；an office assistant按office开头元音选择an。Is the activity…?查地点，Do members need…?查实际要求。检查顺序先确定意思和人，再核谓语、单复数和冠词，不应只把所有动词一律加-s。",
+      "examples": [
+        [
+          "I am an office assistant.",
+          "我是一位办公室助理。"
+        ],
+        [
+          "My brother visits on Sundays.",
+          "哥哥每逢周日来。"
+        ],
+        [
+          "Do members need two notebooks?",
+          "成员需要两本本子吗？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项修订正确？原句：My brother live in another town.",
+        "choices": [
+          "My brother lives in another town.",
+          "My brother are live in another town.",
+          "My brother living in another town."
+        ],
+        "answer": 0,
+        "explanation": "brother单人第三人称，习惯居住用lives。are live混用be与原形，living单独缺谓语；根据想表达稳定居住再选句型，不是看到单人就随便添be。"
+      },
+      {
+        "prompt": "哪句正确询问新人需要带物品？",
+        "choices": [
+          "Is new members need anything?",
+          "Do new members need anything else?",
+          "Does new members needs anything?"
+        ],
+        "answer": 1,
+        "explanation": "new members复数搭配do，后用need原形，anything else表示其他东西。is不配复数且不能直接加need，does needs同时错主语与谓语结构。"
+      }
+    ],
+    "guided": {
+      "prompt": "写一段给社区活动的报名介绍，包含职业居住、家人一项习惯、所带一件物品和复数用品，并问地点或要求。资料可虚构，先组织可读消息再逐项检查。",
+      "criteria": [
+        "身份习惯区分",
+        "冠词与复数一致",
+        "问题完整有用途"
+      ],
+      "model": "Hello, I am an office assistant and I live near the centre. My sister visits on Saturdays. We enjoy group games. I can bring a small game and two pencils. Is the activity in Room Six? Do new members need anything else?",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "不照读整篇，按身份、作息、用品、问题四个提示录介绍。回听是否漏be或给do后动词重复加-s。",
+      "criteria": [
+        "信息组织完整",
+        "基础句型准确",
+        "问题听者可回答"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你加入成人园艺小组，介绍自己与邻居的日常、带一个空盒和三把小铲，并询问集合地点。写完整消息，不保留原桌游职业或六号室。",
+      "criteria": [
+        "园艺新场景",
+        "an empty box及复数",
+        "集合问题明确"
+      ],
+      "model": "Hi, I am a new garden member. My neighbour grows flowers, and I water plants every morning. We don't have much space at home. I can bring an empty box and three small tools. Is our first meeting near the garden gate?",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "不看范文回答：介绍职业缺be怎样修？问复数成员需求用do还是does？核对补am/is/are与do。明天重写一份新小组介绍并用不同颜色圈主语和谓语，再核数量冠词。不要只记原句答案；能在新场景正确提问并提供对方可行动的信息，才完成这一轮基础语法迁移。"
+  }
+]

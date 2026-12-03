@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "连接词功能：although接从句表让步，despite接名词短语；provided that要求防护；even if预报变好也保备选；unless防护未好则室内。",
+  "columns" : [
+    "Link",
+    "Meaning here",
+    "Form"
+  ],
+  "rows" : [
+    [
+      "Although",
+      "Accept contrast",
+      "A clause"
+    ],
+    [
+      "Despite",
+      "Accept extra cost",
+      "A noun phrase"
+    ],
+    [
+      "Provided that",
+      "Protection required",
+      "A clause"
+    ],
+    [
+      "Even if",
+      "No change to backup",
+      "A clause"
+    ],
+    [
+      "Unless",
+      "If protection not ready",
+      "A clause"
+    ]
+  ],
+  "title" : "FILM NIGHT \/ LOGIC BEFORE WORDS",
+  "type" : "table"
+}

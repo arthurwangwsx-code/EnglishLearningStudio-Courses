@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "三个虚构场地单次价格英镑、座位和步行分钟：Park40\/12\/5，River50\/20\/10，Hill30\/10\/20。预计十一人，Hill虽最便宜但仅十座。",
+  "columns" : [
+    "Room",
+    "Price GBP",
+    "Seats",
+    "Walk min"
+  ],
+  "rows" : [
+    [
+      "Park",
+      "40",
+      "12",
+      "5"
+    ],
+    [
+      "River",
+      "50",
+      "20",
+      "10"
+    ],
+    [
+      "Hill",
+      "30",
+      "10",
+      "20"
+    ]
+  ],
+  "title" : "FICTIONAL ROOMS \/ ONE WORKSHOP",
+  "type" : "table"
+}

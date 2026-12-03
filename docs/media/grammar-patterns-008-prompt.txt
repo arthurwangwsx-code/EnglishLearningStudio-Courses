@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "厨房库存：六个蛋，少量奶，一公斤米，两瓶水，无洋葱；how many问可数数量或容器，how much问不可数物质量。",
+  "columns" : [
+    "Item",
+    "Amount",
+    "Question"
+  ],
+  "rows" : [
+    [
+      "Eggs",
+      "6",
+      "How many?"
+    ],
+    [
+      "Milk",
+      "A little",
+      "How much?"
+    ],
+    [
+      "Rice",
+      "1 kilogram",
+      "How much?"
+    ],
+    [
+      "Water",
+      "2 bottles",
+      "How many bottles?"
+    ],
+    [
+      "Onions",
+      "0",
+      "Any onions?"
+    ]
+  ],
+  "title" : "SHARED KITCHEN \/ STOCK CHECK",
+  "type" : "table"
+}

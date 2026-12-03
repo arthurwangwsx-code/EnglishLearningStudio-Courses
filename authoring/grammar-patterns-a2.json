@@ -1,0 +1,586 @@
+[
+  {
+    "id": "grammar-patterns-006",
+    "titleEnglish": "Tell a Finished Story in the Past",
+    "presentation": "dialogue",
+    "objectives": [
+      "用一般过去时讲有明确过去时间的经历",
+      "用did问句和didn't否定复述事件"
+    ],
+    "context": "朋友谈上周六的城市自行车活动。注意规则动词与went、took等常见不规则过去式。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Lena",
+        "b": "Rob"
+      },
+      "turns": [
+        [
+          "a",
+          "How was your bike ride last Saturday? Did you go all the way to the lake?",
+          "上周六骑行怎样？去到湖边了吗？"
+        ],
+        [
+          "b",
+          "Yes, we went there in the morning. We took the quiet path beside the river and stopped at a small bridge.",
+          "去了，上午走河旁安静小路，在小桥停。"
+        ],
+        [
+          "a",
+          "Did you take lunch with you, or did you buy something near the lake?",
+          "带午饭还是湖边买？"
+        ],
+        [
+          "b",
+          "I packed sandwiches, but Mia bought soup at the cafe. We didn't stay outside for lunch because it rained.",
+          "我装了三明治，米娅买汤，下雨没户外吃。"
+        ],
+        [
+          "a",
+          "That sounds like a good day despite the rain. What happened after lunch?",
+          "尽管下雨也不错，午后呢？"
+        ],
+        [
+          "b",
+          "We visited the little museum and returned by train. I enjoyed the ride, and I learned a new route home.",
+          "参观小馆，火车回，喜欢骑行也学新回家路。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "last Saturday把经历放在已结束的过去，用went/took/stopped等过去式。规则动词常-ed，不规则需结合语境记，如go→went。did提问或didn’t否定后用原形：Did you take? We didn’t stay。was/were是be自己的过去式，How was…?不再加did。讲故事可用after lunch等顺序词，不能把每个过去式都机械改成-ed。",
+      "examples": [
+        [
+          "We went to the lake last Saturday.",
+          "上周六我们去了湖边。"
+        ],
+        [
+          "Did you take lunch with you?",
+          "你带午饭了吗？"
+        ],
+        [
+          "We didn't stay outside.",
+          "我们没待在外面。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确询问是否乘火车回家？",
+        "choices": [
+          "Did you returned by train?",
+          "Did you return by train?",
+          "Do you returned by train?"
+        ],
+        "answer": 1,
+        "explanation": "过去问句由did表达过去，后面return用原形，不能重复用returned。do returned时态结构不一致；原文也明确午后乘火车返回。"
+      },
+      {
+        "prompt": "为什么他们没在户外吃午饭？",
+        "choices": [
+          "They forgot all their food",
+          "The museum had no cafe",
+          "It rained"
+        ],
+        "answer": 2,
+        "explanation": "Rob说没在外面吃是because it rained，带食物与买汤都有发生。没有证据说忘带或博物馆无咖啡馆，理解因果后再用过去否定复述。"
+      }
+    ],
+    "guided": {
+      "prompt": "按上午路线、午餐变化、午后活动顺序写这次上周六经历，至少含三个过去动词和一个didn't句。区分谁带食物谁买汤，不只把所有动词加ed。",
+      "criteria": [
+        "过去时间一致",
+        "规则不规则正确",
+        "因果顺序完整"
+      ],
+      "model": "Last Saturday we went to the lake along the river path and stopped at a bridge. I took sandwiches, while Mia bought soup. We didn't eat outside because it rained. After lunch, we visited the museum and returned by train. The trip taught me a new route home.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "用三个时间提示录一段上周末虚构经历，再问伙伴Did you…? 回听问句后的动词是否原形。",
+      "criteria": [
+        "经历有先后",
+        "过去式可理解",
+        "did后原形"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你昨天参加修理咖啡馆，带旧灯、学换灯泡，没买新灯，之后步行回家。写经历并向朋友提一个过去问句，不沿用湖边行程。",
+      "criteria": [
+        "修理活动新故事",
+        "过去否定正确",
+        "问题可回答"
+      ],
+      "model": "Yesterday I took an old lamp to the repair cafe. A volunteer showed me how to change the bulb, and I tested it there. I didn't buy a new lamp because the old one worked again. I walked home feeling pleased. Did you repair anything useful last weekend?",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "离开对话回答：did后用take还是took？last Saturday为什么用过去时？核对原形take与结束的过去时间。明天不看例句讲一件昨天小事，含went、一个规则动词和didn't句，再录一个Did you…?问题。先核事件是否已结束，再核每个动词；不要因想表达过去就给did后的动词再加过去词尾。"
+  },
+  {
+    "id": "grammar-patterns-007",
+    "titleEnglish": "Talk about Arrangements and Intentions",
+    "presentation": "paged",
+    "objectives": [
+      "区分已安排活动与一般意图",
+      "选择现在进行时和going to表达未来"
+    ],
+    "context": "阅读两位朋友周末安排；不是所有未来句都只能使用will，已经约定与个人打算可用不同形式。",
+    "input": {
+      "type": "reading",
+      "title": "A Weekend with One Fixed Meeting",
+      "english": "Priya is meeting her cousin at the station at ten on Saturday. They have already agreed on the time and bought tickets for the afternoon play. Priya is going to show him the riverside market before lunch, but they haven't chosen a restaurant yet. Her cousin is going to take photographs if the weather is good. On Sunday, Priya is visiting a friend at two; the friend has confirmed the visit. She hopes to rest later, but that part of the day is still open. She will decide where to eat after they see the market.",
+      "chinese": "普丽娅周六十点车站接表亲，已约时间并买下午戏票。她打算午前带逛河畔市场，餐馆未选。表亲天气好想拍照。周日两点访友已确认，其后想休息但未定；看过市场再决定吃哪里。"
+    },
+    "language": {
+      "explanation": "现在进行时可表已经安排的将来，尤其有双方约定和具体时间：is meeting…at ten。be going to常表达已有意图，不保证每个细节已订妥。will可用于当下决定或谈未来，三者会有交叠，不能只看是否未来就判唯一形式。本课按约定证据区分固定安排和个人打算，并明确尚未选择的部分。",
+      "examples": [
+        [
+          "I'm meeting my cousin at ten.",
+          "我十点和表亲见面。"
+        ],
+        [
+          "We're going to visit the market.",
+          "我们打算逛市场。"
+        ],
+        [
+          "I'll decide after we get there.",
+          "到那后我再决定。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项有文中已确认安排的依据？",
+        "choices": [
+          "The exact restaurant for lunch",
+          "The Sunday visit at two",
+          "Every minute of Sunday evening"
+        ],
+        "answer": 1,
+        "explanation": "朋友已确认周日两点见面，餐馆尚未选，晚些休息只是希望。未来表达要连实际约定证据理解，不能把所有计划句当已预订安排。"
+      },
+      {
+        "prompt": "哪句最自然表达已有个人打算但未说明预订？",
+        "choices": [
+          "I went to take photographs tomorrow.",
+          "I am go take photographs.",
+          "I'm going to take photographs if the weather is good."
+        ],
+        "answer": 2,
+        "explanation": "going to加原形表达意图，if说明天气条件。went与tomorrow在本句不合，am go缺going/to结构；意图也不等于保证天气好或活动必成。"
+      }
+    ],
+    "guided": {
+      "prompt": "给表亲写周末消息，区分周六十点见面和周日两点访友的既定安排，市场与拍照打算、午餐未定。至少用一例进行时未来和going to，不能把未选餐馆编成预订。",
+      "criteria": [
+        "安排与意图区分",
+        "未来结构完整",
+        "未定内容如实"
+      ],
+      "model": "I'm meeting you at the station at ten on Saturday, and we already have tickets for the play. We're going to visit the market before lunch. You can take photographs if it's fine. We haven't chosen a restaurant yet. On Sunday, I'm visiting my friend at two, as we've agreed.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "录一段自己的虚构周末，报一个双方约好活动、一个个人意图、一个待决定部分；说明时间和确定程度。",
+      "criteria": [
+        "三种状态分明",
+        "be不遗漏",
+        "未来时间具体"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你周三六点与同事练演讲已订会议室，打算先检查投影，晚饭地点还没定。写消息并说明到场再决定吃饭，不抄原周末市场行程。",
+      "criteria": [
+        "工作新语境",
+        "安排证据明确",
+        "意图未定分开"
+      ],
+      "model": "We're practising our presentation at six on Wednesday, and the meeting room is booked. I'm going to check the projector before everyone arrives. We haven't chosen a place for dinner yet. I'll decide with the group after practice, rather than promise a restaurant that nobody has agreed on.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "关文回答：约好见面为何可用现在进行时？going to是否自动证明餐馆已订？核对有安排的未来与不保证细节已定。明天用日历选一件约定，再想一件未细化意图，分别写句并标依据。也问自己：未知部分是否被我写成保证？时间、形式和确定程度一起检查，让对方知道哪些能依赖、哪些仍可讨论。"
+  },
+  {
+    "id": "grammar-patterns-008",
+    "titleEnglish": "Ask about Quantities at a Shared Kitchen",
+    "presentation": "illustrated",
+    "objectives": [
+      "区分可数复数和不可数名词",
+      "用how many how much some any描述库存"
+    ],
+    "context": "虚构共用厨房库存供语言练习。食物分量不是营养建议；注意不可数名词也可用容器或单位计数。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Hana",
+        "b": "Ben"
+      },
+      "turns": [
+        [
+          "a",
+          "How many eggs do we have for tomorrow's cooking session? I can check the cupboard while you check the fridge.",
+          "明天做饭课还有多少蛋？我查柜你查冰箱。"
+        ],
+        [
+          "b",
+          "We have six eggs and three apples. There is some milk, but there isn't much left in the bottle.",
+          "六蛋三苹果，有些牛奶但瓶里不多。"
+        ],
+        [
+          "a",
+          "How much rice is in the cupboard? We don't need another bag if there is enough for the group.",
+          "柜里多少米？够就不再要一袋。"
+        ],
+        [
+          "b",
+          "There is one kilogram of rice. We also have two bottles of water, but we don't have any onions.",
+          "一公斤米，两瓶水，没有洋葱。"
+        ],
+        [
+          "a",
+          "Then let's add onions and one bottle of milk to our list. We already have enough eggs for this recipe.",
+          "那列洋葱一瓶奶，这食谱蛋够。"
+        ],
+        [
+          "b",
+          "I'll write the amounts with the items so nobody confuses bottles of water with the amount of rice.",
+          "把单位物品一起记，别混瓶水与米量。"
+        ]
+      ]
+    },
+    "diagram": {
+      "type": "table",
+      "title": "SHARED KITCHEN / STOCK CHECK",
+      "columns": [
+        "Item",
+        "Amount",
+        "Question"
+      ],
+      "rows": [
+        [
+          "Eggs",
+          "6",
+          "How many?"
+        ],
+        [
+          "Milk",
+          "A little",
+          "How much?"
+        ],
+        [
+          "Rice",
+          "1 kilogram",
+          "How much?"
+        ],
+        [
+          "Water",
+          "2 bottles",
+          "How many bottles?"
+        ],
+        [
+          "Onions",
+          "0",
+          "Any onions?"
+        ]
+      ],
+      "alt": "厨房库存：六个蛋，少量奶，一公斤米，两瓶水，无洋葱；how many问可数数量或容器，how much问不可数物质量。"
+    },
+    "language": {
+      "explanation": "egg/onion可数，用how many eggs、six eggs；本例milk/rice/water作物质量不可数，用how much，不直接说three rices。容器单位可数：two bottles of water、one kilogram of rice。some常见于肯定句，any常见于一般问句和否定句，但不是永无例外；礼貌供给可用some。much多配不可数，many多配可数复数。",
+      "examples": [
+        [
+          "How many eggs do we have?",
+          "我们有多少蛋？"
+        ],
+        [
+          "How much rice is there?",
+          "有多少米？"
+        ],
+        [
+          "We don't have any onions.",
+          "我们没有洋葱。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确询问米的量？",
+        "choices": [
+          "How many rice are there?",
+          "How much rice is there?",
+          "How much eggs is there?"
+        ],
+        "answer": 1,
+        "explanation": "本课rice作不可数，用how much和is；egg是可数，问个数用how many eggs。换量词不能只看东西大小，要看此处名词的计数用法。"
+      },
+      {
+        "prompt": "two bottles of water里哪个词承担数量？",
+        "choices": [
+          "The countable container bottles",
+          "Water must become waters in this phrase",
+          "Of always means exactly two"
+        ],
+        "answer": 0,
+        "explanation": "two计数的是bottles，water保持物质名词形式。容器让不可数物质可按包装数量表达，不必给water加复数，of本身也不带二的意思。"
+      }
+    ],
+    "guided": {
+      "prompt": "给做饭组写库存和采购说明，蛋六个、米一公斤、水两瓶、奶少、无洋葱。指出补洋葱一瓶奶而非重复买米，至少用一个how much或how many问题。",
+      "criteria": [
+        "量与单位对应",
+        "可数不可数正确",
+        "采购基于库存"
+      ],
+      "model": "We have six eggs, one kilogram of rice and two bottles of water. There is a little milk, but we don't have any onions. Let's buy onions and one bottle of milk, not another bag of rice. How many onions does the recipe need for tomorrow's group?",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "看图问同伴两个数量问题，分别问物质量与容器数，再口头读回库存。",
+      "criteria": [
+        "many与much区分",
+        "单位说完整",
+        "数量不混物品"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：为绘画工作坊查两罐颜料、五支画笔、少量纸和无胶水。写库存并问需要多少胶水与多少支画笔，用容器或物质量清楚说明，不沿用厨房物品。",
+      "criteria": [
+        "颜料罐可数",
+        "glue量不可数",
+        "问题符合名词"
+      ],
+      "model": "We have two jars of paint and five brushes for the workshop. There is some paper, but we don't have any glue. How much glue should we bring? Also, how many brushes do the new participants need? I'll keep the container counts separate from the amount of material.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "关表回答：how many能直接接本课rice吗？two bottles中可数的是谁？核对不能与bottles。明天找三个物品，各写物质量或容器数，并造many和much问题。再问：没有洋葱怎样说？用don't have any onions。先确认词在当前语境是否可数，再选问题和单位，不要把所有液体一概不能计包装数量。"
+  },
+  {
+    "id": "grammar-patterns-009",
+    "titleEnglish": "Compare Three Places Clearly",
+    "presentation": "illustrated",
+    "objectives": [
+      "用比较级比较两个选项",
+      "用最高级说明给定范围内的最值"
+    ],
+    "context": "虚构成人活动场地三选一。图表只提供距离容量与价格，不能推出所有未测质量。",
+    "input": {
+      "type": "reading",
+      "title": "Choosing a Room for a Small Group",
+      "english": "Our group is comparing three rooms for a weekend workshop. The Park Room costs forty pounds and has twelve seats. It is the closest room to the station, at five minutes on foot. The River Room costs fifty pounds, has twenty seats and is ten minutes away. The Hill Room costs thirty pounds and has ten seats, but the walk takes twenty minutes. The Park Room is cheaper than the River Room and closer than the Hill Room. The Hill Room is the cheapest of the three, but it is also the farthest from the station. We expect eleven people, so price alone cannot decide our choice.",
+      "chinese": "三场地：公园室四十镑十二座，步行五分钟最近；河畔室五十镑二十座，十分钟；山丘室三十镑十座，二十分钟。公园比河畔便宜、比山丘近。山丘最便宜也最远；预计十一人，不能只看价格。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "FICTIONAL ROOMS / ONE WORKSHOP",
+      "columns": [
+        "Room",
+        "Price GBP",
+        "Seats",
+        "Walk min"
+      ],
+      "rows": [
+        [
+          "Park",
+          "40",
+          "12",
+          "5"
+        ],
+        [
+          "River",
+          "50",
+          "20",
+          "10"
+        ],
+        [
+          "Hill",
+          "30",
+          "10",
+          "20"
+        ]
+      ],
+      "alt": "三个虚构场地单次价格英镑、座位和步行分钟：Park40/12/5，River50/20/10，Hill30/10/20。预计十一人，Hill虽最便宜但仅十座。"
+    },
+    "language": {
+      "explanation": "两个选项常用比较级加than：cheaper than、closer than；给定三者中最便宜用the cheapest，需说明of the three等范围。长形容词常more comfortable/most comfortable，good→better/best等不规则。不要同时more cheaper，或把价格最小推成所有方面best。farther/further可表示距离比较，本表只比较列出数据。",
+      "examples": [
+        [
+          "Park is cheaper than River.",
+          "公园室比河畔室便宜。"
+        ],
+        [
+          "Hill is the cheapest of the three.",
+          "山丘室是三者最便宜的。"
+        ],
+        [
+          "Park is the closest to the station.",
+          "公园室离车站最近。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪个判断与表格一致且范围明确？",
+        "choices": [
+          "River is the cheapest of the three",
+          "Hill is the cheapest of these three rooms",
+          "Park is more cheaper than Hill"
+        ],
+        "answer": 1,
+        "explanation": "Hill三十镑为三者最低，the cheapest表达范围内最值。River最高价，Park比Hill贵，more cheaper又重复比较标记；语法和数据都须核。"
+      },
+      {
+        "prompt": "十一人活动为什么不能直接选最便宜Hill？",
+        "choices": [
+          "It is farther and has only ten seats",
+          "Every cheap room is unsafe",
+          "The chart proves nobody likes hills"
+        ],
+        "answer": 0,
+        "explanation": "Hill只有十座，不够十一人且路最远；这些有表格依据。便宜不自动意味着安全问题，图表也未测喜好，比较应围绕已知需求而非无证据标签。"
+      }
+    ],
+    "guided": {
+      "prompt": "写场地建议，至少两个比较级和一个给定范围最高级。人数十一，结合座位与步行说明为何Park合理，不把最便宜当全面最好，价格货币必须保持英镑。",
+      "criteria": [
+        "比较语法正确",
+        "数据范围准确",
+        "建议连十一人需求"
+      ],
+      "model": "For eleven people, Park is a practical choice. It is cheaper than River and closer to the station than Hill. Hill is the cheapest of the three, but it has only ten seats. Park has twelve, so everyone can sit without paying for the larger River Room.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "用图对比三处，先报一个两两比较，再报一项三者最值，最后说选择原因。",
+      "criteria": [
+        "than对象清楚",
+        "最高级有范围",
+        "数据与结论相符"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：三本电子教材A十五欧元八十页，B二十欧元一百二十页，C十欧元六十页。你需至少七十页。写比较与推荐，不把最便宜C说成满足需求。",
+      "criteria": [
+        "新数据不混货币",
+        "比较对象范围",
+        "需求参与选择"
+      ],
+      "model": "Book A is cheaper than Book B and longer than Book C. C is the cheapest of the three at ten euros, but it has only sixty pages. I need at least seventy, so A's eighty pages meet my requirement without B's higher twenty-euro price.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "关表回答：more cheaper哪里错？最便宜是否自动最适合十一人？核对重复比较词与不等于。明天选三种虚构物品列两项数据，写两比较一最高级，再加需求作判断。也问自己最高级范围是什么；“最好”若超出已有证据应换成更具体的更便宜、更近或符合座位要求，避免语法正确却结论失真。"
+  },
+  {
+    "id": "grammar-patterns-010",
+    "titleEnglish": "Combine Time, Quantity and Comparison",
+    "presentation": "paged",
+    "objectives": [
+      "在生活安排中选择合适时态与数量结构",
+      "用比较帮助完成实际决策"
+    ],
+    "context": "社区烹饪小组安排下次活动，整合A2过去经历、未来安排、数量及比较表达，不要求每句强塞全部形式。",
+    "input": {
+      "type": "reading",
+      "title": "A Better Plan for Next Saturday",
+      "english": "Last month our cooking group met in a room with eight seats. Ten people came, so two people stood near the door. We also bought too many apples and didn't use all of them. For next Saturday, we're meeting in the Garden Room at eleven; the booking is confirmed. It has twelve seats and is larger than the old room. We're going to bring fewer apples and check how much rice we need before shopping. Sara is bringing two bottles of water. The new room costs more, but it is the closest available room with enough seats for our group.",
+      "chinese": "上月八座房来了十人，两人站门边，苹果买多。下周六十一点花园室已订，十二座比旧房大。打算少带苹果、先查米量。Sara带两瓶水。新房贵但在有足够座的可用房中最近。"
+    },
+    "language": {
+      "explanation": "一段安排可先用过去时说明上次问题，再用进行时表达已订下次活动、going to表达改进意图。fewer配可数复数apples，less可配不可数rice；how much rice查物质量。larger than需有比较对象，the closest available room with enough seats的范围带条件。选句型服从时间与名词，不为展示语法编出不存在的预订或数量。",
+      "examples": [
+        [
+          "Ten people came last month.",
+          "上月来了十人。"
+        ],
+        [
+          "We're meeting at eleven next Saturday.",
+          "下周六十一点见。"
+        ],
+        [
+          "We'll check how much rice we need.",
+          "我们会查需要多少米。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确总结上次与下次？",
+        "choices": [
+          "Ten people come last month and we met next Saturday",
+          "Ten people came last month; we're meeting in a larger room next Saturday",
+          "Ten people coming last month; we meeting next Saturday"
+        ],
+        "answer": 1,
+        "explanation": "明确上月用came，下周已安排用we're meeting，较大房间由十二对八支持。其他项混时间或缺be，不应仅靠出现日期就忽略完整谓语。"
+      },
+      {
+        "prompt": "哪句数量结构正确？",
+        "choices": [
+          "How many rice do we need?",
+          "We need fewer rice and much apples",
+          "How much rice do we need, and how many apples?"
+        ],
+        "answer": 2,
+        "explanation": "rice在这里不可数用how much，apples可数复数用how many。fewer不能直接配此处rice，much也不配apples；问题应先按名词计数方式选择。"
+      }
+    ],
+    "guided": {
+      "prompt": "为组员写改进安排，说明上次十人八座、苹果过多，下次已订十一点十二座花园室，计划少带苹果、查米量、水两瓶。用时间顺序组织，而非孤立变形题。",
+      "criteria": [
+        "过去未来分清",
+        "数量结构合适",
+        "比较有具体依据"
+      ],
+      "model": "Last time ten people came, but our room had only eight seats. We also bought too many apples. We're meeting in the larger Garden Room at eleven next Saturday, and the booking is confirmed. We're going to bring fewer apples and check how much rice we need. Sara is bringing two bottles of water.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "按上次问题、已确认安排、待准备物品三个提示录口头通知。回听时间改变是否伴随合适动词形式。",
+      "criteria": [
+        "三阶段清楚",
+        "量与单位准确",
+        "改进原因可理解"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：上次读书会六椅八人、纸少；下次周五七点已订十座房，计划多带纸、查需要多少本书。写新安排并比较座位，不使用原烹饪物品。",
+      "criteria": [
+        "读书会新情境",
+        "paper与books结构",
+        "改进有证据"
+      ],
+      "model": "At our last book club, eight people came and we had only six chairs. We also ran out of paper. We're meeting in a ten-seat room at seven on Friday, as confirmed. It's larger than the old room. We're going to bring more paper and ask how many books everyone needs.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "不看文本回答：last month之后选择哪类时态？how much rice与how many apples为何不同？核对已结束过去与名词计数方式。明天从自己虚构小组的一次问题写三段新通知：过去原因、确认安排、准备意图。最后问：比较数据是否存在？这样能把形式检查与实际沟通合并，不只在原故事里填对空格。"
+  }
+]

@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "条件对照：可能未来if it stays dry\/we'll；真实雨天备选if it rains\/we'll；目前没有的大预算假设if we had more\/we could。形式表达说者视角，不测概率。",
+  "columns" : [
+    "Situation",
+    "If clause",
+    "Possible result"
+  ],
+  "rows" : [
+    [
+      "Saturday plan",
+      "If it stays dry",
+      "We'll work outside"
+    ],
+    [
+      "Real alternative",
+      "If it rains",
+      "We'll use the corner"
+    ],
+    [
+      "Imagined budget",
+      "If we had more",
+      "We could rent a studio"
+    ]
+  ],
+  "title" : "CONDITIONS \/ SPEAKER'S VIEW",
+  "type" : "table"
+}

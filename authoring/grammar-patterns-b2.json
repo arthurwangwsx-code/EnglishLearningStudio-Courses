@@ -1,0 +1,547 @@
+[
+  {
+    "id": "grammar-patterns-016",
+    "titleEnglish": "Use the Passive to Choose an Information Focus",
+    "presentation": "paged",
+    "objectives": [
+      "用被动语态突出过程或承受者",
+      "保留必要责任主体并区分时态"
+    ],
+    "context": "阅读虚构修复展览的说明。被动可调整信息焦点，但不能借此隐去沟通中必要的责任人。",
+    "input": {
+      "type": "reading",
+      "title": "How a Broken Model Became an Exhibit",
+      "english": "The museum's small wooden railway model was damaged during a move last winter. The conservation team photographed each broken part before any work began. In the exhibition label, the same event is described differently: 'Each part was photographed before restoration.' This passive version keeps the model and the process at the centre of the account. It does not mean that nobody performed the work. Where responsibility matters, the team is named: 'The missing wheel was replaced by the museum's conservator, Elena Reed.' Some pieces are still being examined, while the completed carriage has been placed in a protective case. Visitors are asked not to touch the display. A separate note says that Elena will inspect the replacement wheel again next month. The active sentence is clearer there because visitors may need to know who is responsible for that check. Choosing active or passive is therefore a decision about what the reader needs first, not a rule that formal writing must hide every human actor.",
+      "chinese": "木制铁路模型去年冬天搬迁受损。团队先拍每个断件；展签改被动突出模型与修复过程，并非无人执行。必要时写轮子由修复师Elena替换。部分仍检查，完成车厢已入保护箱，访客勿触。下月复检用主动点名责任人。主被动按读者所需焦点选择，不为正式而隐去所有人。"
+    },
+    "language": {
+      "explanation": "被动常由相应时态的be加过去分词构成：was damaged过去，are being examined正在，has been placed完成。主动宾语成为被动主语，执行者可用by，但并非总须省或总须写。过程介绍可让模型连续做话题；责任分工更宜明确执行者。不是所有动词都可直接被动化，先检查有无可承受该动作的对象与自然表达。",
+      "examples": [
+        [
+          "The team photographed each part.",
+          "团队拍了每个部件。"
+        ],
+        [
+          "Each part was photographed before restoration.",
+          "每个部件修复前都拍了照。"
+        ],
+        [
+          "The wheel will be inspected by Elena.",
+          "轮子将由Elena检查。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确表达部分部件目前正在被检查？",
+        "choices": [
+          "Some parts are being examined.",
+          "Some parts are examining themselves.",
+          "Some parts have examining."
+        ],
+        "answer": 0,
+        "explanation": "are being examined是现在进行时被动，parts承受检查。are examining会变为部件执行检查且缺对象/语义，have examining不成结构；时态与承受关系要同时保留。"
+      },
+      {
+        "prompt": "为什么下月复检可优先用Elena will inspect…？",
+        "choices": [
+          "Passive sentences can never mention people",
+          "Readers need a clear responsible person for the check",
+          "Active voice is always less formal and therefore wrong"
+        ],
+        "answer": 1,
+        "explanation": "文中复检责任重要，主动把Elena放前直接说明谁做。被动也能用by点名，不是语法禁止人物；正式程度不能单由主被动判好坏。"
+      }
+    ],
+    "guided": {
+      "prompt": "写展览修复说明，至少三种合适的主被动形式，交代受损、拍照、仍检查和下月责任人。调整焦点但不删Elena负责复检，不把所有句强改成无主体被动。",
+      "criteria": [
+        "be分词时态正确",
+        "过程焦点连贯",
+        "责任仍明确"
+      ],
+      "model": "The railway model was damaged during last winter's move. Each broken part was photographed before restoration, and the missing wheel was replaced by Elena Reed. Some pieces are still being examined, while the finished carriage has been placed in a protective case. Elena will inspect the replacement wheel again next month, so the notice names her clearly as the person responsible for that check.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "先以团队为主语口述修复过程，再以模型为话题重述两句。最后保留一个清楚点名责任人的主动句。",
+      "criteria": [
+        "焦点变化可解释",
+        "时态不丢",
+        "执行者按需保留"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：社区网站迁移，周一导出页面，图片仍在检查，新首页已发布，Jo周五检查失效链接。写更新调整过程焦点同时明确Jo责任，别把迁移模型原事件复制过来。",
+      "criteria": [
+        "网站新过程",
+        "被动时态恰当",
+        "Jo职责保留"
+      ],
+      "model": "The community website's pages were exported on Monday before the migration began. The images are still being checked, and the new home page has already been published. These passive forms keep the update focused on the site's progress. Jo will inspect broken links on Friday; naming Jo directly makes the remaining responsibility clear. We should not describe every part as finished while image checks are continuing.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "不看文回答：正在被检查的被动怎样构成？省掉by是否意味着无人执行？核对are being examined与不是。明天把一段主动过程改两句被动，解释读者焦点变化，再保留一个责任明确的主动句。也问自己时态是否因改被动而改变；形式转换要保留事件关系，不把正式写作误解成全面隐去人和责任。"
+  },
+  {
+    "id": "grammar-patterns-017",
+    "titleEnglish": "Show What Happened Before a Past Moment",
+    "presentation": "illustrated",
+    "objectives": [
+      "用过去完成时标出过去之前",
+      "在叙事中结合过去式与时间连接词"
+    ],
+    "context": "虚构社区音乐会错拿乐谱的故事，用时间线区分抵达时已发生与随后发生。",
+    "input": {
+      "type": "reading",
+      "title": "The Folder on the Wrong Chair",
+      "english": "When Theo arrived at the hall at six, the volunteers had already arranged the chairs. He put his music folder on the front seat and went to help at the door. By the time he returned at six fifteen, someone had moved the folder to a side table. Theo first thought he had left it on the bus, because he couldn't see it where he expected. He called his sister, but then a volunteer pointed to the table and explained the change. The volunteer had moved the folder before the rehearsal began so that the front seat could be used by a guest. Once Theo understood the sequence, he cancelled the unnecessary search for the bus number. He collected his folder, thanked the volunteer and joined the rehearsal at six thirty. In telling the story later, he used the past perfect to look back from specific past moments, then returned to the past simple for the events that followed. The form helps the listener follow an earlier action without making every verb in the story past perfect.",
+      "chinese": "Theo六点到时椅子早排好；放前座乐谱去门口帮忙。六点十五回时已被移侧桌，误想落公交。志愿者说明排练前移物为客留座，他停止找公交，取回谱六点半排练。过去完成时从过去时点回看更早动作，随后事件仍用一般过去时。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "REHEARSAL / PAST TIME RELATIONS",
+      "columns": [
+        "Before six",
+        "Six o'clock",
+        "By six fifteen",
+        "Six thirty"
+      ],
+      "rows": [
+        [
+          "Chairs arranged",
+          "Theo arrived",
+          "Folder had moved",
+          "Rehearsal began"
+        ],
+        [
+          "Past perfect",
+          "Past viewpoint",
+          "Earlier than return",
+          "Next event"
+        ]
+      ],
+      "alt": "时间线：六点前排椅；六点Theo到；六点十五返回时谱已移动；六点半排练。过去完成时相对于某过去观察点更早，不用于所有随后事件。"
+    },
+    "language": {
+      "explanation": "had加过去分词表达相对某过去点更早：When he arrived,the chairs had been arranged；he returned时folder had moved。过去完成时需有语境中的过去参照，不等于“很久以前”。随后连续动作collected/thanked/joined用过去式。before/after已清楚顺序时常也能用过去式，不能说有before就必须had。这里用had增强回看关系，也保留he thought可能误判而非客观丢公交。",
+      "examples": [
+        [
+          "The volunteers had arranged the chairs before he arrived.",
+          "他到前志愿者已排好椅子。"
+        ],
+        [
+          "By the time he returned, someone had moved the folder.",
+          "返回时已有人移谱。"
+        ],
+        [
+          "He collected it and joined the rehearsal.",
+          "他取回并加入排练。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项按故事顺序正确？",
+        "choices": [
+          "Theo arrived before any chairs were arranged",
+          "The folder was moved before Theo returned at six fifteen",
+          "The rehearsal began before Theo arrived at six"
+        ],
+        "answer": 1,
+        "explanation": "had moved以六点十五返回为参照说明更早移走。排椅早于六点到，排练六点半较晚；不能按叙述出现顺序误认事件实际顺序。"
+      },
+      {
+        "prompt": "为什么不把结尾collected thanked joined都改过去完成？",
+        "choices": [
+          "They are successive events after he understood the change",
+          "Past perfect is never used in stories",
+          "Those verbs have no past participles"
+        ],
+        "answer": 0,
+        "explanation": "结尾沿故事时间继续推进，用一般过去时自然。过去完成用于回看更早，不是故事专用装饰；这些动词有分词，问题在叙事关系而非词不存在。"
+      }
+    ],
+    "guided": {
+      "prompt": "从六点十五返回发现谱不在座位开始，回看六点到与此前排椅，再解释移谱和随后取回排练。至少两处had结构，保持误以为公交与实际侧桌区分。",
+      "criteria": [
+        "过去参照明确",
+        "真实与误想分开",
+        "结尾事件用过去式"
+      ],
+      "model": "When Theo returned at six fifteen, someone had moved his folder from the front seat. Earlier, he had arrived at six, after the volunteers had arranged the chairs. He briefly thought he had left the folder on the bus. A volunteer explained that it was on the side table. Theo collected it, stopped the unnecessary search and joined the rehearsal at six thirty.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "用时间线录故事，先在过去一个点停住再回看更早动作，最后回到主线。",
+      "criteria": [
+        "先后可追踪",
+        "had分词正确",
+        "不全部滥用完成时"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：昨天九点你到办公室，快递八点半已到；十点同事问时你已拆箱，随后一起检设备。写一段从十点问题回看的故事，不使用原乐谱物件或时刻。",
+      "criteria": [
+        "新快递时间线",
+        "过去之前有参照",
+        "随后动作清楚"
+      ],
+      "model": "When my colleague asked about the delivery at ten yesterday, I had already opened the box. The courier had arrived at eight thirty, before I reached the office at nine. I explained the sequence and showed her the contents. We then checked the equipment together and put the empty packaging away. The delivery and unpacking came before her question; the joint inspection happened afterwards.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "关图回答：过去完成时是否只表示很久以前？以六点十五为参照哪件事更早？核对不是、移谱。明天画三个过去时间点，从中间点叙述并回看一件早事，再用过去式推进后续。也问有before时是否总必须had；不总是，顺序已清时有其他自然选择。本课目标是让读者顺序明确，而不是计算一句用了多少完成时。"
+  },
+  {
+    "id": "grammar-patterns-018",
+    "titleEnglish": "Report Speech from a New Time and Viewpoint",
+    "presentation": "dialogue",
+    "objectives": [
+      "转述陈述时调整人称时间和常见时态",
+      "按仍然有效的情境理解非强制后移"
+    ],
+    "context": "周二同事向周一缺席者转述排练安排。直接引语与周二报告视角不同，变换需看事实是否仍成立。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Iris",
+        "b": "Noah"
+      },
+      "turns": [
+        [
+          "a",
+          "You missed Monday's rehearsal briefing. I'm reporting it on Tuesday, so I'll make the dates clear. Lea said, 'I'll send the revised script tomorrow.'",
+          "你错过周一说明，我周二转述说清日期。Lea当时说明天发修订稿。"
+        ],
+        [
+          "b",
+          "So Lea said she would send it on Tuesday, which is today for us. Has it arrived yet? I don't want to confuse her tomorrow with Wednesday.",
+          "所以她说周二发，即今天，到了吗？别混成周三。"
+        ],
+        [
+          "a",
+          "Not yet. She also said, 'I have checked the opening scene.' I can report that she said she had checked it before the briefing ended.",
+          "还没，她还说已查开场，我可说她说在说明结束前已查。"
+        ],
+        [
+          "b",
+          "And what did she say about the rehearsal room? Is the next session still in the studio beside the library?",
+          "房间呢，下次仍图书馆旁工作室吗？"
+        ],
+        [
+          "a",
+          "Yes. She said the studio is available every Wednesday. It is still true on our calendar, so I can keep is when I pass on that continuing information.",
+          "是，她说工作室每周三可用，日历仍真，转述可保is。"
+        ],
+        [
+          "b",
+          "Then I'll note the promised script for Tuesday, the earlier scene check and the continuing room arrangement separately. Reporting a promise doesn't prove the file has already been sent.",
+          "分开周二稿承诺、早先检查、继续房安排；转述承诺非稿已发证明。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "过去报告动词said后常后移：will→would，have checked→had checked；I→she按说者身份变。tomorrow从周一视角是周二，周二转述可写on Tuesday/today，不机械永远换next day而仍含糊。信息仍真或相关可保现在时，如said studio is available；后移是常见选择非每句强制。say that与tell someone that区分，不能单说she told that而缺听者。",
+      "examples": [
+        [
+          "Lea said she would send it on Tuesday.",
+          "Lea说她周二会发。"
+        ],
+        [
+          "She said she had checked the scene.",
+          "她说已检查场景。"
+        ],
+        [
+          "She told me the studio is available every Wednesday.",
+          "她告诉我工作室每周三可用，目前仍真。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "周一的tomorrow在周二转述中实际指哪一天？",
+        "choices": [
+          "Wednesday automatically",
+          "Tuesday, today in the reporting context",
+          "Any day after the next rehearsal"
+        ],
+        "answer": 1,
+        "explanation": "直接发言周一，明天就是周二；报告发生周二，宜明确周二或今天。不能只见tomorrow就沿用报告者的明天而挪至周三，需建立两时间视角。"
+      },
+      {
+        "prompt": "哪句符合仍然有效的周三场地信息？",
+        "choices": [
+          "She said the studio is available every Wednesday.",
+          "Present tense must never appear after said.",
+          "She told that the script has certainly been sent."
+        ],
+        "answer": 0,
+        "explanation": "仍真相关的信息可保现在时，said不强制每个从句后移。第三项tell缺对象且把承诺变成已发事实，语法结构和证据意义都不正确。"
+      }
+    ],
+    "guided": {
+      "prompt": "写周二给缺席同事的报告，转述Lea周一说次日发稿、已查开场与每周三场地仍有效。明确周二稿尚未收到，不把would send写成has sent的结果。",
+      "criteria": [
+        "人称日期视角正确",
+        "后移与持续现在有依据",
+        "承诺不当已完成"
+      ],
+      "model": "At Monday's briefing, Lea said she would send the revised script on Tuesday, which is today. She also said she had checked the opening scene. She told us the studio is available every Wednesday, and that arrangement remains on the calendar. We haven't received the script yet, so this reports her promise rather than confirms delivery. I'll check for the file before telling the group it has arrived.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "录一段隔天转述，先读虚构直接句，再改人称时态日期报告。补一句什么仍真或什么未核实。",
+      "criteria": [
+        "视角可追踪",
+        "形式变化有意义",
+        "事实状态清楚"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：经理周四说I will call the supplier tomorrow和The office opens at eight，周五你转述，开门规律仍真、电话未确认。写报告注明日期，不把电话说成已打。",
+      "criteria": [
+        "周四周五不混",
+        "常态可保现在",
+        "承诺状态准确"
+      ],
+      "model": "On Thursday, the manager said she would call the supplier on Friday, which is today. I haven't confirmed whether the call has happened. She also told us the office opens at eight, and that routine is still current. I'll keep the promised action separate from the continuing opening time so that readers don't mistake a reported intention for a completed call.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "离开文本回答：said后是否每句都必须后移？周一tomorrow在周二报告时是哪日？核对不必须与周二。明天自己写一直接引语和隔天报告，核人称、时态、日期三个变化，再说明一条仍真信息。也问tell后是否有接收者；明确报告对象和证据状态，避免格式改对却把承诺传成完成事实。"
+  },
+  {
+    "id": "grammar-patterns-019",
+    "titleEnglish": "Express Concession and Precise Conditions",
+    "presentation": "illustrated",
+    "objectives": [
+      "区分although despite even if的逻辑",
+      "用unless和provided that说明限制"
+    ],
+    "context": "虚构社区露天电影的安排，讨论真实让步与假设条件；词汇替换不能改变原逻辑。",
+    "input": {
+      "type": "reading",
+      "title": "An Outdoor Film with a Clear Backup",
+      "english": "The neighbourhood film group plans to use the courtyard on Friday. Although the evening may be cool, the organisers expect people to enjoy the outdoor setting. They will hold the screening outside provided that the projector can be protected from light rain. Unless that protection is ready by noon, they will move the event into the hall. Even if the forecast improves, the team will keep the indoor booking until the final equipment check is complete. This last sentence describes a possible change that would not alter their decision to retain the backup. It does not claim that the forecast has already improved. Despite the extra booking cost, the group considers the backup worthwhile. One member suggests writing 'Despite it may be cool', but the editor changes it to 'Although it may be cool' or 'Despite the cool weather'. The choice affects both grammar and meaning. Readers should be able to tell which inconvenience is accepted, which condition must be met and which possible development would not change the plan.",
+      "chinese": "周五庭院放电影，虽可能凉仍看好氛围。只要投影可防小雨才户外；中午防护未好则移厅。即使预报改善，也保留室内预订到设备终检。尽管多花预订费仍值得。although接从句，despite接名词等，不能直接接it may be cool。须区分已接受不便、必要条件和即使发生也不改决定的假设。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "FILM NIGHT / LOGIC BEFORE WORDS",
+      "columns": [
+        "Link",
+        "Meaning here",
+        "Form"
+      ],
+      "rows": [
+        [
+          "Although",
+          "Accept contrast",
+          "A clause"
+        ],
+        [
+          "Despite",
+          "Accept extra cost",
+          "A noun phrase"
+        ],
+        [
+          "Provided that",
+          "Protection required",
+          "A clause"
+        ],
+        [
+          "Even if",
+          "No change to backup",
+          "A clause"
+        ],
+        [
+          "Unless",
+          "If protection not ready",
+          "A clause"
+        ]
+      ],
+      "alt": "连接词功能：although接从句表让步，despite接名词短语；provided that要求防护；even if预报变好也保备选；unless防护未好则室内。"
+    },
+    "language": {
+      "explanation": "although/though接从句，despite/in spite of接名词短语或-ing，不能直接despite it is…，可用despite the fact that…但不必每次拉长。even if是假设让步，哪怕条件成立结果仍然如此，别等同已发生事实even though。unless常近似if not，但要检查否定范围；provided that强调条件满足才行。逻辑先于替词，不能把however、despite等随手互换。",
+      "examples": [
+        [
+          "Although it may be cool, we'll meet outside.",
+          "虽可能凉，仍户外见。"
+        ],
+        [
+          "Despite the extra cost, we'll keep the hall.",
+          "尽管额外成本，仍保大厅。"
+        ],
+        [
+          "Unless protection is ready, we'll move inside.",
+          "除非防护准备好，否则移室内。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句修正despite it may be cool正确？",
+        "choices": [
+          "Despite the cool weather, the group may meet outside.",
+          "Despite although cool, the group meets.",
+          "Despite it may be cool but outside."
+        ],
+        "answer": 0,
+        "explanation": "despite后用名词短语the cool weather合结构；若要保may be从句可用although。不能把两个连接词或but任意堆叠，修订还需根据语境保留可能程度。"
+      },
+      {
+        "prompt": "Even if the forecast improves说明什么？",
+        "choices": [
+          "The forecast has definitely improved already",
+          "The indoor booking stays even under that possible change",
+          "They must cancel the hall as soon as it improves"
+        ],
+        "answer": 1,
+        "explanation": "即使改善也保留预订至终检，表示假设变化不改变这一决定，不证明改善已发生。把它当事实或相反取消动作都会误读原计划。"
+      }
+    ],
+    "guided": {
+      "prompt": "给电影组写清楚安排：凉可接受，防护中午未好则移室内，即使预报改善也保大厅到终检，额外成本可接受。用至少三种连接结构，不能把假设变事实。",
+      "criteria": [
+        "让步条件逻辑准确",
+        "despite形式正确",
+        "截止时间保留"
+      ],
+      "model": "Although Friday evening may be cool, the courtyard remains our preferred setting. We'll screen the film outside provided that the projector is protected. Unless that protection is ready by noon, we'll use the hall. Even if the forecast improves, we'll retain the indoor booking until the final equipment check. Despite the extra cost, the backup gives the group a workable alternative.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "录计划说明，先一项可接受的不便，再一项必要条件，最后一项即使变化也不改的决定。",
+      "criteria": [
+        "三种逻辑可辨",
+        "连接结构完整",
+        "未发生不说已发生"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：远程培训虽时差不便仍开展，只要测试账号可用；若周四中午仍未好则改演示录像，即使网速改善也保录像备份。写安排，不沿用天气电影。",
+      "criteria": [
+        "培训新条件",
+        "unless否定范围",
+        "even if含义正确"
+      ],
+      "model": "Although the time difference is inconvenient, we'll run the remote workshop provided that the test accounts work. Unless they are ready by noon on Thursday, we'll use a recorded demonstration instead. Even if the network speed improves, we'll keep that recording as a backup. Despite the extra preparation, it protects the learning session from depending on a single live connection.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "关表回答：despite后可直接接it is吗？even if是否证明条件已发生？核对不能直接与不是。明天为一个新活动写让步、必要条件和不改变决定的假设，先画逻辑箭头再选词。再问unless否定的究竟哪项；不要只套中文“除非”而保留双重否定，导致行动条件与原意相反。"
+  },
+  {
+    "id": "grammar-patterns-020",
+    "titleEnglish": "Make a Complex Explanation Clear",
+    "presentation": "paged",
+    "objectives": [
+      "综合时态语态转述和条件表达",
+      "修订复杂句保持时间逻辑与责任清晰"
+    ],
+    "context": "B2综合任务：虚构成人展览项目回顾与下一场安排。复杂形式必须帮助解释事实，不以句长当高级程度。",
+    "input": {
+      "type": "reading",
+      "title": "What the Exhibition Team Can Say Now",
+      "english": "The team is writing an update after a small exhibition. Before the doors opened on Saturday, the volunteers had tested the audio guide and labelled every display. The guide was downloaded by forty visitors during the afternoon. The coordinator said she would send the feedback summary on Monday; the update is being written on Tuesday, and that summary has now arrived. It shows that several visitors wanted larger text, although the comments do not represent everyone who attended. The display designer who prepared the labels will revise two samples this week. If the revised text is easier to read in the next trial, the team will use that size for the remaining labels. Even if the larger version looks less elegant to some members, readability will remain the main criterion. The team does not need to put all these points into one long sentence. A clear update can separate the completed work, the reported promise, the evidence now received and the conditional next step. That structure helps readers judge both progress and remaining uncertainty without confusing a reported intention with a delivered result.",
+      "chinese": "周六开门前已测语导并贴签，下午四十访客下载。协调人曾说周一发反馈，周二写时已收到。部分人要大字但不代表全体。原设计者本周改两样，若试读更易读才推广；即使部分成员嫌不雅也以可读性为主。分开已完成、转述承诺、现有证据、条件下一步，避免一个长句混状态。"
+    },
+    "language": {
+      "explanation": "过去完成had tested回看开门前，was downloaded被动让语导作话题，said would先报告承诺，has now arrived再交代实际结果。who从句辨责任人；if试读成功配will表达真实条件，even if审美异议也不改可读性原则。although comments…限定反馈代表性。综合任务要先画时间与逻辑，再选结构；清楚短句也能承载B2推理，不需堆词或藏责任。",
+      "examples": [
+        [
+          "They had tested the guide before opening.",
+          "开门前已测试导览。"
+        ],
+        [
+          "She said she would send it; it has now arrived.",
+          "她说会发；现在已到。"
+        ],
+        [
+          "If the trial improves readability, we'll revise the rest.",
+          "若试验改善可读性，再改其余。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项最准确区别承诺与结果？",
+        "choices": [
+          "Said would send alone proves the summary arrived",
+          "The promise was reported, and Tuesday's update separately confirms arrival",
+          "The summary must still be missing because would is hypothetical"
+        ],
+        "answer": 1,
+        "explanation": "said would是过去报告的未来承诺，后文has now arrived才给周二实际结果。不能把承诺本身当完成，也不能因would形式就无视随后到达事实。"
+      },
+      {
+        "prompt": "哪句保留真实下一步条件？",
+        "choices": [
+          "The larger labels are already proven best for everyone",
+          "If the trial is easier to read, the team will adopt that size for the rest",
+          "Even if the trial fails, all labels must be declared successful"
+        ],
+        "answer": 1,
+        "explanation": "推广取决于下一次试读可读性，现只改两样；反馈也非全体代表。把条件方案写成已证明全员最好，或无论失败都宣告成功，都会丢原文限定。"
+      }
+    ],
+    "guided": {
+      "prompt": "写项目更新，清楚分段或短句说明开门前准备、四十下载、周二反馈已到、部分意见与两样试改条件。至少四种本单元结构但保持可读，不把试改写成全量完成。",
+      "criteria": [
+        "时间证据状态准确",
+        "责任与范围明确",
+        "条件结果不超报"
+      ],
+      "model": "Before Saturday's opening, the volunteers had tested the audio guide and labelled the displays. The guide was downloaded by forty visitors. The coordinator said she would send the feedback on Monday, and it has now arrived. Some respondents requested larger text, although they do not represent every visitor. The designer who made the labels will revise two samples. If the next trial improves readability, we'll apply that size to the remaining labels.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "用完成、证据、限制、下一步四提示录更新，回听复杂句是否让听者更清楚而非更难追踪。",
+      "criteria": [
+        "时间逻辑可追踪",
+        "语态焦点合适",
+        "限制不遗漏"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周一培训前已测平台，三十人使用；主持人曾说周二发调查，周三已收到，五人建议短片但不是全员。Jo先改一模块，若试用有效再推广。写综合更新不用展览数据。",
+      "criteria": [
+        "培训新事实完整",
+        "转述与结果区分",
+        "样本与推广条件"
+      ],
+      "model": "The platform had been tested before Monday's workshop, and it was used by thirty participants. The host said she would send the survey on Tuesday; by Wednesday, it had arrived. Five respondents suggested shorter videos, but they do not speak for everyone. Jo, who designed the course, will revise one module first. If the trial supports the change, the team will apply it more widely instead of claiming the whole course is already improved.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "闭书回答：过去承诺与现在结果靠哪两结构区分？试读条件为何不能删？核对said would与has arrived，以及推广尚有前提。明天从新的工作小事写六句，标完成、证据、限制与行动，再逐句检查时间语态。最后问自己每个复杂从句是否帮助读者理解；若只增加长度可拆句，B2表达仍应具体清楚，并保留真实不确定性。"
+  }
+]

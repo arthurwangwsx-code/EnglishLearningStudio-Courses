@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "美术桌物品：一本本子、两支铅笔、三把画笔、一个橙色包；首次提及用a或an，明确所指后用the，数量大于一使用复数。",
+  "columns" : [
+    "First mention",
+    "Quantity",
+    "Known item"
+  ],
+  "rows" : [
+    [
+      "a notebook",
+      "1",
+      "the notebook"
+    ],
+    [
+      "a pencil",
+      "2 pencils",
+      "the pencils"
+    ],
+    [
+      "a brush",
+      "3 brushes",
+      "the brushes"
+    ],
+    [
+      "an orange bag",
+      "1",
+      "the bag"
+    ]
+  ],
+  "title" : "ART TABLE \/ COUNT AND REFER",
+  "type" : "table"
+}

@@ -1,0 +1,578 @@
+[
+  {
+    "id": "grammar-patterns-011",
+    "titleEnglish": "Connect Earlier Experience to Now",
+    "presentation": "dialogue",
+    "objectives": [
+      "区分现在完成时与明确过去时间",
+      "用since for描述延续至今的状态"
+    ],
+    "context": "两位成人谈社区摄影展筹备与彼此经历。注意已经完成的昨天事件与仍连接现在的经历、状态。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Amir",
+        "b": "Clara"
+      },
+      "turns": [
+        [
+          "a",
+          "Have you ever helped with a photography exhibition? We're putting one together at the library, and I'd like your advice.",
+          "你曾帮办摄影展吗？图书馆在筹备，想听建议。"
+        ],
+        [
+          "b",
+          "Yes, I've helped with two local shows. I worked on the last one in April, when we displayed photographs of the old market.",
+          "帮过两个，上一回四月展旧市场照片。"
+        ],
+        [
+          "a",
+          "I've lived near that market for six years, but I haven't photographed the early stalls yet. Is the morning light useful there?",
+          "住附近六年，还没拍早摊，晨光适合吗？"
+        ],
+        [
+          "b",
+          "It is. I've known several stallholders since 2020, and they often welcome a polite request. Yesterday I asked one about this project.",
+          "适合。2020起认识几摊主，常欢迎礼貌请求，昨天问了一位此项目。"
+        ],
+        [
+          "a",
+          "Great. We've already chosen the exhibition room, but we haven't selected all the pictures. This week has been busy so far.",
+          "已选展室，照片未全定，本周目前忙。"
+        ],
+        [
+          "b",
+          "Then let's review the pictures tomorrow. I'll tell you what worked in April, and you can explain what you've done so far this time.",
+          "明天看图，我说四月经验，你说本次进展。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "have/has加过去分词把经历、结果或持续状态连到现在：I've helped、haven't selected。for six years是持续长度，since 2020是起点，仍住仍认识才适合本例完成时。in April/yesterday指定已结束过去时间，用worked/asked而非have worked yesterday。this week可因说者视为未结束而用完成时；时间词不是脱离语境的唯一开关。",
+      "examples": [
+        [
+          "I've lived here for six years.",
+          "我在这里住了六年，目前仍住。"
+        ],
+        [
+          "I've known them since 2020.",
+          "2020年起我就认识他们。"
+        ],
+        [
+          "I asked a stallholder yesterday.",
+          "昨天我问过一位摊主。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句正确区分经历与时间明确事件？",
+        "choices": [
+          "I've helped with two shows; I worked on one in April.",
+          "I have worked on a show yesterday.",
+          "I know them since 2020 with no link to now."
+        ],
+        "answer": 0,
+        "explanation": "先用完成时说至今经历，再用一般过去时交代四月那次。yesterday是结束过去时间，不与本句have worked搭配；延续认识用have known更符合所给语境。"
+      },
+      {
+        "prompt": "哪个搭配表达2020起至今认识？",
+        "choices": [
+          "I've known them for 2020.",
+          "I've known them since 2020.",
+          "I knew them tomorrow."
+        ],
+        "answer": 1,
+        "explanation": "since后接起点2020，for接长度如six years。原文关系仍延续，用have known；不能把起点当时长，也不能把过去式与明天混搭。"
+      }
+    ],
+    "guided": {
+      "prompt": "写摄影展筹备更新，含一次过去具体经历、目前已完成与未完成、一个延续至今状态。至少用for或since并明确起点或长度，不把昨天动作强套完成时。",
+      "criteria": [
+        "时态与时间一致",
+        "完成未完成有别",
+        "for/since对象准确"
+      ],
+      "model": "I've helped with two local exhibitions, and I worked on the last one in April. I've lived near the market for six years, so I know the area well. We've already chosen our room, but we haven't selected all the photographs yet. Yesterday I asked a stallholder about taking pictures. Tomorrow we'll review the selection.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "口述到目前的一项经历，然后补出具体发生时间，再说一项延续至今状态。录回核have done与did是否各有用途。",
+      "criteria": [
+        "经历细节衔接",
+        "时间具体",
+        "持续状态真实或虚构明确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你组织维修小组，去年五月办过一次，本次已找到场地但尚未收齐工具；你自2022年住当地。写进度并提一个have you ever问题，不沿用摄影展。",
+      "criteria": [
+        "新项目进度完整",
+        "since与过去日期区分",
+        "问题结构正确"
+      ],
+      "model": "I've lived in this area since 2022 and have helped with several repair activities. We ran our first workshop in May last year. For the new session, we've found a room, but we haven't collected all the tools yet. Have you ever repaired a lamp or a radio? Your experience could help us plan the next practice table.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "合上对话回答：since后接起点还是长度？昨天问过用asked还是have asked yesterday？核对起点与asked。明天写三条至今进展，再为其中一条补具体过去日期，主动改变时态。也问自己持续状态是否仍成立；若已结束，不因出现for就机械用完成时。能解释时间与现在的关系，比只圈already和yet更可靠。"
+  },
+  {
+    "id": "grammar-patterns-012",
+    "titleEnglish": "Choose Modals for Meaning and Courtesy",
+    "presentation": "paged",
+    "objectives": [
+      "区别能力许可请求和义务的情态表达",
+      "理解mustn't与don't have to的不同"
+    ],
+    "context": "虚构社区木工体验室介绍。规则只用于本语言场景，不代替真实场地安全培训。",
+    "input": {
+      "type": "reading",
+      "title": "A First Visit to the Workshop",
+      "english": "The host welcomes a new member: 'You can use the drawing tables on your own, but you must attend our introduction before using powered tools. You mustn't operate those machines without the trained supervisor. You don't have to bring your own notebook; we provide one. Could you leave the walkway clear, please?' The visitor asks, 'May I take a photograph of my finished box?' The host says yes, provided no other visitor is in the photograph without permission. Later the visitor offers to help carry a small display board: 'I can help with that.' The words express different meanings: ability, permission, a polite request, a requirement and a prohibition. A courteous tone does not remove the workshop's actual rule.",
+      "chinese": "新成员可自己用绘图桌，但动力工具前必须参加介绍，不能无训练监督操作。不必自带本子，场地提供；请保持通道通畅。访客礼貌问能否拍成品，获准但不得未经许可拍他人；随后表示能帮搬小展示板。情态词分别表达能力许可请求要求禁止。"
+    },
+    "language": {
+      "explanation": "情态动词can/could/may/must后接原形，不加to或第三人称-s。could you常让请求更客气，不单表示过去能力；may I常问许可。mustn't是禁止，don't have to是不必，两者不可互换。must表达要求但具体权威来自场地规则而非语法本身；礼貌措辞也不会自动取消真实限制。按沟通功能选词，比按“越长越礼貌”死背有效。",
+      "examples": [
+        [
+          "Could you leave the walkway clear?",
+          "请保持通道畅通好吗？"
+        ],
+        [
+          "You mustn't use the machine alone.",
+          "禁止独自用机器。"
+        ],
+        [
+          "You don't have to bring a notebook.",
+          "你不必带本子。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "You don't have to bring a notebook表示什么？",
+        "choices": [
+          "You are forbidden to own notebooks",
+          "It isn't necessary to bring one",
+          "You must bring two notebooks"
+        ],
+        "answer": 1,
+        "explanation": "don't have to表达无此必要，因为现场提供；不是禁止携带或必须带更多。与mustn't的禁止功能区分，才能避免把可选事项当禁令。"
+      },
+      {
+        "prompt": "哪句是礼貌请求且结构正确？",
+        "choices": [
+          "Could you to leave the walkway clear?",
+          "Could you leaves the walkway clear?",
+          "Could you leave the walkway clear, please?"
+        ],
+        "answer": 2,
+        "explanation": "could后直接接原形leave，既不加to也不加-s。这里是请求对方保持通道通畅，不是在问过去能否做到；意义要连当下场景解释。"
+      }
+    ],
+    "guided": {
+      "prompt": "给新成员写场地提醒，包含一项许可、入门要求、独自操作禁令、无需自带本子，并加礼貌请求。不要把mustn't误写成不必，也不要当成现实木工培训全文。",
+      "criteria": [
+        "四种意义不混",
+        "情态后原形",
+        "请求礼貌清楚"
+      ],
+      "model": "You can use the drawing tables independently, but you must attend the introduction before using powered tools. You mustn't operate the machines without the trained supervisor. You don't have to bring a notebook because we provide one. Could you keep the walkway clear, please? These are the rules for this fictional workshop visit, not a complete safety guide.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "录一段欢迎词，分别给许可、提请求、说禁止与不必，回听听者能否区分义务程度。",
+      "criteria": [
+        "功能明确",
+        "原形正确",
+        "语气与规则一致"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：图书馆自习室可带水、不必预约空位、禁止外放音频，请访客戴耳机。写礼貌提示，明确哪些允许可选禁止，不沿用机器或木工要求。",
+      "criteria": [
+        "图书馆新规则",
+        "mustn't不等于don't have to",
+        "礼貌请求可执行"
+      ],
+      "model": "You can bring water into this study room. You don't have to reserve an empty seat, but you mustn't play audio through speakers. Could you use headphones, please? You may ask at the desk if you need help finding a quiet area. The rules allow independent study while protecting other visitors' concentration.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "不看说明回答：mustn't与don't have to分别是什么？Could you后是否加to？核对禁止、不必和原形。明天用新场景写允许、要求、禁止、可选各一句，再让同伴复述实际能做什么。若对方理解成相反行为，先检查情态意义再修语气；礼貌和规则强弱是相关但不同的选择，不应只看单个词听起来客气。"
+  },
+  {
+    "id": "grammar-patterns-013",
+    "titleEnglish": "Choose Realistic and Imagined Conditions",
+    "presentation": "illustrated",
+    "objectives": [
+      "区分可能未来与假设情境的条件句",
+      "使用if从句与主句的常见形式"
+    ],
+    "context": "两位成人讨论周末市集与更远的创业想象。条件句形式表达说者视角，不直接证明客观概率。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Zoe",
+        "b": "Imran"
+      },
+      "turns": [
+        [
+          "a",
+          "The market organiser expects dry weather on Saturday. If it stays dry, we'll put our small craft table outside near the entrance.",
+          "组织者预计晴，若保持干燥就在入口外摆小手工桌。"
+        ],
+        [
+          "b",
+          "And if it rains, we'll use the indoor corner they offered. That's a real alternative we can arrange this week.",
+          "若雨用已提供室内角，是本周可安排真实备选。"
+        ],
+        [
+          "a",
+          "Exactly. We have one folding table and enough materials. If the first session goes well, we may book another date.",
+          "有一折桌足材料，首次顺利也许再订一期。"
+        ],
+        [
+          "b",
+          "Sometimes I imagine a permanent shop. If we had a bigger budget, we could rent a studio with a display window.",
+          "有时想永久店，若预算更多可租带展示窗工作室。"
+        ],
+        [
+          "a",
+          "I'd like that, but we don't have that budget now. If I ran a studio, I'd offer evening classes as well.",
+          "喜欢，但现无预算；若经营工作室，还会开晚课。"
+        ],
+        [
+          "b",
+          "Let's keep the two discussions separate: a practical plan for Saturday and a more hypothetical idea for the future.",
+          "分开周六实计划与更假设的远期想法。"
+        ]
+      ]
+    },
+    "diagram": {
+      "type": "table",
+      "title": "CONDITIONS / SPEAKER'S VIEW",
+      "columns": [
+        "Situation",
+        "If clause",
+        "Possible result"
+      ],
+      "rows": [
+        [
+          "Saturday plan",
+          "If it stays dry",
+          "We'll work outside"
+        ],
+        [
+          "Real alternative",
+          "If it rains",
+          "We'll use the corner"
+        ],
+        [
+          "Imagined budget",
+          "If we had more",
+          "We could rent a studio"
+        ]
+      ],
+      "alt": "条件对照：可能未来if it stays dry/we'll；真实雨天备选if it rains/we'll；目前没有的大预算假设if we had more/we could。形式表达说者视角，不测概率。"
+    },
+    "language": {
+      "explanation": "可能未来的常见一类条件句用if加一般现在时，主句will/can/may加原形，如if it rains,we'll…；不在这种普通条件从句中机械用will rain。第二类常用if加过去形式、主句would/could，表达对现在未来较假设或不太现实的看法，而非过去故事。if I were…是常见假设表达；真实语言有其他结构，当前只比较本课两种视角。",
+      "examples": [
+        [
+          "If it rains, we'll work inside.",
+          "如果下雨，我们在室内。"
+        ],
+        [
+          "If it goes well, we may book again.",
+          "顺利的话我们可能再订。"
+        ],
+        [
+          "If we had more money, we could rent a studio.",
+          "预算多的话，我们就能租工作室。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句最符合周六可能雨天的具体备选？",
+        "choices": [
+          "If it rains, we'll use the indoor corner.",
+          "If it rained yesterday, we will had a shop.",
+          "If it will rain, we would rented last year."
+        ],
+        "answer": 0,
+        "explanation": "原文视雨天为真实可能，if现在式rains配未来安排we'll use。其他项时态结构和时间关系混乱，不能因为出现if就当自然条件句。"
+      },
+      {
+        "prompt": "If we had a bigger budget在此为何用had？",
+        "choices": [
+          "It proves they had that money yesterday",
+          "It marks a more hypothetical present/future situation",
+          "It guarantees they will receive the budget"
+        ],
+        "answer": 1,
+        "explanation": "两人目前没有那笔预算，had用过去形式表达假设距离，不是在叙述昨日拥有。此结构也不保证未来资金，视角要连上下文而非只按词形时间直译。"
+      }
+    ],
+    "guided": {
+      "prompt": "为市集写一个现实计划与一个想象计划，现实含晴雨两种安排，想象含当前没有的大预算与工作室。使用两类条件句，说明想象不是已获资金的承诺。",
+      "criteria": [
+        "真实备选可行动",
+        "假设形式完整",
+        "不误报预算"
+      ],
+      "model": "If it stays dry on Saturday, we'll put our craft table outside. If it rains, we'll use the indoor corner already offered to us. If we had a bigger budget, we could rent a permanent studio and offer evening classes. We don't have that money now, so the studio is an idea rather than an agreed booking.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "口头对比一件本周真实可能安排与一个暂不现实的想象，用if结构并说明各自条件。",
+      "criteria": [
+        "条件结果对应",
+        "两类视角明确",
+        "表达不当保证"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你计划周日骑行，若风太大乘火车；若住得更近会天天骑车，但当前住远。写一段区分真实周末备选与现在居住假设，不沿用预算市集。",
+      "criteria": [
+        "骑行新情境",
+        "if现在与过去形式",
+        "原因视角一致"
+      ],
+      "model": "If the wind is too strong on Sunday, I'll take the train instead of cycling along the river. That's a practical option for this weekend. If I lived closer to work, I would cycle there every day. I live far away now, so daily cycling is a more hypothetical change, not my current routine.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "闭图回答：真实未来条件里if后常用哪种时态？第二类had一定讲过去吗？核对一般现在时与不一定。明天给同一主题写可能安排和假设想象，再标实际证据。也问自己结果是否与条件对应；不要把假设句当资金或天气预测，形式帮助表达视角，实际可能性还要看具体信息。"
+  },
+  {
+    "id": "grammar-patterns-014",
+    "titleEnglish": "Identify People and Things with Relative Clauses",
+    "presentation": "paged",
+    "objectives": [
+      "用who which that补充辨认信息",
+      "判断关系代词作主语或宾语时的省略"
+    ],
+    "context": "阅读社区档案馆寻物信息。限定性从句帮助指出哪一人或哪一件，本课不把全部逗号从句规则混在同一练习。",
+    "input": {
+      "type": "reading",
+      "title": "Finding the Right Photograph",
+      "english": "The archive volunteer is helping a visitor find a photograph. The visitor wants the picture that shows the old ferry, not the one with the new bridge. The woman who took the photograph donated several albums last year. A volunteer who knows the collection checks the shelf and finds a folder. The photograph which the visitor chose has a handwritten date on the back. The visitor says, 'This is the photo I need for my family history.' The volunteer explains that the archive can provide a digital copy, but the original stays in the collection. These descriptions help identify the right person, folder and image without listing unrelated details about every object in the room.",
+      "chinese": "访客要旧渡轮照片，不是新桥。拍照女士去年捐多本相册，熟悉藏品的志愿者找到文件夹。访客选的照片背有手写日期，是家史所需。可给数码副本，原件留馆。限定描述帮助找到准确人物物件。"
+    },
+    "language": {
+      "explanation": "限定性关系从句紧跟名词说明哪一个：人常who/that，物常which/that。the woman who took…中who在从句作主语不能省；the photograph which the visitor chose中which作宾语，后已有主语visitor，可省成the photo the visitor chose。不要在从句里重复对象it，如the photo that I chose it。主从句谓语都要完整，本课不把省略推广到所有关系从句。",
+      "examples": [
+        [
+          "The woman who took the photo donated it.",
+          "拍照片的女士捐了它。"
+        ],
+        [
+          "The picture that shows the ferry is here.",
+          "显示渡轮的那张在这。"
+        ],
+        [
+          "This is the photo I need.",
+          "这就是我需要的照片。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句不能省略who而保持同样结构？",
+        "choices": [
+          "The person who I met is here.",
+          "The woman who took the photo donated it.",
+          "The photo which I chose is old."
+        ],
+        "answer": 1,
+        "explanation": "who在took前作主语，省掉后从句缺执行者；另两句关系词作met/chose的宾语且有I作主语，可在本课限定性结构中省略。"
+      },
+      {
+        "prompt": "修正重复宾语，哪句自然？",
+        "choices": [
+          "This is the photo that I chose it.",
+          "This is the photo I chose it that.",
+          "This is the photo that I chose."
+        ],
+        "answer": 2,
+        "explanation": "that已经关联chose的宾语位置，不能再在从句尾加it。删it后主从句完整且所指清楚，不是把所有代词都随意删掉。"
+      }
+    ],
+    "guided": {
+      "prompt": "写给档案同伴的说明，指出旧渡轮照片、拍照捐赠者、熟悉藏品的志愿者和只能取数码副本。至少用两关系从句，一主语一宾语用途，不能重复it。",
+      "criteria": [
+        "限定信息可辨认",
+        "主语关系词保留",
+        "对象不重复"
+      ],
+      "model": "We need the picture that shows the old ferry, rather than the new bridge. The woman who took it donated several albums last year. A volunteer who knows the collection found the folder. The photograph I chose has a date on the back. We can request a digital copy, but the original must stay in the archive.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "描述两个人物或物件让同伴指出哪个，用一个who主语从句和一个可省关系词的宾语从句。",
+      "criteria": [
+        "所指可识别",
+        "从句谓语完整",
+        "无重复宾语"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：工作坊有三把借用工具，你需要同事昨天标记的那把钻；归还给负责工具的志愿者。写辨认与归还信息，不沿用照片馆，避免关系词后再加it。",
+      "criteria": [
+        "工具新场景",
+        "人物物件描述区分",
+        "归还对象明确"
+      ],
+      "model": "Please bring the drill that our colleague labelled yesterday, not the unmarked one beside it. The volunteer who manages the tools will check it when we finish. The tool I borrowed belongs to the workshop, so I'll return it before leaving. These descriptions should help us choose the right item without taking somebody else's equipment.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "不看正文回答：who作took的主语时能否省？the photo I chose后还需it吗？核对不能与不需。明天挑一人物一物件，先写从句主语和宾语，再决定关系词能否省。也问描述是否真能区分所指；语法正确但信息空泛仍找不到物件。不要将本课限定从句省略规则套到所有带逗号的补充从句。"
+  },
+  {
+    "id": "grammar-patterns-015",
+    "titleEnglish": "Use Grammar to Explain a Work Request",
+    "presentation": "dialogue",
+    "objectives": [
+      "整合完成时条件句情态请求与关系从句",
+      "根据沟通目的选择结构"
+    ],
+    "context": "同事为员工读书会准备房间与材料，不涉及真实公司数据。用结构解释现状、限制与下一步。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Maya",
+        "b": "Jon"
+      },
+      "turns": [
+        [
+          "a",
+          "We've booked the meeting room for Thursday, but we haven't printed the discussion sheets yet. Could you check the file that I sent this morning?",
+          "周四会议室已订，讨论纸未印，能查今早文件吗？"
+        ],
+        [
+          "b",
+          "Yes. Is it the document with three questions, or the version that includes the reading list? I can see both in the folder.",
+          "三题版还是带书单版？文件夹都有。"
+        ],
+        [
+          "a",
+          "Use the version that includes the reading list. The colleague who leads the first discussion asked us to keep the list on the final page.",
+          "用含书单版，首讨论主持同事要末页保留。"
+        ],
+        [
+          "b",
+          "If the printer is available after lunch, I'll make fifteen copies. We don't have to print the whole article because everyone already has the link.",
+          "午后打印机可用就印十五份，不必全文，大家有链接。"
+        ],
+        [
+          "a",
+          "That sounds right. If we had a bigger room, we could invite more people, but fifteen is our current limit. Please don't add extra guests yet.",
+          "大房可多邀，但现限十五，先别增客。"
+        ],
+        [
+          "b",
+          "I'll check the correct file, print when the machine is free and tell you when it's done. I won't treat the larger event as an agreed plan.",
+          "核文件机器空再印告完成，不把大活动想象当确定。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "完成时说与现在相关的进展，Could you查文件作礼貌请求，that/who从句辨认版本和负责人。if printer is available配will是现实条件；if we had bigger room配could是当前没有的大房假设。don't have to说明不必印全文，不是禁止阅读。整段并非每句越复杂越好，应先确保版本、数量、条件和状态可行动。",
+      "examples": [
+        [
+          "We haven't printed the sheets yet.",
+          "纸还没印。"
+        ],
+        [
+          "Could you check the file that I sent?",
+          "能查我发的文件吗？"
+        ],
+        [
+          "If the printer is free, I'll make fifteen copies.",
+          "机器有空就印十五份。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "实际应打印哪一份？",
+        "choices": [
+          "The version including the reading list",
+          "Any file with the same first word",
+          "Only the entire linked article"
+        ],
+        "answer": 0,
+        "explanation": "Maya明确含书单版并保留末页书单。关系从句用于区分同目录两版，不能仅按文件开头相似或把不必打印全文理解成必须全文。"
+      },
+      {
+        "prompt": "哪项是当前假设而非已安排？",
+        "choices": [
+          "The Thursday room booking",
+          "Inviting more people in a bigger room they don't have",
+          "Checking the file sent this morning"
+        ],
+        "answer": 1,
+        "explanation": "if we had a bigger room表示与当前条件有距离的设想，现限十五。房间已订、文件可检查是本次真实步骤，不能把复杂假设直接升级成更多邀约。"
+      }
+    ],
+    "guided": {
+      "prompt": "写同事任务回执，含已订未印、含书单正确版本、午后机器空印十五份、不必全文与大房仅假设。选择必要结构组成连贯消息，不只列四种语法名称。",
+      "criteria": [
+        "版本数量无误",
+        "进展与条件清楚",
+        "假设不当承诺"
+      ],
+      "model": "We've booked the room for Thursday, but the sheets haven't been printed yet. I'll check the version that includes the reading list and keep the list on the final page. If the printer is free after lunch, I'll make fifteen copies. We don't have to print the whole article. A larger event remains hypothetical because our current room holds fifteen.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "录一段工作回执，先现状、再请求或承诺、最后限制。录完检查听者能否知道下一步而不仅听到复杂句。",
+      "criteria": [
+        "任务具体",
+        "结构有用途",
+        "状态不混"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：培训室已订但耳机未收齐，需要同事检查贴蓝标的一箱；若中午到货就布置十二座，大教室尚无。写消息含关系从句与现实条件，不复用读书会打印。",
+      "criteria": [
+        "设备培训新任务",
+        "蓝标箱可辨认",
+        "十二座条件明确"
+      ],
+      "model": "We've booked the training room, but we haven't collected all the headphones yet. Could you check the box that has the blue label? If the remaining equipment arrives by noon, we'll prepare twelve places this afternoon. If we had a larger room, we could invite another group, but that isn't our current arrangement.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "闭书回答：辨认含书单版用哪段从句？不必全文是否等于禁止全文？核对that includes the reading list与不是。明天把同样任务换成设备或活动，用现状、条件、辨认三提示写新回执。再问自己假设是否被误写成已订；能让收件人准确执行并知道限制，比一段堆满复杂结构的消息更能体现语法迁移。"
+  }
+]
