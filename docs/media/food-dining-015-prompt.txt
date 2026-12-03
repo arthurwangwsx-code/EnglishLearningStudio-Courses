@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "聚餐安排表：Owen不吃肉鱼需确认成分，Mira偏好温和酱汁分开，Tom二十点前走因此十八点半开餐，全体自愿带食物并自由选择。",
+  "columns" : [
+    "Person \/ item",
+    "Stated need",
+    "Action"
+  ],
+  "rows" : [
+    [
+      "Owen",
+      "No meat or fish",
+      "Check ingredients"
+    ],
+    [
+      "Mira",
+      "Mild flavours",
+      "Sauces separate"
+    ],
+    [
+      "Tom",
+      "Leave by 20:00",
+      "Dinner 18:30"
+    ],
+    [
+      "All guests",
+      "Choose freely",
+      "Bringing food optional"
+    ]
+  ],
+  "title" : "SATURDAY \/ HOSTING PLAN",
+  "type" : "table"
+}

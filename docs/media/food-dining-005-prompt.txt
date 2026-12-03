@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "练习菜单：冷柠檬水2英镑，热茶2英镑，冷冰咖啡3英镑，热芝士吐司5英镑。两人预算12，Dani不喝咖啡。",
+  "columns" : [
+    "Item",
+    "Temperature",
+    "Price"
+  ],
+  "rows" : [
+    [
+      "Lemon water",
+      "Cold",
+      "£2"
+    ],
+    [
+      "Tea",
+      "Hot",
+      "£2"
+    ],
+    [
+      "Iced coffee",
+      "Cold",
+      "£3"
+    ],
+    [
+      "Cheese toast",
+      "Hot",
+      "£5"
+    ]
+  ],
+  "title" : "CAFÉ BREAK \/ PRACTICE MENU",
+  "type" : "table"
+}

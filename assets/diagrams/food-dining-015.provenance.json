@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/food-dining-015.png",
+  "byteCount" : 86259,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 965,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/food-dining-015-prompt.txt",
+  "sha256" : "8bb5be29e0afe5c35fe7824982539e4b5eee342958d2723ac01c2930d39229f4",
+  "sourceData" : "food-dining-b1.json",
+  "width" : 900
+}

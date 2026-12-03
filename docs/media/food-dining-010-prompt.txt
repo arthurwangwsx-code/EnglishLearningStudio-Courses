@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "三人菜单计划：鸡肉饭每份8点两份，蔬菜饭7点一份且待查成分，水1点三杯，茶2暂不点。总预算30。",
+  "columns" : [
+    "Item",
+    "Price each",
+    "Planned quantity"
+  ],
+  "rows" : [
+    [
+      "Chicken rice",
+      "£8",
+      "2"
+    ],
+    [
+      "Vegetable rice",
+      "£7",
+      "1 \/ check ingredients"
+    ],
+    [
+      "Water",
+      "£1",
+      "3"
+    ],
+    [
+      "Tea",
+      "£2",
+      "0"
+    ]
+  ],
+  "title" : "THREE FRIENDS \/ DINNER MENU",
+  "type" : "table"
+}

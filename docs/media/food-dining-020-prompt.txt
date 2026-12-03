@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "四人聚餐比较：Cedar六点、餐水72但成分及完整总额待确认；Birch七点、仅餐68另查饮品及费用；Willow六点已知84高于80预算。",
+  "columns" : [
+    "Option",
+    "Listed amount",
+    "Table time",
+    "Outstanding"
+  ],
+  "rows" : [
+    [
+      "Cedar",
+      "£72 \/ food + water",
+      "18:00",
+      "Ingredients + total?"
+    ],
+    [
+      "Birch",
+      "£68 \/ food only",
+      "19:00",
+      "Drinks + charges?"
+    ],
+    [
+      "Willow",
+      "£84 \/ known total",
+      "18:00",
+      "Above £80 budget"
+    ]
+  ],
+  "title" : "FRIDAY \/ FOUR-PERSON DINNER",
+  "type" : "table"
+}
