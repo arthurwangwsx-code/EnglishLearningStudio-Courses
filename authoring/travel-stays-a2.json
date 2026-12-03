@@ -1,0 +1,588 @@
+[
+  {
+    "id": "travel-stays-006",
+    "titleEnglish": "Booking a Visit Around a Fixed Time",
+    "presentation": "paged",
+    "objectives": [
+      "结合固定入场时间安排行程",
+      "区分开门时间与已订时段"
+    ],
+    "context": "阅读虚构小城参观计划，开放时段与票务条件只属于本题，不是真实景点推荐。",
+    "input": {
+      "type": "reading",
+      "title": "A museum slot and a flexible afternoon",
+      "english": "Cleo has booked a museum entry for eleven on Saturday. The building opens at ten, but her ticket is for the eleven o'clock slot, not any time after opening. She plans to arrive at ten forty-five to find the entrance. The visit usually takes about ninety minutes in this practice plan. After lunch, she may walk to the craft market, which closes at four. A friend suggests adding a gallery at twelve, but Cleo explains that this would overlap with the museum visit. She keeps the afternoon flexible instead of buying another timed ticket before checking the full route and available time.",
+      "chinese": "Cleo订周六十一点博物馆入场，馆十点开不代表她能任意时段进。计划十点四十五到入口，练习行程参观约九十分钟。午餐后可去四点关的手工市场。朋友提十二点画廊会与博物馆重叠，她先查全程时间，下午留灵活不急买另一限时票。"
+    },
+    "language": {
+      "explanation": "opens at ten表示设施开门，entry slot at eleven是个人预订入场时段，两者不同。arrive at ten forty-five是到场准备，visit takes about ninety minutes是停留估计。overlap with表示时间重叠，may visit保留可选。规划固定活动后再检查路线与余量，不能把所有开放时段当成已经获得入场许可。",
+      "examples": [
+        [
+          "My ticket is for the eleven o'clock slot.",
+          "我的票是十一点时段。"
+        ],
+        [
+          "A twelve o'clock visit would overlap with it.",
+          "十二点参观会与它重叠。"
+        ],
+        [
+          "I'll keep the afternoon flexible.",
+          "我会让下午安排保持灵活。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "十点开门能否证明Cleo的票十点可以入场？",
+        "choices": [
+          "Yes, any open building ignores ticket times",
+          "No, her booked slot is eleven",
+          "Her ticket is actually for four"
+        ],
+        "answer": 1,
+        "explanation": "材料明确个人票是十一点，不是任意开门后时间。开门时间描述设施，预订时段描述她的许可范围，不能把两种信息合并。"
+      },
+      {
+        "prompt": "十一点开始九十分钟参观，大约何时结束？",
+        "choices": [
+          "Twelve thirty",
+          "Twelve",
+          "Ten forty-five"
+        ],
+        "answer": 0,
+        "explanation": "十一点加九十分钟到十二点半，所以十二点画廊会重叠。十点四十五是准备到场，不是参观结束；这是按本题估计计算而非现实保证。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Cleo给朋友说明周六计划，包含十点四十五到、十一点票、约十二点半结束和午餐后市场可选，解释不订十二点画廊的原因，不把开门时间当入场票时段。",
+      "criteria": [
+        "到场入场分开",
+        "九十分钟计算",
+        "重叠与下午灵活"
+      ],
+      "model": "I'll arrive at ten forty-five for my eleven o'clock museum slot. The ninety-minute visit would finish at about twelve thirty, so a gallery booking at twelve would overlap. After lunch, I may visit the craft market before it closes at four. I'll check the route first and keep that part of the day flexible.",
+      "words": [
+        40,
+        90
+      ]
+    },
+    "speaking": {
+      "prompt": "讲一个固定时段加一个可选活动的计划，说明为何另一时段冲突。",
+      "criteria": [
+        "固定和可选区别",
+        "加总时长正确",
+        "保留路线核实"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：社区课程一点票，提前十二点四十五到，上课七十五分钟；两点另一活动冲突，之后咖啡会可选。写计划，区分开门十二点与你的一点课程。",
+      "criteria": [
+        "十二点开门非上课",
+        "一点至二点十五",
+        "两点冲突后续可选"
+      ],
+      "model": "The centre opens at noon, but my class starts at one. I'll arrive at twelve forty-five to find the room. A seventy-five-minute class would end at two fifteen, so I can't also book the two o'clock activity. I may join a coffee meetup afterwards, once I check the timing.",
+      "words": [
+        40,
+        90
+      ]
+    },
+    "review": "合上材料回答：开门十点和票十一点分别指什么？为什么十二点画廊不合适？核对设施开放与个人时段不同、九十分钟参观到十二点半。明天用社区课数据计算结束时间，再标固定、可选和冲突三类；不要为填满一天而忽略路程与休息，也不要把预计停留写成精确保证。"
+  },
+  {
+    "id": "travel-stays-007",
+    "titleEnglish": "Checking In for a Practice Flight",
+    "presentation": "dialogue",
+    "objectives": [
+      "核对模拟航班目的地与托运行李数量",
+      "向服务方询问具体要求而非套用旧规则"
+    ],
+    "context": "完全虚构航空柜台交流，不提供真实证件、签证、行李额度或安检规定。具体旅行要求应查实际承运方当前信息。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Noa",
+        "b": "Agent"
+      },
+      "turns": [
+        [
+          "a",
+          "Hello, I'm checking in for the practice flight to Elm City. I have my booking details here.",
+          "你好，办理去Elm City的模拟航班手续，预订信息在这里。"
+        ],
+        [
+          "b",
+          "Let me check the destination and date. Are you asking to check a bag for this booking?",
+          "我核对目的地日期。这次要办理托运吗？"
+        ],
+        [
+          "a",
+          "I have one suitcase. Could you confirm what my booking includes before I leave it with you?",
+          "一个箱子。交给你前能确认本预订包含什么吗？"
+        ],
+        [
+          "b",
+          "Yes. The included allowance and any charges need to be checked against this booking, not assumed from another journey.",
+          "可以，额度费用需核本预订，不沿用别次旅行。"
+        ],
+        [
+          "a",
+          "Thank you. Please also explain which documents you need to see and where I can check current gate information.",
+          "谢谢，也请说明要看哪些文件，以及哪里查当前登机口。"
+        ],
+        [
+          "b",
+          "I'll explain the requirements for this simulated service. After check-in, confirm the boarding information on the current display rather than treat an earlier gate as permanent.",
+          "会说明这次模拟服务要求。手续后再查显示屏登机信息，不把旧登机口当永久不变。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "check in for a flight办理航班手续，check a bag办理托运，动作相关但不相同。allowance指本预订包含的额度，charges是费用，两者都应结合具体服务核实。before I leave it with you强调交付前问清。current gate information是当前登机口信息，不是永远固定的号码；本课没有列真实限重或证件规则，不能自行补充。",
+      "examples": [
+        [
+          "I'd like to check in for my flight.",
+          "我想办理航班手续。"
+        ],
+        [
+          "Could you confirm what my booking includes?",
+          "能确认预订包含什么吗？"
+        ],
+        [
+          "Where can I check the current gate information?",
+          "哪里查当前登机口信息？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Noa明确提出几个托运行李？",
+        "choices": [
+          "One suitcase",
+          "Two bags automatically included",
+          "No bag of any kind"
+        ],
+        "answer": 0,
+        "explanation": "Noa说一个箱子，但并未得知是否包含或收费。行李数量是自己的请求，额度则需核实，不能把one suitcase改成所有票自动含两件。"
+      },
+      {
+        "prompt": "能从上次旅程直接推定本次额度吗？",
+        "choices": [
+          "Yes, every booking is identical",
+          "No, it needs checking against this booking",
+          "Only if an old gate number is remembered"
+        ],
+        "answer": 1,
+        "explanation": "对话明确按这次预订查询，不套用别次。额度、费用与登机口是不同信息，记得旧号码不能证明本次行李条件。"
+      }
+    ],
+    "guided": {
+      "prompt": "用Noa身份写柜台请求，说明去Elm City模拟航班、一箱拟托运，询问本预订额度费用、所需文件及当前登机信息；不加入真实限重或通行要求。",
+      "criteria": [
+        "目的地拟一箱",
+        "额度费用待核",
+        "文件和当前信息询问"
+      ],
+      "model": "I'd like to check in for the practice flight to Elm City. I have one suitcase that I'd like to check. Could you confirm this booking's included allowance and any charges first? Please explain which documents you need to see and where I should check the current boarding and gate information.",
+      "words": [
+        40,
+        90
+      ]
+    },
+    "speaking": {
+      "prompt": "演练模拟值机，只提出自己的请求与核实问题，不给同伴现实规则答案。",
+      "criteria": [
+        "check in与check bag区别",
+        "不套旧额度",
+        "当前信息主动查"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你向虚构展馆托存一件展品，报名是否含存放未知，需问尺寸条件、费用和取件处当前信息。写咨询，不借用航空限重或证件规则。",
+      "criteria": [
+        "一件展品",
+        "报名包含与尺寸费用待核",
+        "当前取件信息"
+      ],
+      "model": "I'd like to store one display item during the event. Could you check whether storage is included in my registration and explain any size conditions or additional charge? Please tell me what information you need from me and where I can check the current collection point before leaving the item.",
+      "words": [
+        40,
+        90
+      ]
+    },
+    "review": "回忆：一个箱子是已确认免费额度吗？旧登机口是否永久有效？核对只是拟托运数量、登机信息需当前核实。用check in与check a bag各说一句，再提出包含范围问题。明天换展品托存练习，把本题未给的规则留作询问；真实航空或通行要求须另查实际当前来源，不使用模拟课堂数字或旧旅行经验替代。"
+  },
+  {
+    "id": "travel-stays-008",
+    "titleEnglish": "When Flight Details Change",
+    "presentation": "dialogue",
+    "objectives": [
+      "说明预订原信息与变更后的疑问",
+      "核对连接行程影响而不擅自另购"
+    ],
+    "context": "虚构航空预订讨论。航班、时刻与处理流程均为练习，不提供真实改签权利或承运方规则。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Drew",
+        "b": "Agent"
+      },
+      "turns": [
+        [
+          "a",
+          "My booking message shows the first flight now leaves at three instead of two. Could you check what that means for my connection?",
+          "预订消息首段由两点改三点，能查对转机有什么影响吗？"
+        ],
+        [
+          "b",
+          "I can review the whole booking. What does the message say about the second flight?",
+          "我看完整预订。消息对第二段怎么写？"
+        ],
+        [
+          "a",
+          "It still shows five thirty, but I don't have an updated arrival time for the first flight. I don't want to assume the connection still works.",
+          "仍写五点半，但首段新到达时间未知，不想假定仍接得上。"
+        ],
+        [
+          "b",
+          "That's important to check. A later departure alone doesn't tell us the full connection time. I'll review the revised arrival and the applicable options for this booking.",
+          "应核实。首段晚走本身不能给完整转机时间。我查新到达及本预订可选处理。"
+        ],
+        [
+          "a",
+          "Please explain any proposed change and complete cost before I agree. I'd rather not buy a separate flight before the whole itinerary is reviewed.",
+          "同意前请说明拟改与完整费用，未查整程前不想另买。"
+        ],
+        [
+          "b",
+          "Understood. I'll distinguish confirmed details from proposals when I reply.",
+          "明白，回复会区分确认信息与提议。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "instead of说明替代原时间，connection是连接下一段行程。departure改变不直接告诉arrival，still shows只说明记录当前显示，不证明整程可行。whole itinerary强调完整行程，proposed change需顾客接受后才成立。before I agree保留决定权，complete cost需解释范围，不默认免费或另购一定必要。",
+      "examples": [
+        [
+          "What does the change mean for my connection?",
+          "变化对转机有什么影响？"
+        ],
+        [
+          "I don't yet have the revised arrival time.",
+          "我还没有新的到达时间。"
+        ],
+        [
+          "Please review the whole itinerary before proposing a change.",
+          "提出更改前请看完整行程。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "为何现在不能算连接时间？",
+        "choices": [
+          "The revised first-flight arrival is unknown",
+          "The second flight has disappeared from every record",
+          "Three always means five thirty"
+        ],
+        "answer": 0,
+        "explanation": "已知首段出发改三点、第二段仍显示五点半，但缺首段新到达，不能计算两段间隔。出发时间不是到达时间，也没有说第二段已取消。"
+      },
+      {
+        "prompt": "Drew希望代理如何回复？",
+        "choices": [
+          "Treat every proposal as accepted",
+          "Explain confirmed details, proposals and complete cost separately",
+          "Tell Drew to invent a new arrival time"
+        ],
+        "answer": 1,
+        "explanation": "Drew请求整程核实和同意前解释，代理也答应区分状态。提议不是已接受变更，未知时刻不能编造为后续决定基础。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Drew写咨询，包含首段两点改三点、第二段仍五点半、首段新到达未知，请查整程连接与选项费用，等你同意再改，不自行宣称权利或处理已完成。",
+      "criteria": [
+        "原新和未知信息",
+        "整程连接核实",
+        "费用与接受在执行前"
+      ],
+      "model": "The first flight in my booking now shows a three o'clock departure instead of two, while the connection still shows five thirty. I don't have the revised arrival time, so please review the whole itinerary and whether the connection remains workable. Explain any available options and complete cost, distinguishing confirmed details from proposals, before making a change for me.",
+      "words": [
+        45,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "说明一次合成行程变更，明确已知改动、未知字段及完整行程问题。",
+      "criteria": [
+        "离开与抵达不混淆",
+        "未查前不买新段",
+        "提议需接受"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：展品首段货运两点改三点发，后段仍五点半接，但新到仓时间未给。写给协调人请核全程与费用，先解释再同意，不套用航班政策。",
+      "criteria": [
+        "发车与到仓区别",
+        "后段连接未知",
+        "整程选项费用先核"
+      ],
+      "model": "The first delivery leg now departs at three instead of two, but the onward collection still shows five thirty. We don't have a revised warehouse arrival, so please check the entire transfer plan. Could you explain whether the connection works and any proposed alternatives with their full costs? Please wait for our agreement before changing the arrangement.",
+      "words": [
+        45,
+        95
+      ]
+    },
+    "review": "不看对话回答：三点发车能直接算出五点半前有多少转机时间吗？still shows是否证明连接可行？核对缺新到达、显示不等于可行验证。列出出发、到达、下一段三项，再标未知。明天换货运连接情境，询问完整行程与费用状态；不能用一个时间变化自动推断所有后续安排已调整或已获接受。"
+  },
+  {
+    "id": "travel-stays-009",
+    "titleEnglish": "A Suitcase That Has Not Appeared",
+    "presentation": "paged",
+    "objectives": [
+      "准确说明行李未出现及识别信息",
+      "区分提交记录与确认找到"
+    ],
+    "context": "虚构抵达场景，仅使用合成行李与航班信息。不提供真实索赔期限、赔偿额度或航空政策。",
+    "input": {
+      "type": "reading",
+      "title": "Report what you know",
+      "english": "After arriving on practice flight L204, Rosa waits at the stated baggage area, but her suitcase does not appear. She checks the current area information and asks the baggage-service desk where to report the issue. Her suitcase is medium-sized and grey, with a green fabric strap around it. She has the baggage reference from this simulated journey. She explains that she has not received the case, rather than claiming she knows where it was sent. The staff member records the details and explains the next contact step. Rosa asks for a written report reference and confirmation of how updates will be provided. Creating the report does not mean the suitcase has already been located or that any particular response has been approved.",
+      "chinese": "模拟L204到达后，Rosa在所示行李区等但箱未出现。她查当前区域信息并问行李服务处如何登记。箱中号灰色、绿色布带，持合成行李编号；她只说未收到，不猜被送去哪。工作人员记录并说明跟进，她要书面记录号及更新方式。登记不等于已定位或已批准某种处理。"
+    },
+    "language": {
+      "explanation": "has not appeared或haven't received描述到目前没出现，was sent to…则是具体去向，需要证据。baggage reference是关联行李的记录标识，report reference是本次报失登记，两个编号用途不同。medium-sized、grey、with a green strap组成识别描述。ask how updates will be provided确认跟进，不等于已找到或已补偿。",
+      "examples": [
+        [
+          "My suitcase has not appeared in the stated area.",
+          "我的箱子未在所示区域出现。"
+        ],
+        [
+          "It's grey with a green fabric strap.",
+          "它是灰色，绑绿色布带。"
+        ],
+        [
+          "Could I have the written report reference?",
+          "可以给书面报失记录号吗？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Rosa目前确定的事实是什么？",
+        "choices": [
+          "She knows the exact city where the bag was sent",
+          "She has not received her suitcase",
+          "A replacement case is already approved"
+        ],
+        "answer": 1,
+        "explanation": "她只确定未收到并可描述箱子，不知道具体去向。记录建立也没有批准替换，因此应避免把猜测地点或结果加入事实说明。"
+      },
+      {
+        "prompt": "两个编号为何要分清？",
+        "choices": [
+          "One relates to the bag journey and one to the new report",
+          "They are necessarily identical for every service",
+          "Neither can help with a query"
+        ],
+        "answer": 0,
+        "explanation": "材料区分旅程行李编号与新报失登记号，分别关联原行李和当前查询。不能假定所有服务编号相同，也不能因有编号就认为物品已找回。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Rosa写行李服务询问，含模拟L204、已核当前区域但未到、中灰箱绿带、持行李编号，请登记并给书面记录与更新方式。不猜去向、时限或赔偿结果。",
+      "criteria": [
+        "旅程与识别具体",
+        "未收到不猜原因",
+        "报告编号与更新方式"
+      ],
+      "model": "I arrived on practice flight L204 and checked the current baggage-area information, but my suitcase has not appeared. It is medium-sized and grey with a green fabric strap. I have the journey's baggage reference. Could you record the issue, give me a written report reference and explain how I will receive updates? I don't know where the case is yet.",
+      "words": [
+        45,
+        100
+      ]
+    },
+    "speaking": {
+      "prompt": "用合成资料作一轮行李说明，再询问记录号和更新方式，不透露真实私人物品清单。",
+      "criteria": [
+        "两项外观特征",
+        "编号用途区分",
+        "未定位状态保留"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：合成展品运输D712到场，但棕色材料箱白标签未出现，有原运输号。向现场服务处说明，要求登记号及更新方式，不猜错送到别的城市。",
+      "criteria": [
+        "D712棕箱白标签",
+        "原运输与新报告不同",
+        "未收到不猜地点"
+      ],
+      "model": "Delivery D712 has reached the venue, but the brown materials box with a white label has not appeared in the stated collection area. I have the original shipment reference. Could you record the missing-box query, provide a new report reference and explain how updates will reach us? We haven't confirmed the box's current location.",
+      "words": [
+        45,
+        100
+      ]
+    },
+    "review": "回忆：未收到箱子能证明它被送去某城市吗？建立报告是否代表已定位？核对都是未知。写出journey reference与report reference各自用途，再说两项外观。明天换材料箱登记，检查你是否保留原运输信息与新查询状态；真实航空或赔偿规则不在本课，不能用模拟故事填成现实流程保证。"
+  },
+  {
+    "id": "travel-stays-010",
+    "titleEnglish": "Arriving With One Clear Route",
+    "presentation": "illustrated",
+    "objectives": [
+      "结合路线图、住宿信息和会面安排抵达",
+      "核实最后一段与未确认入住细节"
+    ],
+    "context": "你抵达虚构Riverton。地图是原创非比例示意，旅馆与服务时间只为语言任务，不作真实导航建议。",
+    "input": {
+      "type": "reading",
+      "title": "From the station to the guesthouse",
+      "english": "You arrive at Riverton Station at three. Your practice note says to use the east exit, walk east for five minutes to the visitor desk, then turn left and walk north for four minutes to Pine Guesthouse. The visitor desk is open until four in this story. Your room booking begins today, but the note does not confirm whether the room is ready at three. You plan to ask the desk to check the route information and message the guesthouse about arrival. A friend offers to meet you at the café south-west of the guesthouse, but you agree to confirm a meeting time after checking in rather than promise an exact arrival from walking estimates alone.",
+      "chinese": "三点到Riverton站，从东出口东走五分钟到游客咨询，再左转北走四分钟到Pine旅馆。咨询处本题四点关。预订今天开始，但没确认三点房间就绪。你先核路线并给旅馆发到达消息，朋友可在旅馆西南咖啡店见，入住后再定时间，不凭估步行就保证具体抵达。"
+    },
+    "diagram": {
+      "type": "map",
+      "title": "RIVERTON / FICTIONAL ARRIVAL",
+      "columns": [
+        "Place",
+        "Position",
+        "Role"
+      ],
+      "rows": [
+        [
+          "Station",
+          "South-west",
+          "East exit / start"
+        ],
+        [
+          "Visitor desk",
+          "South-east",
+          "Check route"
+        ],
+        [
+          "Guesthouse",
+          "North-east",
+          "Stay / ask readiness"
+        ],
+        [
+          "Café",
+          "South-west of guesthouse",
+          "Meet later if agreed"
+        ]
+      ],
+      "locations": [
+        {
+          "id": "station",
+          "name": "Station",
+          "x": 0.18,
+          "y": 0.78
+        },
+        {
+          "id": "desk",
+          "name": "Visitor desk",
+          "x": 0.72,
+          "y": 0.78
+        },
+        {
+          "id": "stay",
+          "name": "Guesthouse",
+          "x": 0.72,
+          "y": 0.2
+        },
+        {
+          "id": "cafe",
+          "name": "Café",
+          "x": 0.18,
+          "y": 0.4
+        }
+      ],
+      "paths": [
+        {
+          "from": "station",
+          "to": "desk",
+          "label": "5 min / east"
+        },
+        {
+          "from": "desk",
+          "to": "stay",
+          "label": "4 min / north"
+        }
+      ],
+      "alt": "虚构抵达图：车站左下，东走五分钟到右下咨询处，左转北走四分钟到右上旅馆；咖啡店位于旅馆西南方区域，会面时间待入住后商定，地图非比例。"
+    },
+    "language": {
+      "explanation": "arrival note描述到达路线，booking begins today只说明日期，不保证房间任何时刻都ready。turn left后方向取决于当前行进方向，本题先向东再左转朝北。after checking in说明会面确认的前置事件。walking estimates是行走估计，不含咨询或办理时间，不能把九分钟加三点直接宣布朋友会面已定。",
+      "examples": [
+        [
+          "Use the east exit and walk east to the visitor desk.",
+          "用东出口向东走到咨询处。"
+        ],
+        [
+          "Is the room ready for my arrival?",
+          "我到时房间准备好了吗？"
+        ],
+        [
+          "I'll confirm a meeting time after checking in.",
+          "入住后我再确认会面时间。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "从咨询处应往哪边去旅馆？",
+        "choices": [
+          "North after turning left",
+          "West back to the station",
+          "South to the café first"
+        ],
+        "answer": 0,
+        "explanation": "路线先东到咨询处，再左转向北到旅馆。咖啡店是之后可能会面的地方，不在这段规定路径上；不能把图上所有地点都当必经点。"
+      },
+      {
+        "prompt": "为什么不能直接约朋友三点九分见？",
+        "choices": [
+          "Walking estimates exclude checking and check-in time",
+          "The guesthouse booking is certainly cancelled",
+          "The visitor desk is always closed"
+        ],
+        "answer": 0,
+        "explanation": "五加四只是估计步行，尚需咨询和办理，房间就绪也未知。材料未说取消，咨询处本题到四点，所以精确会面不能只靠行走加法确定。"
+      }
+    ],
+    "guided": {
+      "prompt": "给朋友写抵达安排，说明三点站到、东出口经咨询处转北去旅馆、房间需问，入住后确认咖啡店见面。避免把估计九分钟当包含全部手续的保证。",
+      "criteria": [
+        "地图路线正确",
+        "房间就绪待问",
+        "会面在入住后确认"
+      ],
+      "model": "I arrive at the station at three. I'll use the east exit, walk to the visitor desk and then turn left towards the guesthouse. The walking estimate is about nine minutes, but I need to check the route and ask whether the room is ready. I'll confirm our café meeting time after checking in rather than promise an exact time now.",
+      "words": [
+        45,
+        100
+      ]
+    },
+    "speaking": {
+      "prompt": "沿图口述抵达顺序，指出一项路线事实、一项未知住宿信息与一项之后再定的安排。",
+      "criteria": [
+        "左右按行进方向",
+        "估计不包含手续",
+        "不把后续会面提前确认"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你两点到展览站，南走三分钟到接待台再右转西走六分钟到工作室，桌位今天起但未确认已备好。与同事入住场地后再定茶歇。写路线和确认安排。",
+      "criteria": [
+        "南后右转西",
+        "九分钟仅步行",
+        "桌位准备和茶歇待确认"
+      ],
+      "model": "I arrive at Exhibition Station at two, then walk south for three minutes to reception and turn right to walk west for six minutes to the studio. Nine minutes is only the walking estimate. I still need to check whether my workspace is ready. I'll confirm our tea-break meeting after completing the arrival process.",
+      "words": [
+        45,
+        100
+      ]
+    },
+    "review": "遮住图回答：向东走后左转朝哪？今天开始的预订是否证明三点房间就绪？核对朝北、准备状态仍需问。把九分钟步行和办理等候分开，再写会面确认条件。明天用工作室新路线练习，先确定行进方向再判断左右；真实抵达仍查现场路线，不把练习估计变成对朋友的精确保证。"
+  }
+]

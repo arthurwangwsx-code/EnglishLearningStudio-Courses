@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/travel-stays-015.png",
+  "byteCount" : 102502,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 965,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/travel-stays-015-prompt.txt",
+  "sha256" : "6d8463819e8870419c61b8b9f9d4865413cfd7e38928a0710d10670b6654863e",
+  "sourceData" : "travel-stays-b1.json",
+  "width" : 900
+}

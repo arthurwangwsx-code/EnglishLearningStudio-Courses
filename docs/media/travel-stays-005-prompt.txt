@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "合成预订对照：两成人、七月八至十两晚一致，但预订双床两张，前台初说一张双人床；早餐未说明包含需问。",
+  "columns" : [
+    "Field",
+    "Booking card",
+    "First desk message"
+  ],
+  "rows" : [
+    [
+      "Guests",
+      "2 adults",
+      "2 adults"
+    ],
+    [
+      "Room",
+      "Twin \/ 2 beds",
+      "Double \/ 1 bed"
+    ],
+    [
+      "Dates",
+      "8–10 July \/ 2 nights",
+      "8–10 July"
+    ],
+    [
+      "Breakfast",
+      "Not stated as included",
+      "Ask before adding"
+    ]
+  ],
+  "title" : "PRACTICE BOOKING \/ ROBIN CHEN",
+  "type" : "table"
+}

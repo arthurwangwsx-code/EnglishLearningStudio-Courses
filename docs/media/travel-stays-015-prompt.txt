@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "延误联系表：承运方到达估20:30需当前预订信息；旅馆通常21点前台结束需问晚到；Jo原19点晚餐需另谈；全组只在安排确认后统一收信息。",
+  "columns" : [
+    "Contact",
+    "Known conflict",
+    "Question \/ message"
+  ],
+  "rows" : [
+    [
+      "Carrier",
+      "Arrival now 20:30 estimate",
+      "Current booking update?"
+    ],
+    [
+      "Guesthouse",
+      "Staff usually until 21:00",
+      "Can late arrival be agreed?"
+    ],
+    [
+      "Jo",
+      "Dinner was 19:00",
+      "Discuss another time"
+    ],
+    [
+      "Group",
+      "Final route not confirmed",
+      "Share agreed details later"
+    ]
+  ],
+  "title" : "DELAY \/ THREE CONTACTS",
+  "type" : "table"
+}

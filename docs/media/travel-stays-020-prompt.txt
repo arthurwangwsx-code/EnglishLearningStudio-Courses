@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "取消导览重规划表：住宿与14:30火车不变，14:10到站目标；退款复核非现款；工作坊48于11:30九十分钟但交通名额未知；画廊30加公交8于10:30一小时需核预订公交；替代预算单独60。",
+  "columns" : [
+    "Item",
+    "Known plan",
+    "Check \/ preserve"
+  ],
+  "rows" : [
+    [
+      "Guesthouse + train",
+      "Unchanged \/ train 14:30",
+      "Aim at station 14:10"
+    ],
+    [
+      "Walk response",
+      "Refund under review",
+      "Not available funds"
+    ],
+    [
+      "Workshop",
+      "£48 \/ 11:30 \/ 90 min",
+      "Transport + places?"
+    ],
+    [
+      "Gallery + local bus",
+      "£30 + £8 \/ 10:30 \/ 1h",
+      "Booking + current bus"
+    ],
+    [
+      "Replacement budget",
+      "£60 separate",
+      "Don't add pending refund"
+    ]
+  ],
+  "title" : "CANCELLED WALK \/ KEEP THE REST",
+  "type" : "table"
+}
