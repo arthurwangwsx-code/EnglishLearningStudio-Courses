@@ -1,0 +1,512 @@
+[
+  {
+    "id": "writing-expression-001",
+    "titleEnglish": "Write a Short Personal Profile",
+    "presentation": "illustrated",
+    "objectives": [
+      "按目的选择简短个人资料",
+      "用完整句连接姓名角色和兴趣"
+    ],
+    "context": "虚构成人读书会公开简介。练习可全部用虚构资料，不需要填写真实电话、住址或账号。",
+    "input": {
+      "type": "reading",
+      "title": "A Profile for a New Club",
+      "english": "My name is Leila. I am a shop assistant, and I live near the town library. I enjoy short stories and quiet walks. I am new to this book club. On Sundays, I read with my friend Tom. He likes stories too. I want to meet other readers and talk about one book each month. This public profile does not include my home address or phone number.",
+      "chinese": "Leila是店员，住镇图书馆附近，喜欢短篇与安静散步，新入读书会，周日与Tom阅读，想结识读者每月谈一本。公开简介不含住址电话。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "PUBLIC CLUB PROFILE / FICTIONAL DETAILS",
+      "columns": [
+        "Purpose",
+        "Useful detail",
+        "Leave out"
+      ],
+      "rows": [
+        [
+          "Introduce",
+          "Name / role",
+          "Private phone"
+        ],
+        [
+          "Connect",
+          "Reading interest",
+          "Home address"
+        ],
+        [
+          "Set goal",
+          "Monthly book talk",
+          "Account details"
+        ]
+      ],
+      "alt": "公开读书会简介可写虚构姓名角色、阅读兴趣、每月谈书目标；不用私人电话住址或账号。"
+    },
+    "language": {
+      "explanation": "短简介先按读者需要选事实，再用My name is/I am/I enjoy/I want to组成完整句。职业单数常a/an，兴趣可enjoy加名词或-ing。and连接相关信息，但不要把所有字段无标点串成一句。public profile只需有助互动的适当资料，具体电话住址非完成语言任务必要条件，可用虚构人物安全练习。",
+      "examples": [
+        [
+          "I am a shop assistant.",
+          "我是一名店员。"
+        ],
+        [
+          "I enjoy short stories.",
+          "我喜欢短篇故事。"
+        ],
+        [
+          "I want to meet other readers.",
+          "我想认识其他读者。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句是完整自然的职业介绍？",
+        "choices": [
+          "I shop assistant.",
+          "I am a shop assistant.",
+          "I am shop assistants one."
+        ],
+        "answer": 1,
+        "explanation": "I am提供主谓连接，a shop assistant为单数职业。缺be会成为不完整介绍，职业单复数与冠词也要配合，不是把资料字段直接并排。"
+      },
+      {
+        "prompt": "哪项最适合本公开读书会简介？",
+        "choices": [
+          "A private account password",
+          "An exact home address required by no one",
+          "A reading interest and a club goal"
+        ],
+        "answer": 2,
+        "explanation": "兴趣与目标帮助同伴认识参与目的，真实住址密码不是本任务必需。写作需按读者场景选内容，不为显得完整而加入无关敏感字段。"
+      }
+    ],
+    "guided": {
+      "prompt": "用虚构Leila资料写公开简介，含角色、阅读兴趣和每月谈书目标，至少四完整句。无需电话或住址，先让读者了解你为何加入，再检查be与冠词。",
+      "criteria": [
+        "目的相关资料",
+        "句子完整",
+        "不需敏感信息"
+      ],
+      "model": "My name is Leila. I am a shop assistant and I enjoy short stories. I am new to the club. I want to meet other readers and discuss one book each month. I often read with a friend on Sundays.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "按姓名角色、兴趣、目标三个提示录公开介绍，可用虚构身份，回听是否漏am。",
+      "criteria": [
+        "信息适量",
+        "句子完整",
+        "目标可理解"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：为社区园艺组写虚构简介，你是司机、喜欢花、周末种植物、想学照顾小花园。用不同人物与目标，不沿用读书会短篇或私密联系方式。",
+      "criteria": [
+        "园艺新目的",
+        "a driver等结构",
+        "至少四完整句"
+      ],
+      "model": "My name is Daniel. I am a driver and I enjoy flowers. I grow plants at weekends. I am new to the gardening group, and I want to learn how to care for a small garden. I hope to meet other beginners.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "关图回答：职业介绍能否少am？公开简介必须写真实电话吗？核对不能与不必。明天换一个虚构小组，先列读者需要的三信息，再写四句并核主语谓语。也问兴趣与目标是否重复；一条说喜欢什么，一条说来做什么。简介完成靠清楚相关的语言，不靠堆字段或透露更多私人信息。"
+  },
+  {
+    "id": "writing-expression-002",
+    "titleEnglish": "Describe a Simple Daily Routine",
+    "presentation": "paged",
+    "objectives": [
+      "用时间顺序组织日常描述",
+      "保持主语和一般现在时一致"
+    ],
+    "context": "读一个成人工作日短段，先找主要活动和时间，再写自己的虚构作息。",
+    "input": {
+      "type": "reading",
+      "title": "My Morning before Work",
+      "english": "I get up at seven on weekdays. First, I make tea and have a small breakfast. Then I walk to the bus stop near my home. The bus leaves at eight, and I usually arrive at work at eight thirty. I check my plan before the first meeting. My morning is simple, but it helps me start the day calmly. On Saturdays, I follow a different routine.",
+      "chinese": "工作日七点起，先茶早餐，再走公交站，八点车、八点半到工，首会前查计划。晨间简单但平稳，周六不同。"
+    },
+    "language": {
+      "explanation": "日常段落可按时间或活动顺序选三四件事，不需记录每分钟。first/then/before帮助衔接，on weekdays说明重复范围，一般现在时与I保持原形。at eight是时间点，before meeting给先后。结尾可加感受或习惯作用，但不能突然换过去时讲另一日却无提示。检查时先看整段顺序，再核单句词形。",
+      "examples": [
+        [
+          "First, I make tea.",
+          "首先我泡茶。"
+        ],
+        [
+          "Then I walk to the bus stop.",
+          "然后走到车站。"
+        ],
+        [
+          "I check my plan before the meeting.",
+          "会前查计划。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪个顺序与短文一致？",
+        "choices": [
+          "Tea and breakfast, bus stop, work plan",
+          "Work plan, get up, breakfast on the bus stated as fact",
+          "Arrive at work before the bus leaves"
+        ],
+        "answer": 0,
+        "explanation": "正文先早餐再站点乘车再到工查计划。顺序词和时间相互印证，不能为方便重排而加入车上吃饭等未给细节或制造到达早于出发。"
+      },
+      {
+        "prompt": "哪句保持I的日常习惯形式？",
+        "choices": [
+          "I usually arrives at work.",
+          "I usually arrive at work.",
+          "I usual arriving work."
+        ],
+        "answer": 1,
+        "explanation": "I配arrive原形，usually放实义动词前自然。arrives用于第三人称单数，arriving单独缺完整谓语；描述日常需保持句子结构与主语一致。"
+      }
+    ],
+    "guided": {
+      "prompt": "写一个工作日早晨段落，含起床、早餐、通勤、开始工作四步和一个结尾感受。使用first或then，全部可虚构，不要把不同日期混成同一流程。",
+      "criteria": [
+        "时间顺序连贯",
+        "I动词形式正确",
+        "结尾与日常相关"
+      ],
+      "model": "I get up at seven on weekdays. First, I make tea and eat breakfast. Then I walk to the bus stop. I arrive at work at eight thirty and check my plan before the first meeting. This simple routine helps me feel ready.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "按四张想象时间卡录自己的虚构晨间，不逐分钟堆信息，回听顺序是否可追踪。",
+      "criteria": [
+        "有范围与顺序",
+        "动作完整",
+        "日常时态一致"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：写退休成人周日上午，八点起、先浇花、再走市场、午前回家读书，结尾说感受。不要保留通勤办公室，保持一段完整作息而非时间清单。",
+      "criteria": [
+        "周日新活动",
+        "顺序清楚",
+        "结尾自然"
+      ],
+      "model": "On Sunday mornings, I get up at eight. First, I water the flowers. Then I walk to the market and buy a little food. I come home before lunch and read my book. I enjoy this quiet start to the day.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "不看段落回答：first与then帮助什么？I后是否用arrives？核对顺序与不用。明天换晚间或周末，先排四动作再写一段，避免只替换原文时间。也问结尾是否与前文有关；可以说感受或作用，别突然插新故事。修订先看流程能否理解，再核时态主语，让短段像自然描述而不是零散词表。"
+  },
+  {
+    "id": "writing-expression-003",
+    "titleEnglish": "Connect Ideas with And and But",
+    "presentation": "paged",
+    "objectives": [
+      "用and补充相关信息",
+      "用but表达真实对比而非任意连接"
+    ],
+    "context": "阅读成人摄影小组两句短消息的修改。连接词应表示想法关系，不只让句子看起来更长。",
+    "input": {
+      "type": "reading",
+      "title": "Two Plans for a Photo Walk",
+      "english": "I have a camera. I have a small notebook. These ideas go together: I have a camera and a small notebook. I like taking photos outside. I don't like standing in heavy rain. These ideas contrast: I like taking photos outside, but I don't like standing in heavy rain. On Saturday, I can join the morning walk, but I am busy in the afternoon. The group now knows what I can bring and when I can come.",
+      "chinese": "有相机有小本是补充，用and。喜欢户外拍但不喜欢大雨中站是对比，用but。周六上午能来但下午忙，让组知道装备和时间。"
+    },
+    "language": {
+      "explanation": "and添加同方向或相关事实，but引入对比或限制。可连接名词camera and notebook，也可连完整小句I can come,but I am busy later。不要见两个短句就任意加but，应先问是否有反差。多句可以保留句号，不必一口气全用and串成长句；写作目标是关系明确而非连接词数量多。",
+      "examples": [
+        [
+          "I have a camera and a notebook.",
+          "我有相机和本子。"
+        ],
+        [
+          "I like walks, but I don't like heavy rain.",
+          "我爱散步但不爱大雨。"
+        ],
+        [
+          "I can come in the morning, but I'm busy later.",
+          "上午能来，但之后忙。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "相机与本子是补充，选哪个？",
+        "choices": [
+          "I have a camera but a notebook with no contrast",
+          "I have a camera and a notebook",
+          "I camera and have no verb in either part"
+        ],
+        "answer": 1,
+        "explanation": "两件可带物品是并列补充，用and自然。but需真实对比关系，不能只为换词制造转折；句子也要保完整谓语，连接词不能替代动词。"
+      },
+      {
+        "prompt": "哪句表达可参加时间的限制？",
+        "choices": [
+          "I can come in the morning, but I'm busy in the afternoon.",
+          "I can come and every word must oppose the last.",
+          "I can come but and busy no subject."
+        ],
+        "answer": 0,
+        "explanation": "上午能来与下午忙形成明确对比，but引出可用时间限制。其余不是自然完整句，选择依据应是关系加结构，而非觉得but更高级。"
+      }
+    ],
+    "guided": {
+      "prompt": "给摄影组写一段消息，说明两件装备、户外喜好与雨天限制、周六上午可下午忙。至少一次and一次but，可分三句，不把全部想法串成无标点长句。",
+      "criteria": [
+        "补充对比正确",
+        "句子完整",
+        "读者知道可参加范围"
+      ],
+      "model": "I have a camera and a small notebook for the photo walk. I enjoy taking pictures outside, but I don't like heavy rain. I can join the group on Saturday morning, but I am busy in the afternoon. Please tell me where we meet.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "录两组句，一组并列装备，一组可来与不可来时间；回听and/but是否表达真实关系。",
+      "criteria": [
+        "连接逻辑自然",
+        "信息不矛盾",
+        "句界清楚"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：给做饭小组消息，你带碗和勺，喜欢做汤但不喜欢太辣，周日午后可早晨忙。写自然段落，不沿用相机或雨天，不强行每句用连接词。",
+      "criteria": [
+        "做饭新内容",
+        "and加物品",
+        "but表限制"
+      ],
+      "model": "I can bring bowls and spoons to the cooking group. I enjoy making soup, but I don't like very hot food. I am free on Sunday afternoon, but I work in the morning. Please tell me what time the activity starts.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "关文回答：and在本例加信息还是造反差？but能否随便放任意两句之间？核对补充与不能。明天先写四短句，给每对标补充或对比，再决定连不连接。也问句子太长能否保留句号；可以，清晰比词数多更重要。最后让同伴说出你的可用时间与限制，核连接是否真正帮助理解。"
+  },
+  {
+    "id": "writing-expression-004",
+    "titleEnglish": "Write an Invitation and a Clear Reply",
+    "presentation": "dialogue",
+    "objectives": [
+      "邀请中提供活动时间地点",
+      "回应明确接受或婉拒并处理缺项"
+    ],
+    "context": "阅读两个成人为周末散步互发的虚构短消息，注意邀请和回复各承担什么信息。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Mina",
+        "b": "Cal"
+      },
+      "turns": [
+        [
+          "a",
+          "Would you like to join our short walk on Sunday? We meet at ten beside the library entrance.",
+          "周日短散步吗？十点图书馆入口旁见。"
+        ],
+        [
+          "b",
+          "Thanks for asking. I'd like to come. How long is the walk?",
+          "谢谢，想来，多久？"
+        ],
+        [
+          "a",
+          "About one hour. We finish near the river cafe, but we don't need to buy anything there.",
+          "约一小时，河边咖啡馆附近结束，无需消费。"
+        ],
+        [
+          "b",
+          "That works for me. I'll be at the library entrance at ten.",
+          "合适，十点入口到。"
+        ],
+        [
+          "a",
+          "Great. Bring a light bag and some water if you want.",
+          "好，可带轻包水。"
+        ],
+        [
+          "b",
+          "Thank you. See you on Sunday morning.",
+          "谢谢，周日上午见。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "邀请用Would you like to…?后动词原形，含what/when/where使对方能决定。接受可Thanks,I'd like to并读回关键时间地点；不确定时先问缺项，别只回maybe让人不知人数。婉拒可Thank you,but I can't…加简短原因，不必暴露私事。回应应与当前确定程度一致，例中问时长后才明确确认。",
+      "examples": [
+        [
+          "Would you like to join our walk?",
+          "想加入散步吗？"
+        ],
+        [
+          "I'd like to come. How long is it?",
+          "想来，多久？"
+        ],
+        [
+          "Thanks, but I can't come on Sunday.",
+          "谢谢，但周日不能来。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "邀请已给哪三项核心信息？",
+        "choices": [
+          "Only the weather and price",
+          "Activity, Sunday at ten, library entrance",
+          "Everyone's private address"
+        ],
+        "answer": 1,
+        "explanation": "散步、周日十点、图书馆入口直接给活动时间地点；时长随后问清。天气价钱私人地址不在邀请核心原文，不能用常见邀请内容替代已给事实。"
+      },
+      {
+        "prompt": "哪回复明确接受并便于安排？",
+        "choices": [
+          "Maybe whatever with no answer",
+          "I can never understand any invitation",
+          "Thanks, I'll meet you at the library entrance at ten on Sunday."
+        ],
+        "answer": 2,
+        "explanation": "读回周日十点入口并说I'll meet是清楚接受。只有maybe不明确是否来，过度泛化也不回应此邀请；有缺项可先具体问再确认。"
+      }
+    ],
+    "guided": {
+      "prompt": "写一份散步邀请与一份接受回复，邀请含周日十点入口和约一小时，回复礼貌并读回关键信息。两段合计建议字数，不增加收费或真实私人地址。",
+      "criteria": [
+        "邀请三要素",
+        "回复状态清楚",
+        "礼貌且可行动"
+      ],
+      "model": "Would you like to join our walk on Sunday at ten? We meet at the library entrance and walk for about an hour. Thanks for inviting me. I'd like to come, and I'll meet you at the entrance at ten on Sunday.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "模拟邀请与回应两角色，先问一项缺信息，再明确接受或婉拒，录回检查是否留下人数悬念。",
+      "criteria": [
+        "问题具体",
+        "状态明确",
+        "时间地点准确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周六三点社区二号室桌游约两小时，你另有安排不能来。写邀请和礼貌拒绝并祝活动顺利，不复用散步时间或编复杂私人原因。",
+      "criteria": [
+        "新邀请信息完整",
+        "拒绝明确礼貌",
+        "不误读为接受"
+      ],
+      "model": "Would you like to play board games on Saturday at three in Room Two at the centre? We plan about two hours. Thank you for the invitation, but I can't come on Saturday. I have another plan. I hope you all have a good afternoon.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "合消息回答：邀请哪三个信息帮助决定？只回maybe算明确接受吗？核对活动时间地点与不算。明天换活动写邀请及两种回复，一接受一拒绝，再读回安排核错。也问缺时长时怎样办；具体提问而非猜。短消息不需很长，但应让邀请者知道下一步如何安排，并保留礼貌自然的语气。"
+  },
+  {
+    "id": "writing-expression-005",
+    "titleEnglish": "Complete and Check a Personal Message",
+    "presentation": "paged",
+    "objectives": [
+      "围绕一个目的组织简短消息",
+      "用简要清单修订信息与基础句子"
+    ],
+    "context": "A1综合写作：向新同伴说明第一次活动的见面计划，先写目的再核遗漏，不以唯一范文限制开放表达。",
+    "input": {
+      "type": "reading",
+      "title": "A Message before the First Meeting",
+      "english": "Hi Jo, I am new to the weekend art group. I can come on Saturday morning, but I work in the afternoon. I have a pencil and a small notebook. Can we meet at the centre entrance at nine thirty? I don't know the room yet. Please tell me which room we use. Thank you, and I look forward to meeting the group. Best, Lina.",
+      "chinese": "Lina新入周末美术组，周六上午可下午工作，带铅笔本，问九点半中心入口见及房间，礼貌结束。"
+    },
+    "language": {
+      "explanation": "个人消息可按问候→目的/相关背景→具体请求→礼貌收尾组织，不必写成长作文。I am new需be，I can come后原形，a pencil and a notebook并列，but标时间限制。发送前核读者能否回答：何时见、在哪、还问什么。房间未知用question，不要为让段落看似完整自己填一个；参考答案只是可行示例。",
+      "examples": [
+        [
+          "I am new to the art group.",
+          "我新入美术组。"
+        ],
+        [
+          "Can we meet at nine thirty?",
+          "九点半见好吗？"
+        ],
+        [
+          "Please tell me which room we use.",
+          "请告诉我用哪间房。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "消息还需要Jo提供什么？",
+        "choices": [
+          "The activity room",
+          "Lina's job history in full",
+          "A new private password"
+        ],
+        "answer": 0,
+        "explanation": "Lina明确不知道房间并请Jo告诉。入口见面是提议，职业详细履历或密码无关；写消息需让请求有焦点而非加入不必要字段。"
+      },
+      {
+        "prompt": "哪个发送前检查最有用？",
+        "choices": [
+          "Add every detail about your life",
+          "Check purpose, time/place, question and complete sentences",
+          "Remove all questions so no one can answer"
+        ],
+        "answer": 1,
+        "explanation": "本任务重点让对方理解计划并回答房间，所以核目的、时间地点、问题和句子完整有用。堆生活资料或删请求会降低沟通效果，字多不等于完整。"
+      }
+    ],
+    "guided": {
+      "prompt": "写给Jo的完整消息，说明新加入、周六上午可下午忙、可带两件物品、提九点半入口见并问房间。要有问候与结束，发送前检查目的和句子。",
+      "criteria": [
+        "消息结构完整",
+        "时间物品清楚",
+        "未知房间用问题"
+      ],
+      "model": "Hi Jo, I am new to the art group. I can come on Saturday morning, but I'm busy later. I have a pencil and a notebook. Can we meet at the entrance at nine thirty? Please tell me the room. Thank you, Lina.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "录消息语音版，问候后直接说目的与请求，再回听是否漏需要对方回答的问题。",
+      "criteria": [
+        "重点清楚",
+        "句子完整",
+        "礼貌收尾"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：加入园艺组的Sam周日上午可，带手套水，想十点花园门见但不知要不要工具。写完整消息并问工具，不沿用美术组房间与九点半。",
+      "criteria": [
+        "园艺新目的",
+        "见面提议准确",
+        "工具问题明确"
+      ],
+      "model": "Hi Pat, I am new to the garden group. I am free on Sunday morning and can bring gloves and water. Can we meet at the garden gate at ten? Do I need any tools? Thank you for helping a new member. Best, Sam.",
+      "words": [
+        25,
+        55
+      ]
+    },
+    "review": "不看消息回答：房间未知应填猜测还是提问？一个目的清楚是否比所有生活细节更有用？核对提问与是。明天给新活动写四五句，按目的、时间地点、物品、请求、收尾逐项检查。也问can后动词是否原形；结构核查应在信息完整之后。完成消息意味着对方知道如何回应，不是每个空字段都被强行填满。"
+  }
+]

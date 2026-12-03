@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "刻意草稿错误对照：yesterday go改went，two pencil改pencils，we is改are，don't knows改know；修形式保留事实。",
+  "columns" : [
+    "Draft error",
+    "Revision",
+    "Reason"
+  ],
+  "rows" : [
+    [
+      "Yesterday I go",
+      "Yesterday I went",
+      "Finished past"
+    ],
+    [
+      "two pencil",
+      "two pencils",
+      "Plural count"
+    ],
+    [
+      "We is",
+      "We are",
+      "Subject agreement"
+    ],
+    [
+      "don't knows",
+      "don't know",
+      "Base after don't"
+    ]
+  ],
+  "title" : "DELIBERATE DRAFT ERRORS \/ REVISIONS",
+  "type" : "table"
+}

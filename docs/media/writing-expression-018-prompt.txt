@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "两场记录14后18可明确，原因未知；三人提提醒只指部分答者；主题不同为其他可能因素，未隔离提醒效应。",
+  "columns" : [
+    "Evidence",
+    "Can state",
+    "Still uncertain"
+  ],
+  "rows" : [
+    [
+      "Recorded counts",
+      "14 then 18",
+      "Cause of change"
+    ],
+    [
+      "3 comments",
+      "Some mention reminder",
+      "All learners"
+    ],
+    [
+      "Different topics",
+      "Possible other factor",
+      "Isolated effect"
+    ]
+  ],
+  "title" : "EVIDENCE STRENGTH \/ MATCH THE WORDING",
+  "type" : "table"
+}

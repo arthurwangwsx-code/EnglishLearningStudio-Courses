@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "练习文件步骤：建文件夹，三样图按01\/02\/03命名，加日期文字注，最后查三图可开与注在；只用合成样图本机保存。",
+  "columns" : [
+    "Order",
+    "Instruction",
+    "Check"
+  ],
+  "rows" : [
+    [
+      "First",
+      "Create folder",
+      "Workshop Practice"
+    ],
+    [
+      "Next",
+      "Name 3 samples",
+      "01 \/ 02 \/ 03"
+    ],
+    [
+      "Then",
+      "Add date note",
+      "Text file present"
+    ],
+    [
+      "Finally",
+      "Open samples",
+      "All 3 work"
+    ]
+  ],
+  "title" : "PRACTICE FILES \/ WRITE CLEAR STEPS",
+  "type" : "table"
+}

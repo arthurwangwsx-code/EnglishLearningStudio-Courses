@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "修订路线：先共享材料站主张，再寻找耗时原因，第三两周试点且志愿者为条件，第四评缺件时间维护。",
+  "columns" : [
+    "Order",
+    "Function",
+    "Key content"
+  ],
+  "rows" : [
+    [
+      "1",
+      "Proposal",
+      "Shared materials station"
+    ],
+    [
+      "2",
+      "Reason",
+      "Time lost searching"
+    ],
+    [
+      "3",
+      "Trial \/ condition",
+      "2 weeks \/ volunteer"
+    ],
+    [
+      "4",
+      "Review",
+      "Items \/ time \/ upkeep"
+    ]
+  ],
+  "title" : "REVISION \/ A READER'S ROUTE",
+  "type" : "table"
+}

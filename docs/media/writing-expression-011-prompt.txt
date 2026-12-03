@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "段落结构：观点发一个问题，原因可控起点，例上周故事选择，限制个人经历非全员效果证明。",
+  "columns" : [
+    "Part",
+    "Function",
+    "This case"
+  ],
+  "rows" : [
+    [
+      "Point",
+      "Say your view",
+      "Send one question"
+    ],
+    [
+      "Reason",
+      "Explain why",
+      "Manageable start"
+    ],
+    [
+      "Example",
+      "Show a case",
+      "Story choice"
+    ],
+    [
+      "Limit",
+      "Keep scope",
+      "Not every learner"
+    ]
+  ],
+  "title" : "PARAGRAPH \/ POINT TO EXAMPLE",
+  "type" : "table"
+}

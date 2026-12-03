@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "公开读书会简介可写虚构姓名角色、阅读兴趣、每月谈书目标；不用私人电话住址或账号。",
+  "columns" : [
+    "Purpose",
+    "Useful detail",
+    "Leave out"
+  ],
+  "rows" : [
+    [
+      "Introduce",
+      "Name \/ role",
+      "Private phone"
+    ],
+    [
+      "Connect",
+      "Reading interest",
+      "Home address"
+    ],
+    [
+      "Set goal",
+      "Monthly book talk",
+      "Account details"
+    ]
+  ],
+  "title" : "PUBLIC CLUB PROFILE \/ FICTIONAL DETAILS",
+  "type" : "table"
+}

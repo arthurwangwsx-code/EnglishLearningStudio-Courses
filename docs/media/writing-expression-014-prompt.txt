@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "三次到场10\/12\/11可重复；八张可选卡，六双人二独写，仅答者；无测试不测学习效果。",
+  "columns" : [
+    "Measure",
+    "Result",
+    "Limit"
+  ],
+  "rows" : [
+    [
+      "Session attendance",
+      "10 \/ 12 \/ 11",
+      "Repeat people possible"
+    ],
+    [
+      "Optional cards",
+      "8 returned",
+      "Not all attendees"
+    ],
+    [
+      "Preference",
+      "6 pair \/ 2 solo",
+      "Respondents only"
+    ],
+    [
+      "Learning gains",
+      "Not measured",
+      "No test"
+    ]
+  ],
+  "title" : "WRITING TRIAL \/ NOTES TO SUMMARY",
+  "type" : "table"
+}

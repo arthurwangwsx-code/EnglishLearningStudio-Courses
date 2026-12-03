@@ -1,0 +1,549 @@
+[
+  {
+    "id": "writing-expression-006",
+    "titleEnglish": "Tell an Event in a Clear Order",
+    "presentation": "paged",
+    "objectives": [
+      "按开端经过结果组织过去事件",
+      "用具体细节和连接词让故事可追踪"
+    ],
+    "context": "成人社区小活动的虚构经历。先读发生了什么与怎样解决，再练一段有结尾的叙述。",
+    "input": {
+      "type": "reading",
+      "title": "The Missing Name Labels",
+      "english": "Last Saturday I helped at a small community exhibition. I arrived early and put the name labels beside the pictures. Just before opening, I noticed that two labels were missing. First, I checked the boxes under the table, but they weren't there. Then I asked the organiser. She found the labels in a folder used for the previous event. We attached them before the first visitors arrived. I felt relieved because the pictures were finally ready. Next time, I'll check the labels against the picture list before setting up, rather than wait until the doors are about to open.",
+      "chinese": "上周六展览帮忙，早到放标签，开门前发现缺两张。先查盒无，再问组织者，在旧活动文件夹找到，首客前贴好松口气。下次布置前对清单，不到开门前才查。"
+    },
+    "language": {
+      "explanation": "事件段可用背景一句、问题一句、按序行动、结果与感受组成。last Saturday设过去，arrived/noticed/found等保持过去式；first/then/before连顺序，because解释感受。具体两张与位置让故事可追踪，但无关细节可删。结尾next time转未来须有标记，不能在同一过去步骤无提示突然用现在时。",
+      "examples": [
+        [
+          "Just before opening, I noticed two labels were missing.",
+          "临开门发现缺两标签。"
+        ],
+        [
+          "Then I asked the organiser.",
+          "然后问组织者。"
+        ],
+        [
+          "We found them before the visitors arrived.",
+          "客到前找回。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪组结构最能组织这次经历？",
+        "choices": [
+          "Random objects with no actions",
+          "Background, problem, actions, result",
+          "A list of unrelated opinions only"
+        ],
+        "answer": 1,
+        "explanation": "正文先设活动，再缺标签、找和问、最终贴好形成完整事件链。不是写越多物品越完整，读者需要知道什么问题经哪些行动得什么结果。"
+      },
+      {
+        "prompt": "哪句在过去叙述中形式正确？",
+        "choices": [
+          "Then I ask yesterday and she find them",
+          "Then I asking the organiser",
+          "Then I asked the organiser, and she found the labels"
+        ],
+        "answer": 2,
+        "explanation": "asked/found与上周六已结束经历一致，第二分句有she主语。原形混过去与孤立-ing都破坏完整叙述，修订要同时核时态和句子结构。"
+      }
+    ],
+    "guided": {
+      "prompt": "用自己的组织写上周六标签经历，包含背景、缺两张、两步查找、首客前解决与一项下次改进。不逐句抄全文，保留先后关系与过去动词。",
+      "criteria": [
+        "事件链完整",
+        "过去式一致",
+        "结尾改进有关系"
+      ],
+      "model": "Last Saturday I helped prepare a community exhibition. Before opening, two picture labels were missing. I checked the boxes first, then asked the organiser. She found them in an old event folder, and we attached them before visitors arrived. Next time, I'll check the labels against a list earlier.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "按背景、问题、行动、结果四提示录故事，不看全文，回听是否跳过关键解决步骤。",
+      "criteria": [
+        "顺序清晰",
+        "结果可理解",
+        "过去形式正确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：昨天读书会发现少三把椅，先查储藏间再问管理员，在隔壁借到，开始前坐齐。写带结果和下次准备的经历，不用展览标签物件。",
+      "criteria": [
+        "新缺椅事件",
+        "两步解决清楚",
+        "改进对应问题"
+      ],
+      "model": "Yesterday our book club needed three more chairs. I checked the storage room, but it was empty. Then I asked the caretaker, who helped us borrow chairs from next door. Everyone had a seat before the session began. Next time, I'll compare the chair count with the attendance list beforehand.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "不看文回答：故事有问题但没结果完整吗？过去事件中then后动词是否也需过去形式？核对本任务不完整与需要。明天用一件新小事写四步草稿，再加一具体细节和结尾。也问未来改进是否有next time提示；时间转换要明示。叙事清楚来自事件关系和选择细节，不是把所有经历无顺序倒出来。"
+  },
+  {
+    "id": "writing-expression-007",
+    "titleEnglish": "Give a Simple Suggestion with a Reason",
+    "presentation": "dialogue",
+    "objectives": [
+      "提出具体可执行建议",
+      "用because解释并尊重不同偏好"
+    ],
+    "context": "虚构成人阅读小组为新人选择起步活动。建议是语言练习，不替对方决定个人兴趣。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Ivo",
+        "b": "June"
+      },
+      "turns": [
+        [
+          "a",
+          "I want to join the reading group, but a whole novel feels too much for my first week. What could I start with?",
+          "想加入但首周整小说太多，从何开始？"
+        ],
+        [
+          "b",
+          "You could try the short-story session because the text is only six pages. The group discusses one story each week.",
+          "可试短篇，文本六页，每周一篇。"
+        ],
+        [
+          "a",
+          "That sounds manageable. I also worry about speaking in a big group, even when I've read the text carefully.",
+          "可行，也担心大组说话即使细读。"
+        ],
+        [
+          "b",
+          "Why not bring one question in a notebook? It gives you a starting point. You can also listen during the first discussion.",
+          "何不带一个问题笔记，有起点，首次也可听。"
+        ],
+        [
+          "a",
+          "I'll try that. I don't need to answer every question on my first visit, and I can decide later whether the group suits me.",
+          "试，不必首访全答，后判断是否合适。"
+        ],
+        [
+          "b",
+          "Exactly. My suggestion is a small first step, not a promise that everyone will enjoy the same activity.",
+          "对，小起步，非保证人人喜同活动。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "You could加原形与Why not加原形可温和建议，because连与问题相关的理由。建议应具体：try short session/bring one question，而不是只说be better。可补if it suits you或选择空间，别把个人偏好写成所有人必受益保证。短段先回应对方实际困难，再建议、理由和下一步，语气友善不等于含糊。",
+      "examples": [
+        [
+          "You could try a short-story session.",
+          "可试短篇活动。"
+        ],
+        [
+          "Why not bring one question?",
+          "何不带一问题？"
+        ],
+        [
+          "It may help because it gives you a starting point.",
+          "或有帮助，因为给起点。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪建议最直接回应首周整小说太多？",
+        "choices": [
+          "Read several longer novels immediately",
+          "Try the six-page short-story session",
+          "Stop every kind of reading forever"
+        ],
+        "answer": 1,
+        "explanation": "六页短篇是与阅读量困难相关的小步骤，另两项扩大负担或极端放弃。建议的质量看是否回应具体需要，不只套could就算合适。"
+      },
+      {
+        "prompt": "哪句温和且结构正确？",
+        "choices": [
+          "You could to brings a question.",
+          "Why not you bringing every answer?",
+          "You could bring one question because it gives you a starting point."
+        ],
+        "answer": 2,
+        "explanation": "could后bring原形，because给与开口困难相关理由，具体可执行。to brings重复错误，另一句结构不自然且把一问题改成所有答案，偏离需要。"
+      }
+    ],
+    "guided": {
+      "prompt": "给阅读新人写友善建议，回应整小说太多和大组开口担心，提出短篇与带一个问题并解释。给对方尝试后选择空间，不保证人人喜欢或必须全部回答。",
+      "criteria": [
+        "两困难被回应",
+        "建议理由相连",
+        "语气有选择"
+      ],
+      "model": "You could begin with the short-story session because the text is only six pages. Why not bring one question in a notebook? It can give you a starting point when you want to speak. You don't need to answer everything on your first visit, and you can decide later whether the group suits you.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "模拟给朋友一项建议及理由，再补一句允许其选择或调整的回应，避免指令式堆should。",
+      "criteria": [
+        "问题匹配",
+        "理由具体",
+        "尊重偏好"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：朋友想种植物但阳台小、经验少。建议从一小盆开始、用标签记浇水日期，说明便于观察并可再决定增加。只练建议语言，不给具体植物照护频率。",
+      "criteria": [
+        "阳台新困难",
+        "小步骤可行",
+        "不编通用浇水规则"
+      ],
+      "model": "You could start with one small pot because your balcony has limited space. Why not use a label to note the dates when you water it? That may help you observe what happens without buying many plants at once. After trying it, you can decide whether to add another pot.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "合对话回答：could后需to吗？建议理由应与谁的困难对应？核对不需与对方具体困难。明天写一个新问题、一个小建议、一个because理由和一句选择空间。也问自己是否把可能帮助写成必然保证；建议可以明确但不替对方决定喜好。让收件人知道能尝试哪一步，比抽象说多努力更有用。"
+  },
+  {
+    "id": "writing-expression-008",
+    "titleEnglish": "Write Instructions Someone Can Follow",
+    "presentation": "illustrated",
+    "objectives": [
+      "用顺序词和祈使句写操作步骤",
+      "加必要条件与完成检查"
+    ],
+    "context": "虚构社区活动照片文件整理，使用合成练习文件，不读取上传真实照片。",
+    "input": {
+      "type": "reading",
+      "title": "Prepare a Small Practice Folder",
+      "english": "First, create a folder called Workshop Practice on your own device. Use only the three sample pictures supplied for this exercise. Next, rename them 01-start, 02-activity and 03-finish so their order is clear. Then place a short text file in the folder describing the activity date. Check that all three pictures open before you finish. If one sample is missing, ask the organiser rather than copy a private photo into the task. Keep the folder on your device; these instructions do not ask you to upload it anywhere. The task is complete when the three samples open and the date note is present.",
+      "chinese": "建Workshop Practice文件夹，只用三练习样图，依次改名01-start等，放活动日期文字文件，查三图打开。缺样图问组织者，不用私照替代。留本机不上传，三样图可开且日期注在即完成。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "PRACTICE FILES / WRITE CLEAR STEPS",
+      "columns": [
+        "Order",
+        "Instruction",
+        "Check"
+      ],
+      "rows": [
+        [
+          "First",
+          "Create folder",
+          "Workshop Practice"
+        ],
+        [
+          "Next",
+          "Name 3 samples",
+          "01 / 02 / 03"
+        ],
+        [
+          "Then",
+          "Add date note",
+          "Text file present"
+        ],
+        [
+          "Finally",
+          "Open samples",
+          "All 3 work"
+        ]
+      ],
+      "alt": "练习文件步骤：建文件夹，三样图按01/02/03命名，加日期文字注，最后查三图可开与注在；只用合成样图本机保存。"
+    },
+    "language": {
+      "explanation": "操作文用动词原形开头create/rename/check，first/next/then/finally标顺序。so解释命名用途，if missing给例外处理，complete when给完成判据。要写对象和必要位置，别只说do it/put there。范围“仅样图、本机、不上传”对本任务有意义，不能因想简化而删掉导致读者误用真实私人资料。",
+      "examples": [
+        [
+          "First, create a practice folder.",
+          "先建练习文件夹。"
+        ],
+        [
+          "If a sample is missing, ask the organiser.",
+          "缺样图问组织者。"
+        ],
+        [
+          "Check that all three pictures open.",
+          "检查三图均可打开。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项是清楚的完成检查？",
+        "choices": [
+          "The writer feels busy",
+          "All three samples open and the date note is present",
+          "Any folder exists somewhere with unknown files"
+        ],
+        "answer": 1,
+        "explanation": "完成判据具体检查三图可开和日期注，单有文件夹或忙碌感不能证明任务完成。操作写作需给可观察结果，避免模糊“做好就行”。"
+      },
+      {
+        "prompt": "样图缺失时说明应怎么写？",
+        "choices": [
+          "Copy private photos without asking",
+          "Upload all personal files",
+          "Ask the organiser for the missing sample"
+        ],
+        "answer": 2,
+        "explanation": "原说明缺样图联系组织者，不以私照替代或扩大上传。例外分支是任务的一部分，简写时不能丢掉后自创不必要资料范围。"
+      }
+    ],
+    "guided": {
+      "prompt": "为新人写五步操作说明，含本机练习夹、三样图命名、日期注、缺样图处理与完成检查。使用顺序词并保仅样图范围，不把保存改成上传。",
+      "criteria": [
+        "祈使句顺序清楚",
+        "对象与检查具体",
+        "范围不扩大"
+      ],
+      "model": "First, create Workshop Practice on your device. Next, rename the three supplied samples 01-start, 02-activity and 03-finish. Then add a text note with the activity date. If a sample is missing, ask the organiser. Finally, check that all three open and the note is present. Keep everything locally.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "口头教同伴用合成文件完成流程，听者复述最后检查和缺件怎么办，核是否足够具体。",
+      "criteria": [
+        "步骤可执行",
+        "例外清楚",
+        "有完成信号"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：整理三份合成会议笔记，本机建Notes Practice，命名01-plan/02-talk/03-actions，加日期索引；缺笔记问主持，查三文可开。写新说明，不要求真实公司资料或上传。",
+      "criteria": [
+        "笔记新对象",
+        "命名检查具体",
+        "合成本机范围"
+      ],
+      "model": "Create Notes Practice on your device first. Rename the three synthetic notes 01-plan, 02-talk and 03-actions. Then add a date index. Ask the host if a sample note is missing instead of using real company material. Finally, open all three notes and check the index. No upload is required.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "关图回答：祈使说明开头常用什么词形？“完成了”需要什么可观察依据？核对动词原形与三图可开、注存在。明天给新合成任务写四步与一例外，再让同伴只读文执行。也问对象是否明确到文件名位置；do it太模糊。清楚说明既写动作，也写何时停止和遇缺项怎样处理，不靠读者猜。"
+  },
+  {
+    "id": "writing-expression-009",
+    "titleEnglish": "Correct Common Errors without Changing Meaning",
+    "presentation": "illustrated",
+    "objectives": [
+      "检查主语动词冠词和时间搭配",
+      "修订后核事实没有被改写"
+    ],
+    "context": "阅读有意保留错误的虚构草稿，再看修订。错误句不是可照用范文，任务是解释为什么改。",
+    "input": {
+      "type": "reading",
+      "title": "A Draft and a Careful Edit",
+      "english": "Draft with deliberate errors: 'Yesterday I go to a small art class. My friend bring two pencil. We is new members. I enjoy the session, but I don't knows the next date.'\nEdited message: 'Yesterday I went to a small art class. My friend brought two pencils. We are new members. I enjoyed the session, but I don't know the next date.'\nThe editor keeps the same event and uncertainty. Past verbs describe yesterday's class, while don't know describes the writer's current lack of information. Two requires a plural noun. An edit should improve the language without inventing the next date or changing who brought the pencils.",
+      "chinese": "故意错误草稿含go/bring/two pencil/we is/don't knows，修成went/brought/pencils/we are/don't know。过去动作与当前不知日期不同，改语言不编日期不换带笔者。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "DELIBERATE DRAFT ERRORS / REVISIONS",
+      "columns": [
+        "Draft error",
+        "Revision",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "Yesterday I go",
+          "Yesterday I went",
+          "Finished past"
+        ],
+        [
+          "two pencil",
+          "two pencils",
+          "Plural count"
+        ],
+        [
+          "We is",
+          "We are",
+          "Subject agreement"
+        ],
+        [
+          "don't knows",
+          "don't know",
+          "Base after don't"
+        ]
+      ],
+      "alt": "刻意草稿错误对照：yesterday go改went，two pencil改pencils，we is改are，don't knows改know；修形式保留事实。"
+    },
+    "language": {
+      "explanation": "校订可分两遍：先核信息是否完整与一致，再看时态、主谓、数量冠词、否定结构。yesterday动作过去式，但现在仍不知道日期可don't know，不需把全段每个词都改过去。don't后用原形，two要求pencils复数。修订不是重新编故事，不能顺手填未知日期或把朋友带物改成自己带；解释修改帮助下次独立检查。",
+      "examples": [
+        [
+          "Yesterday I went to a class.",
+          "昨天去一堂课。"
+        ],
+        [
+          "My friend brought two pencils.",
+          "朋友带两铅笔。"
+        ],
+        [
+          "I don't know the next date.",
+          "现在不知下次日期。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "为什么don't knows应改don't know？",
+        "choices": [
+          "Don't is followed by the base verb here",
+          "Every English verb must end in s",
+          "Know cannot describe a current state"
+        ],
+        "answer": 0,
+        "explanation": "don't已承担否定助动词功能，后用know原形，不能再加-s。know可表当前状态，所以不需因前文昨天活动就改成不知道的过去而改变时间意义。"
+      },
+      {
+        "prompt": "哪种修订应避免？",
+        "choices": [
+          "Adding s to pencils after two",
+          "Changing we is to we are",
+          "Inventing the next date because the draft doesn't know it"
+        ],
+        "answer": 2,
+        "explanation": "未知日期应保未知或提问，不能为消息完整自编事实。另两项是根据现有主语数量修形式，不改变事件；修辞与事实修改需区分。"
+      }
+    ],
+    "guided": {
+      "prompt": "把错误草稿改写成可发消息，保昨天上课、朋友带两铅笔、新成员、喜欢活动与当前不知下次日期。再加一个询问，不编日期。改完自己解释两处修订。",
+      "criteria": [
+        "常见错误修正",
+        "事实角色不变",
+        "未知用问题"
+      ],
+      "model": "Yesterday I went to a small art class. My friend brought two pencils, and we are new members of the group. I enjoyed the session, but I don't know the next date. Could you tell me when we meet again? I'll add it to my calendar after you confirm.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "先口头解释两处错误，再录修订消息。听是否因改语法而把人物、数量或未知状态改了。",
+      "criteria": [
+        "能解释修改",
+        "事实保留",
+        "问题自然"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境草稿：Last Sunday we visit a garden. My neighbour bring three seed. She don't know the next meeting. 写正确消息，保过去访问与她现在不知日期，补问但不造答案。",
+      "criteria": [
+        "visited brought正确",
+        "three seeds与doesn't know",
+        "原事实不改"
+      ],
+      "model": "Last Sunday we visited a garden. My neighbour brought three seeds, and we enjoyed talking with the group. She doesn't know the date of the next meeting yet. Could you send it to us when it is confirmed? We'll check the information before adding a new visit to our plans.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "不看表回答：two后pencil怎样写？过去故事里现在仍不知道是否也必须写过去？核对pencils与不必。明天自写五句后按信息、时态、主谓、数量、否定五步改，再说每一修改的理由。也问我是否无意换了人物或填未知事实；好修订保留原意并提高可读性，不是为了全句同形而改变真实时间关系。"
+  },
+  {
+    "id": "writing-expression-010",
+    "titleEnglish": "Write a Complete Everyday Paragraph",
+    "presentation": "paged",
+    "objectives": [
+      "围绕主题安排背景细节与结尾",
+      "结合建议经历和请求完成生活写作"
+    ],
+    "context": "A2综合写作，给社区通讯写一次小型交换活动体验并提出下一次改进。",
+    "input": {
+      "type": "reading",
+      "title": "A Small Exchange that Worked Well",
+      "english": "Last Sunday our street held a small plant exchange in the courtyard. I brought two pots, and my neighbour brought labels for the tables. First, we grouped the plants by size so visitors could find a suitable one. Then people talked about the plants they wanted to exchange. I met two neighbours I hadn't spoken to before. The event was friendly, but some labels were difficult to read. Next time, we could use larger cards because visitors shouldn't have to lift every pot to see its name. I would like to help prepare those cards before the next exchange.",
+      "chinese": "上周日庭院换植物，带两盆邻居带标签。先按大小分，再交流，认识两邻。友好但标签难读，下次可用大卡减少搬盆看名，愿帮准备。"
+    },
+    "language": {
+      "explanation": "完整段落围绕一个活动主题，开头交代what/when/where，中间用顺序与具体细节，but转问题，could/because给改进理由，结尾说明个人下一步。可选细节应服务主题，不需每个过程全写。过去经历与未来建议用标记衔接，检查读者能否知道发生什么、你怎么看、建议什么，而非只核单句拼写。",
+      "examples": [
+        [
+          "Last Sunday we held a plant exchange.",
+          "上周日办植物交换。"
+        ],
+        [
+          "The event was friendly, but the labels were small.",
+          "友好但标签小。"
+        ],
+        [
+          "We could use larger cards because they are easier to read.",
+          "可用大卡因更易读。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪种结尾最能接上标签问题？",
+        "choices": [
+          "A new unrelated story about a flight",
+          "An offer to prepare larger cards for the next exchange",
+          "A claim that no labels existed at all"
+        ],
+        "answer": 1,
+        "explanation": "准备大卡回应前文难读并给个人行动，形成有用结尾。无关航班会偏题，完全无标签与正文矛盾，段落连贯靠信息关系不只连接词。"
+      },
+      {
+        "prompt": "next time we could…在此作用是什么？",
+        "choices": [
+          "It narrates a completed action last Sunday",
+          "It guarantees every future event is perfect",
+          "It introduces a possible improvement with a reason"
+        ],
+        "answer": 2,
+        "explanation": "could提出下次可选改进，because解释，尚未执行也不保证完美。过去体验与未来建议状态须区别，不能把写出的建议当已完成成果。"
+      }
+    ],
+    "guided": {
+      "prompt": "为通讯写植物交换完整段落，含日期场地、带物与顺序、一项收获、标签问题、带原因建议及愿帮行动。选择相关细节，不加入未给活动成功率或全部满意。",
+      "criteria": [
+        "主题与结构完整",
+        "经历建议时间清楚",
+        "改进有理由行动"
+      ],
+      "model": "Last Sunday we held a plant exchange in the courtyard. I brought two pots, and my neighbour supplied labels. We grouped the plants by size before visitors arrived. I enjoyed meeting new neighbours, but the labels were hard to read. Next time, we could use larger cards because names would be easier to see. I'd like to help prepare them.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "speaking": {
+      "prompt": "按背景、收获、问题、改进四提示录短评，回听结尾是否回应正文而非突然换主题。",
+      "criteria": [
+        "主题集中",
+        "时间清楚",
+        "建议具体"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周六旧书交换在大厅，你带三书，先分类再选；认识新人但桌牌太低，下次可立高牌且你愿画。写新体验段，不沿用植物盆或庭院。",
+      "criteria": [
+        "书交换新细节",
+        "过程与评价联系",
+        "建议行动对应"
+      ],
+      "model": "On Saturday I brought three books to the exchange in the hall. We sorted them before people chose new ones, and I met several new readers. The event was enjoyable, but the table signs were too low. Next time, we could use upright signs because visitors could see the categories more easily. I can help draw them.",
+      "words": [
+        40,
+        95
+      ]
+    },
+    "review": "闭文回答：结尾建议应回应什么？写了could是否表示已完成？核对正文具体问题与没有。明天选一新小活动写背景、经过、收获问题、建议结尾，再删一无关细节。也问时间转换有无标记；last Sunday与next time帮助读者追踪。完整生活段落不是越长越好，而是一个主题有足够事实和清楚下一步。"
+  }
+]

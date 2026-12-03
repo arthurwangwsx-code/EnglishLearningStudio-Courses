@@ -1,0 +1,576 @@
+[
+  {
+    "id": "writing-expression-016",
+    "titleEnglish": "Build an Argument that Addresses a Counterpoint",
+    "presentation": "paged",
+    "objectives": [
+      "呈现合理反方观点而非夸张稻草人",
+      "用回应与条件形成有范围的主张"
+    ],
+    "context": "虚构成人学习中心讨论课前预习材料。写论述可支持方案，同时认真处理时间与可及性限制。",
+    "input": {
+      "type": "reading",
+      "title": "Preparation without a Barrier to Entry",
+      "english": "The centre should offer a short preview before each adult discussion class, but completing it should not be a condition of attendance. A preview can give learners a clearer starting point: two key terms and one question may be enough to help them recognise the topic. For example, our trial group used a one-page introduction before a discussion about local transport, and several members said it helped them form a first response.\nA reasonable objection is that adults have uneven time outside class. Some work changing shifts or care for family members, so even a short task may create pressure. This concern does not require us to abandon previews altogether. Instead, the same key information should be available at the start of class, and learners who arrive without preparation should still be able to participate.\nThe trial comments do not prove a benefit for every learner. They justify testing a small optional resource while monitoring whether it helps participation or creates an unintended barrier. The aim is preparation that supports entry, rather than a new requirement that excludes people with less free time.",
+      "chinese": "主张提供短预览但不作入场条件，两词一问可给起点，试组有人反馈。合理反方是成人课外时间不均，轮班照护即短作业也有压。回应保可选、课始同信息，未预习仍可参与。反馈非全员效果，支持小试并监测参与和障碍。"
+    },
+    "language": {
+      "explanation": "论述可按立场→理由例子→反方合理顾虑→回应与范围组织。A reasonable objection承认对方实际困难，不说反对者懒或不学习。This concern does not require…区分认同问题和接受全部结论；instead提出可行调整。optional与condition of attendance决定政策实质，摘要和回应不能漏。证据是若干评论，语气应支持试验而非宣称普遍收益。",
+      "examples": [
+        [
+          "A reasonable objection is unequal time outside class.",
+          "合理顾虑是课外时间不均。"
+        ],
+        [
+          "The preview should remain optional.",
+          "预览应保持可选。"
+        ],
+        [
+          "This supports a trial, not a universal claim.",
+          "这支持试验非普遍主张。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪项公平呈现反方？",
+        "choices": [
+          "Anyone who dislikes previews is lazy",
+          "Some adults have limited preparation time because of shifts or care duties",
+          "No adult ever reads outside class"
+        ],
+        "answer": 1,
+        "explanation": "轮班照护造成时间限制是具体合理反方，而非污名或绝对化。好的反驳先准确理解对方顾虑，再说明方案如何调整，不能靠把反方写弱赢辩论。"
+      },
+      {
+        "prompt": "作者如何回应时间顾虑？",
+        "choices": [
+          "Ban every unprepared learner",
+          "Treat a few comments as proof for everyone",
+          "Keep previews optional and provide the key information in class"
+        ],
+        "answer": 2,
+        "explanation": "可选并课始补关键内容让未预习者仍能参与，回应障碍。禁入与作者目标相反，评论也不能证明普遍收益；回应应对应具体顾虑而非换题。"
+      }
+    ],
+    "guided": {
+      "prompt": "写支持可选短预览的论述，含理由、试组实例、合理时间反方、课始提供信息的回应及试验证据范围。不要把未预习者描成懒，或偷偷把可选改成强制。",
+      "criteria": [
+        "主张范围明确",
+        "反方公平且有回应",
+        "证据语气相称"
+      ],
+      "model": "I support a short optional preview because it can give learners a starting point. In our trial, some members found a one-page introduction useful for forming an initial response. A fair concern is that shift workers and carers may lack preparation time. The centre should therefore provide the same key information at the start of class and allow unprepared learners to participate. These comments justify a monitored trial, not a claim that previews help everyone equally.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "用立场、反方、回应三角色角度录短论述，检查反方是否被公平描述且回应确实处理其困难。",
+      "criteria": [
+        "反方非污名",
+        "回应具体",
+        "主张有边界"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：建议园艺组提供可选周末值班，反方担心常加班者不公平；回应可选不同任务或不值班仍参与，初期两反馈不足代表全体。写论述不用预习课情节。",
+      "criteria": [
+        "园艺新论点",
+        "公平顾虑认真回应",
+        "试点证据不过度"
+      ],
+      "model": "The garden group could offer optional weekend duties to share routine work. A fair objection is that people with irregular jobs may be unable to attend, so a fixed weekend requirement would be unequal. Members should be able to choose other tasks or remain participants without taking a duty. Two positive comments suggest interest, but not a view shared by everyone. A small trial should check both workload and whether anyone feels excluded.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "合文回答：反方是否应被写成最弱版本？回应能否只重复自己喜欢方案？核对不应与不能。明天给新观点先写一条对方会认可的顾虑，再修改方案回应，并标证据范围。也问可选是否被我写成参加前提；细小词会改变实质。论述完整来自认真处理冲突和范围，不是用however连接后继续无视反方。"
+  },
+  {
+    "id": "writing-expression-017",
+    "titleEnglish": "Adjust Tone for the Reader and Purpose",
+    "presentation": "dialogue",
+    "objectives": [
+      "保持事实相同并调整正式程度",
+      "用清楚礼貌表达代替生硬套话"
+    ],
+    "context": "阅读虚构活动协调者与编辑对同一改期消息的讨论。正式语气不是把简单动词全换成长词。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Coordinator — Dana",
+        "b": "Editor — Eli"
+      },
+      "turns": [
+        [
+          "a",
+          "I need two messages about the same room change. For my colleague, I wrote: 'Hi Jo, quick update: Friday's workshop is moving to Room C. Same two-o'clock start. Could you bring the signs?' It feels friendly and clear.",
+          "同一换室给同事写Hi Jo quick update，周五C室两点不变请带牌，友好清楚。"
+        ],
+        [
+          "b",
+          "That works for a familiar colleague. For new participants, name the activity fully and explain the action they need: use Room C instead of Room A. Keep the time explicit rather than assume they saw the earlier chat.",
+          "熟同事合适，新参与者写全活动和C替A，明确时间别假设看群聊。"
+        ],
+        [
+          "a",
+          "Would 'We hereby wish to advise you of a modification to the aforementioned premises' make it more professional? I worry a simple sentence may seem too casual in an official notice.",
+          "用hereby aforementioned premises更专业吗？担心简单句太随便。"
+        ],
+        [
+          "b",
+          "It would make the notice harder to read without adding useful meaning. You can write, 'Please note that Friday's photography workshop will take place in Room C, rather than Room A, at two.' Professional writing can be direct and courteous.",
+          "只变难，无新增意义；请注意周五摄影两点C替A可直接礼貌。"
+        ],
+        [
+          "a",
+          "So the colleague gets a short request about signs, while participants get arrival information and a contact for questions. The room and start time must stay identical in both.",
+          "同事短请求牌，参与者到场信息与咨询，房时间两版一致。"
+        ],
+        [
+          "b",
+          "Exactly. Adjust assumed knowledge, greeting and detail for the reader. Don't change facts, invent a reason or promise compensation merely to sound formal. A useful tone helps this audience act with confidence.",
+          "按读者调背景问候细节，别改事实编理由赔偿求正式，语气助行动。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "register正式程度由关系、目的、共享背景决定，可用Hi quick update对熟人，Please note完整活动名对新人。专业不等于长词或hereby套话，直接动词加礼貌常更易读。两版本应保持日期房间时间相同，只调解释量、称呼和行动。can't/won't等缩写不自动不专业，按场景判断，不机械禁所有缩写。",
+      "examples": [
+        [
+          "Quick update: we're moving to Room C.",
+          "快讯，改C室。"
+        ],
+        [
+          "Please note that the workshop will take place in Room C.",
+          "请注意活动改在C室。"
+        ],
+        [
+          "The two-o'clock start is unchanged.",
+          "两点开始不变。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "正式通知最应增加什么？",
+        "choices": [
+          "Unnecessary long words and an invented reason",
+          "Full activity identification and clear arrival action for new readers",
+          "Different start times to look tailored"
+        ],
+        "answer": 1,
+        "explanation": "新读者缺共享背景，需活动名与C替A和时间明确。长词不一定清楚，编理由或改事实会损可信度；适配读者不能改变核心事实。"
+      },
+      {
+        "prompt": "哪项最符合专业语气？",
+        "choices": [
+          "Direct, courteous wording with the needed details",
+          "Always use the longest possible noun",
+          "Remove every action to avoid sounding demanding"
+        ],
+        "answer": 0,
+        "explanation": "直接礼貌且细节足够帮助执行，专业由效果和关系决定。最长词或删行动只是表面形式，不会自动尊重读者，可能使通知更含糊。"
+      }
+    ],
+    "guided": {
+      "prompt": "同一周五摄影课两点由A改C，写一短消息给熟同事请带牌，再写给新参与者正式通知含到场与咨询。两版事实相同，语气细节按读者调，不编换室原因。",
+      "criteria": [
+        "两版事实一致",
+        "读者背景适配",
+        "清楚礼貌无套话"
+      ],
+      "model": "Hi Jo, quick update: Friday's photography workshop is moving from Room A to Room C, with the same two-o'clock start. Could you bring the signs?\nDear participants, please note that Friday's photography workshop will take place in Room C instead of Room A. The session still begins at two. Please go directly to Room C and contact the centre desk if you need directions. Thank you for checking the updated room information.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "把同一事实分别录给熟同事和初次参加者，调整背景和称呼但不改时间地点。",
+      "criteria": [
+        "语气适合关系",
+        "事实恒定",
+        "行动易懂"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周二园艺讲座十点改从东门入，地点仍温室。给熟志愿者请放引导牌，给新访客写通知。两版不编施工原因或费用承诺，区别已知背景。",
+      "criteria": [
+        "新入口事实一致",
+        "两读者不同需求",
+        "语气自然"
+      ],
+      "model": "Hi Sam, Tuesday's garden talk still starts at ten in the greenhouse, but visitors should use the east gate. Could you put the direction sign there?\nDear visitors, for Tuesday's garden talk, please enter through the east gate and follow the signs to the greenhouse. The ten-o'clock start is unchanged. If you need help finding the entrance, ask the welcome volunteer. Thank you for using the updated route.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "不看记录回答：正式一定用最长词吗？适配读者能否改事实？核对不是与不能。明天同一通知写给同伴和新客，圈称呼、背景和行动差异，再核时间地点一致。也问自己是否假设新人看过旧群聊；共享知识会影响需要解释多少。合适语气让读者轻松理解，不靠hereby或模糊敬语掩盖实际信息。"
+  },
+  {
+    "id": "writing-expression-018",
+    "titleEnglish": "Express Uncertainty with Useful Precision",
+    "presentation": "illustrated",
+    "objectives": [
+      "用限定词匹配证据强度",
+      "避免模糊堆词或不当因果断言"
+    ],
+    "context": "虚构成人夜课试点笔记，练从观察写谨慎结论。数据不构成真实教学研究结果。",
+    "input": {
+      "type": "reading",
+      "title": "What a Small Trial Can Suggest",
+      "english": "The organiser is drafting a report on two evening sessions. Her first sentence says, 'The new reminder definitely caused attendance to improve for all learners.' The notes cannot support that wording. Attendance was fourteen in the first session and eighteen in the second, after a reminder was introduced. The two sessions also covered different topics, and no information was collected from people who did not attend.\nA more accurate sentence is: 'Attendance rose from fourteen to eighteen after the reminder was introduced, but the small comparison cannot isolate its effect.' She adds that the reminder may have helped some participants plan, because three respondents mentioned it. That is a possible explanation supported by limited feedback, not proof about every learner.\nHedging should not make the report empty. 'Maybe something possibly changed somehow' hides the useful count and the specific uncertainty. Clear cautious writing states what was observed, names a plausible interpretation and explains what remains unknown. It can be confident about the recorded numbers while cautious about causes and generalisation.",
+      "chinese": "草稿称提醒必然让所有人出席改善，证据不够。两场十四十八，第二前提醒但主题不同、无未到者。可准确说提醒后数升但比较不能隔离作用，三答者提及支持可能助部分人。不能模糊成也许某事变化。数字可明确，原因普遍化需谨慎。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "EVIDENCE STRENGTH / MATCH THE WORDING",
+      "columns": [
+        "Evidence",
+        "Can state",
+        "Still uncertain"
+      ],
+      "rows": [
+        [
+          "Recorded counts",
+          "14 then 18",
+          "Cause of change"
+        ],
+        [
+          "3 comments",
+          "Some mention reminder",
+          "All learners"
+        ],
+        [
+          "Different topics",
+          "Possible other factor",
+          "Isolated effect"
+        ]
+      ],
+      "alt": "两场记录14后18可明确，原因未知；三人提提醒只指部分答者；主题不同为其他可能因素，未隔离提醒效应。"
+    },
+    "language": {
+      "explanation": "may/might/could、suggest、some/in this trial限定因果或范围，不是每个词前加possibly。对可靠记录可直接attendance rose from14to18，对解释用may have helped并给依据。definitely caused/all超出小比较，改为after说明时间先后不冒因果。specific uncertainty要说缺什么，如未调查未到者与主题不同，比“很多不确定”更可用。",
+      "examples": [
+        [
+          "Attendance rose from fourteen to eighteen.",
+          "到场由十四升十八。"
+        ],
+        [
+          "The reminder may have helped some respondents.",
+          "提醒可能帮部分答者。"
+        ],
+        [
+          "This comparison cannot isolate the cause.",
+          "此比较不能隔离原因。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句最好匹配证据？",
+        "choices": [
+          "The reminder definitely caused gains for all learners",
+          "Attendance rose after the reminder, but its separate effect is uncertain",
+          "Nothing can be said, even the recorded counts"
+        ],
+        "answer": 1,
+        "explanation": "记录数可明确，提醒前后时间关系可说，但主题等因素未排，不能断因果或全员。谨慎并非拒绝所有事实，而是把观察与解释强度分开。"
+      },
+      {
+        "prompt": "哪项是有用的不确定表达？",
+        "choices": [
+          "Possibly maybe something somehow",
+          "A promise that more data can never change the view",
+          "The topics differed and non-attendees weren't surveyed"
+        ],
+        "answer": 2,
+        "explanation": "主题和未到者信息是具体限制，说明为何无法隔离或泛化。空泛叠词不给读者可判断缺口，绝不改变观点也与证据导向相反。"
+      }
+    ],
+    "guided": {
+      "prompt": "把过强草稿修成报告，保十四十八、三人评论、主题不同和未到者没调查。对观察明确，对提醒可能作用限定，并提需补什么，别用一串maybe替代事实。",
+      "criteria": [
+        "观察解释分开",
+        "限定具体",
+        "未知有可补方向"
+      ],
+      "model": "Attendance rose from fourteen to eighteen after the reminder was introduced. Three respondents said it helped them plan, so it may have supported some participants. However, the sessions covered different topics and non-attendees were not surveyed. The comparison therefore cannot isolate the reminder's effect or support a claim about all learners. A further trial should track comparable sessions and ask about barriers among people who do not attend.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "口头先明确一项记录，再提出可能解释和具体限制，避免每句都含糊或一口断定。",
+      "criteria": [
+        "确定与未知各清楚",
+        "原因谨慎",
+        "限制有内容"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：阅读角换灯后两晚借书十二与十六本，两评论说灯好，但书展同时进行、未问未借者。写有限结论与补证方向，不把借书直接等于能力提升。",
+      "criteria": [
+        "新数据不偷指标",
+        "并行因素保留",
+        "结论范围适度"
+      ],
+      "model": "Loans rose from twelve to sixteen on the two evenings observed after the lamps changed. Two readers praised the lighting, which suggests it may have helped their experience. A book display was introduced at the same time, and non-borrowers weren't asked. We cannot isolate the lighting's effect or infer improved reading ability from loan counts. Further observation should separate those factors and include different users' reasons.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "关图回答：谨慎是否把记录数字也全部写成可能？after能否自动改成caused？核对不必与不能。明天写观察、解释、限制三句，再删空泛可能叠词并补具体缺口。也问some是否被无意扩大成all；证据范围会随词改变。精准不确定让读者知道哪里可靠哪里需补证，而不是整段含糊或过强保证。"
+  },
+  {
+    "id": "writing-expression-019",
+    "titleEnglish": "Revise Structure before Polishing Sentences",
+    "presentation": "illustrated",
+    "objectives": [
+      "按信息功能重排段落",
+      "修正连接逻辑并保留关键条件"
+    ],
+    "context": "虚构成人中心共享工作台提案。先改结构与推理，再改词句，不把加连接词当全部修订。",
+    "input": {
+      "type": "reading",
+      "title": "A Proposal with Its Pieces in the Wrong Order",
+      "english": "The draft begins with the price of a cupboard, jumps to a complaint about missing scissors, describes a trial, and only then reveals its main proposal: a shared materials station for evening classes. It repeats 'this will be useful' three times without explaining who will maintain the station. The final sentence says the trial will happen next month, but an earlier line makes it conditional on finding a volunteer.\nThe editor first moves the proposal to the opening. The next paragraph explains the practical problem: tutors lose preparation time searching for simple materials. A third section describes a two-week trial with a labelled cupboard and a sign-out sheet. The volunteer condition stays beside the trial plan, so the date is not presented as unconditional. The last section states what will be reviewed: missing items, preparation time and maintenance work.\nOnly after this structure is clear does the editor shorten repeated phrases. Adding 'therefore' between every original sentence would not solve the jump in topics or the unresolved condition. Revision begins with the reader's route through the argument, not just more impressive vocabulary.",
+      "chinese": "草稿价钱→缺剪刀→试点→才主张共享材料站，重复有用不说维护，日期又忘志愿者前提。编辑先主张再问题、两周有标签柜登记试点且保志愿者条件，末评缺件准备时间维护。结构清后删重复，乱加therefore不解跳题或条件。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "REVISION / A READER'S ROUTE",
+      "columns": [
+        "Order",
+        "Function",
+        "Key content"
+      ],
+      "rows": [
+        [
+          "1",
+          "Proposal",
+          "Shared materials station"
+        ],
+        [
+          "2",
+          "Reason",
+          "Time lost searching"
+        ],
+        [
+          "3",
+          "Trial / condition",
+          "2 weeks / volunteer"
+        ],
+        [
+          "4",
+          "Review",
+          "Items / time / upkeep"
+        ]
+      ],
+      "alt": "修订路线：先共享材料站主张，再寻找耗时原因，第三两周试点且志愿者为条件，第四评缺件时间维护。"
+    },
+    "language": {
+      "explanation": "结构修订先给每段写function，看读者何时知道主张、原因、计划与评估。连接词不能制造本不存在的因果，therefore前后需可支持。条件句应贴相关行动，if volunteer found不能丢到不显眼处后把日期当确定。删空重复时保留有用限制，最后才改词长短与句式。用明确维护责任比反复this is useful更有信息。",
+      "examples": [
+        [
+          "Begin with the proposal, then explain the problem.",
+          "先主张再问题。"
+        ],
+        [
+          "Keep the volunteer condition beside the trial plan.",
+          "志愿者前提贴试点计划。"
+        ],
+        [
+          "Review structure before polishing individual sentences.",
+          "先结构后单句。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "最先做哪项修订最有帮助？",
+        "choices": [
+          "Replace every word with a longer synonym",
+          "Move the proposal to the opening and group related information",
+          "Add therefore between all sentences"
+        ],
+        "answer": 1,
+        "explanation": "先让读者知道主张并把问题计划评估分组，解决主线。长同义词或满篇therefore不改变信息跳跃，连接词也不能代替实际逻辑。"
+      },
+      {
+        "prompt": "志愿者前提该怎样处理？",
+        "choices": [
+          "Remove it to make the plan sound certain",
+          "Keep it with the trial and make the date conditional",
+          "Hide it after declaring the trial already completed"
+        ],
+        "answer": 1,
+        "explanation": "试点能否启动依赖志愿者，应把条件邻接日期避免误承诺。删或藏会改变计划实质，修订不应为了流畅把尚未满足前提消失。"
+      }
+    ],
+    "guided": {
+      "prompt": "重写材料站提案，按主张、寻找耗时问题、两周试点且需志愿者、评估缺件时间维护四块。删空重复但保条件，不能把下月试点写成无条件已定。",
+      "criteria": [
+        "信息功能有序",
+        "条件与计划相邻",
+        "评估可核"
+      ],
+      "model": "I propose a shared materials station for evening classes because tutors currently lose preparation time searching for basic items. We could trial a labelled cupboard and sign-out sheet for two weeks next month, provided a volunteer agrees to maintain it. The review should track missing items, preparation time and upkeep work. This structure states the proposal, reason, conditional plan and measures without repeating that the idea is useful.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "先按原跳跃顺序口述，再按四块重述，比较听者能否复述主张和启动条件。",
+      "criteria": [
+        "主线可追踪",
+        "条件不丢",
+        "删重复不删信息"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：练习室预约提案草稿先写表颜色再抱怨冲突最后主张共享时段表，试两周须管理员同意。写清结构与评冲突数、登记耗时，不编已同意。",
+      "criteria": [
+        "新共享表主张先行",
+        "管理员前提明确",
+        "指标与问题对应"
+      ],
+      "model": "I propose a shared timetable for the practice room because overlapping bookings have caused confusion. We could trial it for two weeks if the administrator agrees to manage the entries. The design should identify the room, date and responsible contact rather than focus first on colour. At the end, we should review booking conflicts and recording time. Approval is still a condition, not something the draft can assume.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "不看图回答：加therefore能自动修好逻辑吗？删条件只为顺畅会改变什么？核对不能与计划确定程度。明天给自己段落写主张原因计划评估四标签，移动一段后再改词。也问维护者是否明确；没有责任只反复说有用仍难执行。结构修订应改善读者路线并保事实，不把流畅当作掩盖缺口的理由。"
+  },
+  {
+    "id": "writing-expression-020",
+    "titleEnglish": "Write and Revise a Balanced Proposal",
+    "presentation": "illustrated",
+    "objectives": [
+      "综合证据反方语气和结构写观点方案",
+      "按验收判据自查而非套唯一范文"
+    ],
+    "context": "B2综合任务：原创虚构成人中心安静学习区方案。提供证据卡与约束，开放表达可选不同立场但需准确用材料。",
+    "input": {
+      "type": "reading",
+      "title": "A Quiet Corner without Silencing the Whole Centre",
+      "english": "The adult centre is considering a quiet study corner during two evening sessions each week. Evidence card one reports twelve optional feedback forms: eight respondents wanted a quieter place to read, while four valued conversation after class. These forms are not a survey of every visitor. Card two says the back room has ten seats and can be used on Tuesdays and Thursdays from six to eight, subject to a volunteer being present. Card three notes that the main hall remains available for conversation, but the route to the back room needs clear signs.\nA draft proposal says, 'Everyone demands silence, so we will permanently make the whole centre quiet next week.' This exceeds both the evidence and the room arrangement. A stronger proposal could explain the limited trial, recognise the social value of conversation, preserve the volunteer condition and state how use will be reviewed. It might measure seat occupancy and ask both readers and social visitors about the arrangement. The proposal need not argue that quiet study is better for every person. Its task is to show whether a small, reversible use of one room can meet a reported need without erasing another group's purpose for visiting.",
+      "chinese": "两晚安静角提案：十二可选表八想静读四重社交非全体；后室十座周二四六至八但需志愿者；主厅仍聊天、后室路需牌。草稿全员要求全中心永久静音下周开始超证。好方案有限试、承认社交、保前提、评座占与双方反馈，非判静读人人更优。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "PROPOSAL / EVIDENCE AND BOUNDARIES",
+      "columns": [
+        "Source",
+        "Known",
+        "Boundary"
+      ],
+      "rows": [
+        [
+          "12 optional forms",
+          "8 quiet / 4 social",
+          "Not all visitors"
+        ],
+        [
+          "Back room",
+          "10 seats / Tue Thu",
+          "18:00–20:00"
+        ],
+        [
+          "Staffing",
+          "Volunteer needed",
+          "Not yet unconditional"
+        ],
+        [
+          "Main hall",
+          "Conversation stays",
+          "Clear route signs"
+        ]
+      ],
+      "alt": "证据：十二可选反馈八静四社交非全体；后室十座周二四十八至二十，需志愿者；主厅保聊天、需路牌。"
+    },
+    "language": {
+      "explanation": "综合提案以主张范围开头，再用准确证据支持，认真回应社交顾虑，给条件、评估与可逆性。eight of twelve respondents不等于everyone，could trial不等于will permanently。while/although让两需求并存，provided a volunteer说明启动前提。修订顺序先事实与范围，再结构逻辑、读者语气、词句；范文是一个合理答案，不强迫学习者持同一立场。",
+      "examples": [
+        [
+          "Eight of twelve respondents wanted a quieter area.",
+          "十二答者中八人想静区。"
+        ],
+        [
+          "The main hall could remain a social space.",
+          "主厅可保社交。"
+        ],
+        [
+          "We could trial one room, provided a volunteer is present.",
+          "志愿者在时可试一房。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "原草稿最主要的问题是什么？",
+        "choices": [
+          "It is too short to contain any meaning",
+          "It generalises twelve optional forms to everyone and expands a limited room option into a permanent whole-centre rule",
+          "It correctly preserves every condition"
+        ],
+        "answer": 1,
+        "explanation": "草稿把有限样本与两晚一房扩大到全员永久全中心，并漏志愿者条件。问题不只字数或正式程度，而是实质证据范围与方案边界被改。"
+      },
+      {
+        "prompt": "哪项最合理处理反方社交需要？",
+        "choices": [
+          "Declare conversation unimportant for everyone",
+          "Keep the main hall for conversation and include social visitors in the review",
+          "Assume the four respondents never visit"
+        ],
+        "answer": 1,
+        "explanation": "主厅保聊天与纳双方反馈回应真实需求，未把静读当普遍优。忽视四人或假定不来无依据，平衡方案要处理冲突而不是删掉不合自己主张的资料。"
+      }
+    ],
+    "guided": {
+      "prompt": "写给成人中心的平衡提案，含有限试行立场、十二表八四事实、十座周二四六至八且需志愿者、主厅社交回应、路牌和评估。可选不同建议，但不超证或删条件。",
+      "criteria": [
+        "证据范围准确",
+        "反方与条件保留",
+        "结构语气便于决策"
+      ],
+      "model": "I suggest a reversible trial of the back room as a quiet corner on Tuesdays and Thursdays from six to eight, provided a volunteer is present. Eight of twelve optional-form respondents requested quieter reading space, while four valued conversation; this is not everyone's view. The ten-seat room could address one need while the main hall remains social. Clear signs should separate the routes. We should review occupancy and feedback from both groups before deciding whether to continue.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "speaking": {
+      "prompt": "录一分钟提案，先立场再证据、反方、条件、评估；回听有没有把可选反馈或候选时段说成全员与永久。",
+      "criteria": [
+        "范围诚实",
+        "回应公平",
+        "行动与评估明确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：中心考虑周六一间六座小室练口语，十张可选卡六想小组四想自练，房十至十二可用需主持，主厅仍自练。写可逆方案与双方反馈评估，不沿用静音区或人数。",
+      "criteria": [
+        "新口语方案数据",
+        "六座时段主持前提",
+        "不同需求保留"
+      ],
+      "model": "I propose a short trial of the six-seat room for Saturday speaking practice from ten to twelve, if a host is available. Six of ten optional-card respondents preferred small groups, while four wanted independent practice. These views are limited to respondents, so the main hall should remain available for individual work. We should review room use and feedback from both groups before extending the arrangement, rather than treat one trial as a permanent rule for everyone.",
+      "words": [
+        60,
+        135
+      ]
+    },
+    "review": "闭书回答：十二可选表能否写成everyone？可用房间是否自动取消志愿者条件？核对不能与不能。明天用新材料写提案，按事实范围、反方、条件、结构、语气五项自查再修一次。也问结论是否允许试验结果改变决定；可逆方案应能继续、调整或停止。写作完成在于证据与行动一致且读者能判断，而非字数够或套完固定开头。"
+  }
+]

@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "证据：十二可选反馈八静四社交非全体；后室十座周二四十八至二十，需志愿者；主厅保聊天、需路牌。",
+  "columns" : [
+    "Source",
+    "Known",
+    "Boundary"
+  ],
+  "rows" : [
+    [
+      "12 optional forms",
+      "8 quiet \/ 4 social",
+      "Not all visitors"
+    ],
+    [
+      "Back room",
+      "10 seats \/ Tue Thu",
+      "18:00–20:00"
+    ],
+    [
+      "Staffing",
+      "Volunteer needed",
+      "Not yet unconditional"
+    ],
+    [
+      "Main hall",
+      "Conversation stays",
+      "Clear route signs"
+    ]
+  ],
+  "title" : "PROPOSAL \/ EVIDENCE AND BOUNDARIES",
+  "type" : "table"
+}

@@ -1,0 +1,549 @@
+[
+  {
+    "id": "writing-expression-011",
+    "titleEnglish": "Build a Point with a Reason and an Example",
+    "presentation": "illustrated",
+    "objectives": [
+      "组织观点原因例子形成段落",
+      "让例子真正支持中心观点"
+    ],
+    "context": "成人学习小组讨论是否课前给一个准备问题。虚构实例不声称教学研究证明。",
+    "input": {
+      "type": "reading",
+      "title": "One Question before the Session",
+      "english": "I think our discussion group should send one preparation question before each session. A clear question gives members a manageable starting point, especially when they are new to the topic. For example, before last week's story discussion, the organiser asked which character made the most surprising choice. I read with that question in mind and brought one sentence to explain my answer. This did not mean everyone needed to agree with me; it simply helped me begin speaking. Sending a full worksheet might create too much preparation for a casual group, so I would keep the task short. One question is a practical suggestion based on this experience, not proof that it will work equally well for every learner.",
+      "chinese": "作者建议每次课前发一个准备问题，有可控起点。上周故事人物选择问题帮助带一句答案开口，不需人人同意。整表可能负担重，保持短。是该经历的建议，非所有人效果证明。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "PARAGRAPH / POINT TO EXAMPLE",
+      "columns": [
+        "Part",
+        "Function",
+        "This case"
+      ],
+      "rows": [
+        [
+          "Point",
+          "Say your view",
+          "Send one question"
+        ],
+        [
+          "Reason",
+          "Explain why",
+          "Manageable start"
+        ],
+        [
+          "Example",
+          "Show a case",
+          "Story choice"
+        ],
+        [
+          "Limit",
+          "Keep scope",
+          "Not every learner"
+        ]
+      ],
+      "alt": "段落结构：观点发一个问题，原因可控起点，例上周故事选择，限制个人经历非全员效果证明。"
+    },
+    "language": {
+      "explanation": "point给中心主张，because或独立句解释reason，for example引具体情境支持，不是再重复同一句观点。例子应有谁何时做什么及与原因的关系，结尾可限定范围或提行动。I think明确立场但不能代替理由；个人经历可说明可行性，不自动成为所有学习者的普遍证据。避免每句都另开一个不相关论点。",
+      "examples": [
+        [
+          "I think we should send one question.",
+          "我认为应发一个问题。"
+        ],
+        [
+          "It gives new members a starting point.",
+          "给新人起点。"
+        ],
+        [
+          "For example, last week's question helped me prepare one answer.",
+          "例如上周问题帮我准备一答。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪例子最支持准备问题帮助开口？",
+        "choices": [
+          "The organiser owns a blue bag",
+          "A member prepared one answer using last week's story question",
+          "The room has a different wall colour"
+        ],
+        "answer": 1,
+        "explanation": "例子展示准备问题如何生成一个可说答案，直接支持起点理由。包与墙色即使真实也无关，具体不等于相关，写作应检查证据与中心的桥梁。"
+      },
+      {
+        "prompt": "哪项能作合适限定？",
+        "choices": [
+          "This single experience proves the method works for everyone",
+          "No one can disagree with my example",
+          "It helped in this case, but may not suit every learner equally"
+        ],
+        "answer": 2,
+        "explanation": "个人案例支持此处可行但不代表所有人效果。限定保留建议价值又避免以一例包办全体，不能把不同看法写成被禁止。"
+      }
+    ],
+    "guided": {
+      "prompt": "写支持课前一个问题的观点段，含明确主张、原因、上周故事实例及个人经历范围限定。让例子解释为什么有用，不只堆赞美或重复中心句。",
+      "criteria": [
+        "观点原因可辨",
+        "例子具体相关",
+        "范围不夸大"
+      ],
+      "model": "I think our group should send one preparation question before each session. It gives new members a manageable starting point. For example, last week's question about a character's choice helped me prepare one sentence and join the discussion. I would keep the task short rather than send a full worksheet. This experience supports a small trial, not a guarantee for every learner.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "用观点、因为、例如、限制四提示录建议，回听例子是否真正支持原因。",
+      "criteria": [
+        "结构连贯",
+        "实例有动作",
+        "语气适度"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：建议社区修理组先展示一件完成样品，原因新人理解目标；例上次灯具示范帮助看清步骤。写观点段，承认不同任务可能需不同示范，不沿用课前问题。",
+      "criteria": [
+        "修理组新主张",
+        "示范例与原因对应",
+        "不作普遍保证"
+      ],
+      "model": "I think the repair group should show one finished sample before practice. A visible result can help beginners understand the goal. For example, last month's lamp demonstration made the later steps easier for me to follow. The sample should match the task, and some activities may need a different kind of explanation. My experience supports trying this approach, not assuming it works for every repair.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "关图回答：具体但无关的墙色能支持开口原因吗？个人一例能否证明全员效果？核对不能与不能。明天给新观点写原因，再找能展示机制的例子，删一条无关细节。也问例子是否只重复主张；有谁、何时、怎么做会更有说服力。好段落让观点到例子的关系可追踪，并知道结论适用到哪里。"
+  },
+  {
+    "id": "writing-expression-012",
+    "titleEnglish": "Explain a Problem Politely and Ask for a Fix",
+    "presentation": "paged",
+    "objectives": [
+      "区分事实影响与所求行动",
+      "以具体礼貌请求代替责备猜测"
+    ],
+    "context": "虚构课程预约确认不一致，写给社区中心工作人员。不涉及真实订单或要求财务承诺。",
+    "input": {
+      "type": "reading",
+      "title": "Two Different Room Numbers",
+      "english": "Hello, I booked a place in Tuesday's drawing workshop. The confirmation email says Room Five, but the timetable at the centre lists Room Two for the same ten-o'clock session. I am a new visitor, so the difference makes it difficult to know where to go. Could you confirm the correct room and update whichever notice is out of date? I have kept the original confirmation in case it helps you check the booking. I realise plans can change, and I am not sure which source is current. I would appreciate a reply before Tuesday morning so that I can arrive at the right place. Thank you for your help.",
+      "chinese": "预约周二十点绘画，邮件五室中心表二室，同场不一致，新客不知去处。请求确认并更新过期通知，可供原件，理解可能变化未知哪个现行，希望周二上午前回。"
+    },
+    "language": {
+      "explanation": "问题说明先具体事实两来源时间，再说影响，不把you always…等动机责备当证据。Could you confirm/update…?给可执行请求，before Tuesday morning说明合理时限。I am not sure which…保留未知，不预判哪方错。礼貌不是淡化问题，清楚房间差异与需要答案比夸张愤怒更便于处理；无需加入真实账户资料来练习。",
+      "examples": [
+        [
+          "The email says Five, but the timetable lists Two.",
+          "邮件五室但表二室。"
+        ],
+        [
+          "Could you confirm the correct room?",
+          "能确认正确房间吗？"
+        ],
+        [
+          "I'm not sure which source is current.",
+          "不知哪个来源现行。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪句把问题写得具体而不猜动机？",
+        "choices": [
+          "You never care about any visitor",
+          "The email says Room Five, while the timetable lists Room Two for the same session",
+          "Everything is wrong with no details"
+        ],
+        "answer": 1,
+        "explanation": "两来源同场具体差异可检查，没有推断对方不关心。笼统一切错误不给可操作信息，情绪强度不能代替事实、时间与对象。"
+      },
+      {
+        "prompt": "哪个请求最有助解决？",
+        "choices": [
+          "Confirm the correct room and update the outdated notice before the visit",
+          "Promise every future event will be perfect",
+          "Ignore all notices and guess"
+        ],
+        "answer": 0,
+        "explanation": "确认房间与更新旧通知直接对应影响，时限是到访前。要求永远完美不可具体核验，猜测又不解决差异；请求应与问题范围相称。"
+      }
+    ],
+    "guided": {
+      "prompt": "给中心写礼貌问题消息，含周二十点两房间来源、对新客影响、确认与更新请求、回复时限和原件可协助。不要指责动机或擅判哪份一定错。",
+      "criteria": [
+        "事实影响行动分开",
+        "礼貌而具体",
+        "未知状态保留"
+      ],
+      "model": "Hello, my confirmation for Tuesday's ten-o'clock drawing session says Room Five, but the centre timetable lists Room Two. As a new visitor, I don't know which room to use. Could you confirm the current room and update the outdated notice before Tuesday morning? I can provide the original confirmation if useful. I understand plans may change and appreciate your help.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "模拟向工作人员口述问题，先事实再影响最后请求，不用always/never猜对方态度。",
+      "criteria": [
+        "差异可核对",
+        "语气自然",
+        "请求明确"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：工作坊设备清单邮件要自带耳机、网页说现场提供，周五两点同场。写咨询影响与明确请求，周四前需答，不沿用房号差异或编赔偿要求。",
+      "criteria": [
+        "新设备来源冲突",
+        "截止有用途",
+        "不预判责任"
+      ],
+      "model": "Hello, the email for Friday's two-o'clock workshop asks us to bring headphones, while the webpage says they are provided. I need to know whether to arrange a pair before attending. Could you confirm the current requirement by Thursday and update the other source if necessary? I don't know which notice is newer, so I'd appreciate your clarification.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "不看文回答：问题说明为何要给两个来源和同一时段？礼貌是否意味着不提影响？核对便于核对与不是。明天写新问题按事实、影响、请求、时限四块，再删动机猜测。也问请求是否能被明确完成；“改好一切”太泛。具体且克制的表达让收件人知道要查什么、何时回复，而不需要夸大问题。"
+  },
+  {
+    "id": "writing-expression-013",
+    "titleEnglish": "Replace Repetition and Vague References",
+    "presentation": "dialogue",
+    "objectives": [
+      "用具体名词动词修订含糊表达",
+      "在减少重复时保持所指清楚"
+    ],
+    "context": "阅读虚构同事修改活动通知的记录。不是所有重复都要删，关键信息可明确重述。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Writer — Sol",
+        "b": "Editor — Mae"
+      },
+      "turns": [
+        [
+          "a",
+          "My draft says: 'Please send the thing to them soon. It is important because the important thing needs it.' I can see it is vague, but I don't want the message to become long.",
+          "草稿thing/them/soon重复含糊，想清楚不长。"
+        ],
+        [
+          "b",
+          "Start by naming the object, receiver and time. What exactly should be sent, to whom and by when? Clear nouns may add a few words but save a second message.",
+          "先具体对象接收者截止，名词多几字省追问。"
+        ],
+        [
+          "a",
+          "I mean the revised seating plan. It should go to the event volunteers by Thursday at noon, so they can arrange twenty chairs before Friday's workshop.",
+          "修订座位图周四中午给志愿者，周五活动前排二十椅。"
+        ],
+        [
+          "b",
+          "Then write that. You can use they after you name the volunteers, but don't put two possible groups before the pronoun if it would confuse the reader.",
+          "就写；点名后可they，别两组前置难分。"
+        ],
+        [
+          "a",
+          "So I should remove empty repetition, not every repeated key term. The seating plan may need its full name again in the final request.",
+          "删空重复非所有关键词，末请求可重复图名。"
+        ],
+        [
+          "b",
+          "Exactly. A shorter message is useful only if its action and references stay clear. Read it once from the receiver's point of view before sending.",
+          "短前提行动所指清楚，发前换读者看。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "thing/it/them/soon在缺前文时信息不足，改成revised seating plan、event volunteers、by Thursday noon能行动。删重复important不等于删所有名词，关键术语重复可防含糊。代词需清楚先行对象，尤其两个复数组同现后they可能歧义。修订应问谁做什么何时为何，优先意义，再追求简洁，不把句子削成电报式谜语。",
+      "examples": [
+        [
+          "Send the revised seating plan to the volunteers by Thursday noon.",
+          "周四中午前发修订座位图给志愿者。"
+        ],
+        [
+          "They need it to arrange twenty chairs.",
+          "他们用它排二十椅。"
+        ],
+        [
+          "Repeat the key term if the pronoun would be unclear.",
+          "代词不清时重复术语。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪个修订最清楚？",
+        "choices": [
+          "Send it to them soon for the thing",
+          "Send the revised seating plan to the event volunteers by Thursday noon",
+          "Important importance is very important"
+        ],
+        "answer": 1,
+        "explanation": "明确对象接收者和截止，能执行。删到只剩it/them/soon仍需读者猜，形容重要的重复也不能替代实际请求信息。"
+      },
+      {
+        "prompt": "是否必须删每个重复名词？",
+        "choices": [
+          "Yes, any repeated noun is always wrong",
+          "Yes, replace every noun with it",
+          "No, repeating a key term can prevent ambiguity"
+        ],
+        "answer": 2,
+        "explanation": "有时明确重复座位图比代词更清楚，尤其多对象同现。目标是去空泛重复并保意义，不是机械统计重复词或把所有名词改it。"
+      }
+    ],
+    "guided": {
+      "prompt": "将含糊草稿重写为给同事的具体请求，含修订座位图、志愿者、周四中午、周五前二十椅用途。可以用清楚代词，但不能牺牲对象或截止只求短。",
+      "criteria": [
+        "动作对象接收者齐",
+        "具体截止用途",
+        "代词清楚"
+      ],
+      "model": "Please send the revised seating plan to the event volunteers by Thursday at noon. They need the plan to arrange twenty chairs before Friday's workshop. Use the revised version rather than the earlier layout in the folder. If any part of the seating plan is unclear, please ask before forwarding it so the volunteers receive a usable instruction.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "先口述含糊请求，再用谁、什么、何时、用途四问补清，录前后比较所需追问。",
+      "criteria": [
+        "修订意义明确",
+        "重复有判断",
+        "代词可识别"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境草稿“Bring the stuff there later; they need it”。已知是三副练习耳机、周二九点B室、十二人培训主持人收。写具体消息，保数量对象不自行增加地点。",
+      "criteria": [
+        "新物件三副",
+        "时间地点明确",
+        "接收者用途"
+      ],
+      "model": "Please bring three practice headsets to Room B by nine on Tuesday. The host of the twelve-person training session will collect them there before the activity begins. Label the headsets as practice equipment so they are not mixed with visitors' own devices. This version names the objects, destination, deadline and receiver instead of relying on stuff, there and later.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "合记录回答：删词越多一定越清楚吗？关键名词重复有时能防什么？核对不一定与歧义。明天给新请求圈thing/it/they/soon，逐项问读者是否知道所指和时间，再补必要名词。也问是否空泛强调important而不说行动；用具体对象和期限替代。修订的完成是接收者少猜且能做，不是单看字数减少。"
+  },
+  {
+    "id": "writing-expression-014",
+    "titleEnglish": "Summarize Notes without Changing the Measure",
+    "presentation": "illustrated",
+    "objectives": [
+      "从多条资料筛选关键要点",
+      "保留数据单位范围与未测内容"
+    ],
+    "context": "虚构成人工作坊反馈笔记。练总结不是写调查研究报告，样本数字不代表全体学习者。",
+    "input": {
+      "type": "reading",
+      "title": "Notes after a Three-Session Trial",
+      "english": "The organiser's notes cover three evening writing sessions. Attendance was ten, twelve and eleven at the respective meetings. Eight people returned a feedback card after the final session; six wanted more time for pair discussion and two preferred more individual writing. The cards were optional, so they do not represent every attendee. The tutor also noted that the last exercise was often rushed. No language test was given, and the notes do not measure learning gains. A concise summary should bring together the attendance pattern, the main feedback preference and the practical timing issue. It should not add the three attendance numbers and call the result thirty-three different learners, because some people came more than once. A possible next step is to adjust discussion time in a further trial.",
+      "chinese": "三次晚写作到场10/12/11，末次八人可选卡六想多双人讨论二想独写，非全体。教师记末练常赶，没测语言效果。摘要抓出席模式偏好时间问题，不把33人次说独立人，后可试调讨论。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "WRITING TRIAL / NOTES TO SUMMARY",
+      "columns": [
+        "Measure",
+        "Result",
+        "Limit"
+      ],
+      "rows": [
+        [
+          "Session attendance",
+          "10 / 12 / 11",
+          "Repeat people possible"
+        ],
+        [
+          "Optional cards",
+          "8 returned",
+          "Not all attendees"
+        ],
+        [
+          "Preference",
+          "6 pair / 2 solo",
+          "Respondents only"
+        ],
+        [
+          "Learning gains",
+          "Not measured",
+          "No test"
+        ]
+      ],
+      "alt": "三次到场10/12/11可重复；八张可选卡，六双人二独写，仅答者；无测试不测学习效果。"
+    },
+    "language": {
+      "explanation": "摘要先选与目的相关要点，再合并重复细节，保留attendance/feedback/learning gains不同指标。six of eight respondents不是six of all learners，optional限制代表性。a possible next step表示建议非已经证明有效，while可对比六人与两人偏好。压缩可删不重要例子，但不能删单位、分母和未测说明，否则简短会变成不准确。",
+      "examples": [
+        [
+          "Attendance varied between ten and twelve per session.",
+          "每场到场在十至十二间。"
+        ],
+        [
+          "Six of eight respondents preferred more pair discussion.",
+          "八答者中六人偏好多双人讨论。"
+        ],
+        [
+          "Learning gains were not measured.",
+          "未测学习增益。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "哪个摘要数据表述准确？",
+        "choices": [
+          "Thirty-three different learners were proven to attend",
+          "All attendees demanded pair work",
+          "Six of eight optional-card respondents wanted more pair discussion"
+        ],
+        "answer": 2,
+        "explanation": "六/八是可选卡答者偏好，不能扩为全员。10+12+11为人次且可重复，不证明独立人数；总结必须保指标与分母。"
+      },
+      {
+        "prompt": "哪项适合作为谨慎下一步？",
+        "choices": [
+          "Try adjusting discussion time and observe the next round",
+          "Declare language gains already proven",
+          "Remove all individual writing because two preferred it"
+        ],
+        "answer": 0,
+        "explanation": "时间问题与多数答者偏好支持进一步试调，不是效果已证。仍有两人偏独写，不能把少数意见反向读成删独写的依据。"
+      }
+    ],
+    "guided": {
+      "prompt": "写给组织者的摘要，含到场范围、八卡六二偏好、末练赶与没测学习增益，再提一谨慎下一步。不要把人次当独立人数或调查答者当全员。",
+      "criteria": [
+        "关键点集中",
+        "指标分母保留",
+        "建议区别结果"
+      ],
+      "model": "Attendance ranged from ten to twelve per session across the three meetings. Of eight optional-card respondents, six wanted more pair discussion and two preferred more individual writing; these cards do not represent everyone. The tutor noted that the final exercise was often rushed. No learning gains were measured. A further trial could adjust discussion time and check whether the timing problem improves.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "看笔记一分钟总结，只选三关键点并明确一项没测，不照读所有数字。",
+      "criteria": [
+        "筛选有目的",
+        "范围准确",
+        "不填未测结论"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：两次摄影课到场9/13，五张可选反馈四想多示范一想多练，无技能测试。写摘要与试调建议，不把22人次当独立人或五人代表全体。",
+      "criteria": [
+        "新数据指标正确",
+        "反馈样本限制",
+        "改进仍待试"
+      ],
+      "model": "The two photography sessions recorded nine and thirteen attendances, not necessarily twenty-two different people. Five optional feedback cards were returned: four requested more demonstrations and one more practice. The sample cannot represent all attendees, and no skills test measured improvement. The next session could trial a different demonstration-to-practice balance, then collect evidence about timing and participation.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "遮表回答：33可否叫33独立学员？六人偏好分母是谁？核对不能与八答者。明天总结新三条笔记，给每个数写单位和分母，再删一无关细节。也问无测试能否写学习显著提升；不能。摘要既要筛选也要保关键限制，短不是唯一目标，信息与证据范围仍需经得起回查。"
+  },
+  {
+    "id": "writing-expression-015",
+    "titleEnglish": "Write a Usable Work Explanation",
+    "presentation": "paged",
+    "objectives": [
+      "组织工作说明的目的现状步骤与求助",
+      "用准确条件让同事知道何时完成"
+    ],
+    "context": "虚构成人培训资料准备任务。示例文件均为合成内容，不读取真实组织资料。",
+    "input": {
+      "type": "reading",
+      "title": "Prepare the Participant Pack",
+      "english": "This note explains how to prepare the participant pack for Friday's fictional workshop. The pack contains the agenda, two practice sheets and a feedback card. Use the folder labelled Final Practice Pack, not the earlier draft. First, check that the agenda shows the ten-o'clock start. Then make twelve copies of each item and place one of each in every pack. If the printer produces unreadable pages, stop and tell the organiser rather than include them. The task is complete when all twelve packs contain four readable items. Leave them on the training table by Thursday at four and message the organiser. This note states the purpose, source, steps, exception and completion check, so another person can follow it without guessing which version or quantity is intended.",
+      "chinese": "周五虚构培训包含议程两练习纸反馈卡四件，取Final Practice Pack非早稿。查十点、各印十二每包各一；印不清停告组织者。十二包四件清楚才完成，周四四点留培训桌并通知。目的来源步骤例外完成都明确。"
+    },
+    "language": {
+      "explanation": "工作说明先交付物与目的，再列版本、数量、顺序、异常和完成标准。one of each避免误把十二份随机堆包，by Thursday at four明确截止，when all twelve…定义验收。if unreadable给停下求助条件，不用模糊just finish somehow。语言可短句，不需复杂词；清楚版本和完成信号能避免做了操作却交付物不满足要求。",
+      "examples": [
+        [
+          "Use the folder labelled Final Practice Pack.",
+          "用Final Practice Pack文件夹。"
+        ],
+        [
+          "Place one of each item in every pack.",
+          "每包每项各一。"
+        ],
+        [
+          "Stop if the pages are unreadable.",
+          "页不清就停。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "每包应含多少件？",
+        "choices": [
+          "Only the agenda",
+          "Four: agenda, two practice sheets and feedback card",
+          "Twelve copies of only the old draft"
+        ],
+        "answer": 1,
+        "explanation": "议程一、练习纸二、反馈卡一共四，每项各一，十二指包数及每项印数。工作说明读写要分物品种类数量和总包数，不能见十二就每包十二。"
+      },
+      {
+        "prompt": "哪项定义实际完成？",
+        "choices": [
+          "The printer was switched on",
+          "Someone opened any folder",
+          "Twelve packs each contain four readable items and are left by the deadline"
+        ],
+        "answer": 2,
+        "explanation": "完成靠交付物数量内容可读与放置期限，开机或打开文件是动作非结果。说明应使接手者能自行核，而不是靠感觉忙过就结束。"
+      }
+    ],
+    "guided": {
+      "prompt": "给代班同事写可执行说明，含四件包、正确最终文件夹、十二包、先核十点、不可读停告、周四四点放培训桌并通知。用自己的组织，不省异常和完成标准。",
+      "criteria": [
+        "版本数量明确",
+        "顺序异常完整",
+        "完成期限可核"
+      ],
+      "model": "Prepare twelve packs for Friday's workshop using Final Practice Pack. Check that the agenda starts at ten. Each pack needs one agenda, two practice sheets and one feedback card. Stop and tell the organiser if any page is unreadable. Check all twelve packs contain four clear items, leave them on the training table by four on Thursday and send a completion message.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "speaking": {
+      "prompt": "模拟交接说明，接手者问哪版、多少、何时、何谓完成，录答案检查是否都明确。",
+      "criteria": [
+        "交付物清楚",
+        "异常不猜",
+        "结果可验证"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：周二摄影课需八套合成样图，每套三张与一说明，取Approved Samples，周一三点放B桌，缺图问主持。写新工作说明，别沿用十二包和周五议程。",
+      "criteria": [
+        "八套四件",
+        "版本地点期限",
+        "缺件分支与完成"
+      ],
+      "model": "Prepare eight sets for Tuesday's photography class from Approved Samples. Each set needs three synthetic pictures and one instruction sheet. Check every file opens before printing. If a sample is missing, ask the host rather than substitute private material. The task is complete when all eight sets contain four readable items. Leave them on Table B by three on Monday and notify the host.",
+      "words": [
+        50,
+        115
+      ]
+    },
+    "review": "不看说明回答：开过打印机是否等于完成？版本与数量缺失会让接手者猜什么？核对不等于与用哪版做多少。明天为合成小任务写目的、来源、步骤、异常、完成五块，再请同伴复述。也问每包四件与十二包是否分清；数量层级要准确。工作写作的验收是交付物满足条件并能被核对，而不只是列出自己做过的动作。"
+  }
+]
