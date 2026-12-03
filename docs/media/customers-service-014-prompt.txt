@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "替代对照：原周六初级满；A周日初级保关键等级需核时间，B周六中级不符本顾客等级；不合可查候补但不保证名额。",
+  "columns" : [
+    "Option",
+    "Level \/ day",
+    "Fit to stated need"
+  ],
+  "rows" : [
+    [
+      "Original group",
+      "Beginner \/ Saturday",
+      "Full"
+    ],
+    [
+      "Alternative A",
+      "Beginner \/ Sunday",
+      "Keeps essential level \/ check time"
+    ],
+    [
+      "Alternative B",
+      "Intermediate \/ Saturday",
+      "Wrong level for this customer"
+    ],
+    [
+      "Waiting-list process",
+      "Ask if options don't suit",
+      "No guarantee of a place"
+    ]
+  ],
+  "title" : "MATCH THE CUSTOMER'S PRIORITY",
+  "type" : "table"
+}

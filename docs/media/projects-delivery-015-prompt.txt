@@ -1,0 +1,36 @@
+Original teaching diagram brief
+{
+  "alt" : "风险表：周五取件可能不可，触发周三午仍未确认，协调人问印负责人并评先电子，需可用文件及清楚通知；当前终核文字仍可做。",
+  "columns" : [
+    "Field",
+    "Agreed information"
+  ],
+  "rows" : [
+    [
+      "Risk",
+      "Friday collection may be unavailable"
+    ],
+    [
+      "Trigger",
+      "Still unconfirmed Wed noon"
+    ],
+    [
+      "Owner",
+      "Coordinator"
+    ],
+    [
+      "Response",
+      "Ask print lead \/ assess digital-first"
+    ],
+    [
+      "Digital option checks",
+      "Usable file + clear visitor message"
+    ],
+    [
+      "Can continue now",
+      "Final text review"
+    ]
+  ],
+  "title" : "BOOKLET DELIVERY RISK RESPONSE",
+  "type" : "table"
+}

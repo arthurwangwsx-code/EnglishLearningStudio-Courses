@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/careers-interviews-011.png",
+  "byteCount" : 103302,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 990,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/careers-interviews-011-prompt.txt",
+  "sha256" : "199dfdfd913421fcddc3505ee57a7c1926e694968669ef6224c841295656455e",
+  "sourceData" : "careers-interviews-b1.json",
+  "width" : 900
+}

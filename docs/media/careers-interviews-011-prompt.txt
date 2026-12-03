@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "经历结构表：欢迎室临开不可用，任务保到访信息一致，个人收旧标问统一确认更新并通知两助手，结果本班指向一致，学会多点更新前先核统一信息。",
+  "columns" : [
+    "Part",
+    "Relevant detail"
+  ],
+  "rows" : [
+    [
+      "Situation",
+      "Welcome room unavailable before opening"
+    ],
+    [
+      "Task",
+      "Keep arrival information consistent"
+    ],
+    [
+      "Action",
+      "Retire old details \/ get confirmed message \/ brief helpers"
+    ],
+    [
+      "Result + learning",
+      "Same directions \/ confirm once before updating points"
+    ]
+  ],
+  "title" : "LENA'S EXPERIENCE \/ ORGANISING THE STORY",
+  "type" : "table"
+}

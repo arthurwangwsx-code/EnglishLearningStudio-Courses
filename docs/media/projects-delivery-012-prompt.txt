@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "三选项表：周五八已核保首发日期但缩范围需标清，周二十二保全范围但延期需谈影响，问另一编辑只可能增容量需核时间交接责任。",
+  "columns" : [
+    "Option",
+    "Keeps",
+    "Needs \/ consequence"
+  ],
+  "rows" : [
+    [
+      "8 checked on Friday",
+      "Friday first release",
+      "Smaller scope \/ label clearly"
+    ],
+    [
+      "12 on Tuesday",
+      "Full planned collection",
+      "Later date \/ discuss impact"
+    ],
+    [
+      "Ask another editor",
+      "Possible extra capacity",
+      "Availability + briefing + ownership"
+    ]
+  ],
+  "title" : "BOOKLET OPTIONS \/ GIVEN TEAM ESTIMATES",
+  "type" : "table"
+}

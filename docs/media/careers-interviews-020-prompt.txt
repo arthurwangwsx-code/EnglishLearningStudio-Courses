@@ -1,0 +1,36 @@
+Original teaching diagram brief
+{
+  "alt" : "Sora职业对话图：两年办公支持，个人动作与负责批准区分；现会表短报，长报与短讲需发展；问记录批准首月结果，可提有核源人动作清更新作为目标。",
+  "columns" : [
+    "Part",
+    "What to make clear"
+  ],
+  "rows" : [
+    [
+      "Background",
+      "2 years \/ office support"
+    ],
+    [
+      "Example",
+      "Own actions + lead's approval distinct"
+    ],
+    [
+      "Current skills",
+      "Lists + short updates"
+    ],
+    [
+      "Development",
+      "Longer reports + presentation feedback"
+    ],
+    [
+      "Role questions",
+      "Records \/ approval \/ first-month result"
+    ],
+    [
+      "Possible goal",
+      "Reviewed updates \/ sources + owners + actions"
+    ]
+  ],
+  "title" : "SORA'S CAREER CONVERSATION MAP",
+  "type" : "table"
+}

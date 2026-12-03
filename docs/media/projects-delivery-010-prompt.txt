@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "周三十二资源卡进度：八已核可排，三周四核文字，一标题今天问作者周四午前回；八可用与四未完分开，不照抄周一全草稿状态。",
+  "columns" : [
+    "Current state",
+    "Count",
+    "Next action"
+  ],
+  "rows" : [
+    [
+      "Checked",
+      "8",
+      "Move to layout now"
+    ],
+    [
+      "Wording checks pending",
+      "3",
+      "Check Thursday"
+    ],
+    [
+      "Title clarification pending",
+      "1",
+      "Ask today \/ reply Thu noon"
+    ],
+    [
+      "Total",
+      "12",
+      "Keep8 ready \/4 unfinished separate"
+    ]
+  ],
+  "title" : "RESOURCE CARDS \/ WEDNESDAY UPDATE",
+  "type" : "table"
+}

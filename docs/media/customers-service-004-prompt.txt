@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构咨询台表：周一至五九点到十七点，周六十点到十四点，周日关闭；周六十五点不在服务时段。",
+  "columns" : [
+    "Day",
+    "Open",
+    "Close"
+  ],
+  "rows" : [
+    [
+      "Monday–Friday",
+      "09:00",
+      "17:00"
+    ],
+    [
+      "Saturday",
+      "10:00",
+      "14:00"
+    ],
+    [
+      "Sunday",
+      "Closed",
+      "Closed"
+    ]
+  ],
+  "title" : "FICTIONAL COURSE ADVICE DESK HOURS",
+  "type" : "table"
+}

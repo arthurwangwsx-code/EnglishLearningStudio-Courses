@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "报价范围表：印百份与箱送前台包含，接箱人待定；设计、分放桌、回收余份不含，需则另问可用费用安排。",
+  "columns" : [
+    "Action",
+    "Included?",
+    "Question \/ owner"
+  ],
+  "rows" : [
+    [
+      "Print100 copies",
+      "Yes",
+      "Agreed file supplied"
+    ],
+    [
+      "Box to venue reception",
+      "Yes",
+      "Who receives it?"
+    ],
+    [
+      "Design leaflet",
+      "No",
+      "Separate task"
+    ],
+    [
+      "Place on visitor tables",
+      "No",
+      "Ask availability + price"
+    ],
+    [
+      "Collect unused copies",
+      "No",
+      "Arrange separately if needed"
+    ]
+  ],
+  "title" : "LEAFLET QUOTE \/ INCLUDED SCOPE",
+  "type" : "table"
+}

@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "三周故事册里程碑：第一周清单完整作者确认，第二周草稿有文字与图位置，第三周核完可印最终文件；日期到不等于成果达成。",
+  "columns" : [
+    "When",
+    "Milestone result",
+    "Check"
+  ],
+  "rows" : [
+    [
+      "Week1",
+      "Story list complete",
+      "Authors confirmed"
+    ],
+    [
+      "Week2",
+      "Draft booklet",
+      "Text + picture positions"
+    ],
+    [
+      "Week3",
+      "Final printing file",
+      "Checks complete"
+    ]
+  ],
+  "title" : "STORY BOOKLET \/ MILESTONE RESULTS",
+  "type" : "table"
+}

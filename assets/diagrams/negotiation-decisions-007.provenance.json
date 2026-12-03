@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/negotiation-decisions-007.png",
+  "byteCount" : 108457,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 1155,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/negotiation-decisions-007-prompt.txt",
+  "sha256" : "e1b42eda3bb8f5f914603db07b11238f46d6657d247e1aa6f3a63d647f351a77",
+  "sourceData" : "negotiation-decisions-a2.json",
+  "width" : 900
+}

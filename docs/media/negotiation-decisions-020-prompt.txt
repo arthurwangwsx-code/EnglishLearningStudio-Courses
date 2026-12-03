@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "四十包决策表：A八十周三送前台需团队接收人交接，B七十通常周四但九点前及支持含时不清；必要周四九点前可用不能被低价替代，记成本范围理由负责人条件回复。",
+  "columns" : [
+    "Offer",
+    "Stated total \/ scope",
+    "Open point"
+  ],
+  "rows" : [
+    [
+      "A",
+      "80 \/ Wed reception delivery",
+      "Team receiving contact + handover"
+    ],
+    [
+      "B",
+      "70 \/ normally Thursday",
+      "Before09:00? Support meaning + hours?"
+    ],
+    [
+      "Essential condition",
+      "Usable before Thu09:00",
+      "Not replaced by low price"
+    ],
+    [
+      "Decision record",
+      "Cost + scope + reason + owner",
+      "Confirm conditions \/ record reply"
+    ]
+  ],
+  "title" : "40 MATCHING PACKS \/ NEEDED THU BEFORE09:00",
+  "type" : "table"
+}

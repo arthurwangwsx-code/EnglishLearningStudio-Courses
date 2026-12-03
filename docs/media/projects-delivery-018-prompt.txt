@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "复盘行动表：房修正晚一天先查原请求；可能回人不清则未来点人回时；终核窗口压缩则早核房名；负责人下次开工核请求及审序执行。",
+  "columns" : [
+    "Record \/ question",
+    "Action",
+    "Owner \/ check"
+  ],
+  "rows" : [
+    [
+      "Room corrections one day late",
+      "Check original request wording",
+      "Coordinator \/ now"
+    ],
+    [
+      "Reply ownership may be unclear",
+      "Name input owner + reply time",
+      "Coordinator \/ next request"
+    ],
+    [
+      "Final review window compressed",
+      "Compare room names earlier",
+      "Reviewer \/ next plan"
+    ],
+    [
+      "Are actions being used?",
+      "Check request + review schedule",
+      "Lead \/ next kickoff"
+    ]
+  ],
+  "title" : "RETROSPECTIVE \/ FACTS TO FOLLOW-UP",
+  "type" : "table"
+}

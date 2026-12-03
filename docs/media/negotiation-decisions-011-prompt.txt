@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "立场需求表：买方周六为了接核且客户台有人，供方周四为了司机路线；可查周四关台后或周五同事接，未确认不保证。",
+  "columns" : [
+    "Side",
+    "Stated position",
+    "Need behind it"
+  ],
+  "rows" : [
+    [
+      "Buyer",
+      "Saturday delivery",
+      "Receive + check \/ desk stays staffed"
+    ],
+    [
+      "Supplier",
+      "Thursday route",
+      "Available driver + workable route"
+    ],
+    [
+      "Possible alternatives",
+      "Thu after closing \/ Fri colleague",
+      "Check both before promising"
+    ]
+  ],
+  "title" : "POSITION \/ NEED \/ OPTION TO CHECK",
+  "type" : "table"
+}

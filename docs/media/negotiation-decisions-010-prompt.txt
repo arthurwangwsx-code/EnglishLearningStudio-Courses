@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "同规格十二包报价：A总二十五周四送，B二十三周四自取需团队出行，C二十四周六送太晚，需求周五前。",
+  "columns" : [
+    "Offer",
+    "Stated total",
+    "Timing \/ method"
+  ],
+  "rows" : [
+    [
+      "A",
+      "20+5 =25",
+      "Thursday delivery"
+    ],
+    [
+      "B",
+      "23 \/ no collection charge",
+      "Thursday collection \/ team trip"
+    ],
+    [
+      "C",
+      "22+2 =24",
+      "Saturday delivery \/ too late"
+    ]
+  ],
+  "title" : "12 MATCHING PACKS \/ NEEDED BEFORE FRIDAY",
+  "type" : "table"
+}

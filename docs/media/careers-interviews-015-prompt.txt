@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "Sana行为故事表：标签与迎讲者重叠，核截止说两拼写未决，约先迎讲者同事核名，后完成两任务赶约定用途，反思想更早标重叠。",
+  "columns" : [
+    "Part",
+    "Evidence in the story"
+  ],
+  "rows" : [
+    [
+      "Situation",
+      "Labels + arriving speaker overlap"
+    ],
+    [
+      "Clarification",
+      "Check deadline \/ name2 open spellings"
+    ],
+    [
+      "Action",
+      "Agree welcome first \/ colleague checks names"
+    ],
+    [
+      "Result",
+      "Both ready before agreed use times"
+    ],
+    [
+      "Reflection",
+      "Flag overlaps earlier next time"
+    ]
+  ],
+  "title" : "SANA'S PRIORITY EXAMPLE",
+  "type" : "table"
+}

@@ -1,6 +1,7 @@
 import AppKit
 import CryptoKit
 import Foundation
+import ImageIO
 
 // Original code-drawn teaching tables. Data comes from each authored lesson;
 // these are instructional diagrams, not photographs or edits of user images.
@@ -24,7 +25,24 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
         let isMap = diagramType == "map"
         let isComposition = diagram["type"] as? String == "composition"
         let isBars = diagramType == "bars"
-        let width = 900, height = (isMap || isComposition || isBars) ? 900 : 165 + (cells.count + 1) * 160
+        let cellWidth = 836.0 / Double(columns.count)
+        func measuredHeight(_ text: String, size: CGFloat, bold: Bool = false) -> CGFloat {
+            let paragraph = NSMutableParagraphStyle(); paragraph.lineBreakMode = .byWordWrapping
+            let attributes: [NSAttributedString.Key:Any] = [
+                .font:NSFont.systemFont(ofSize:size,weight:bold ? .semibold : .regular),
+                .paragraphStyle:paragraph]
+            return ceil((text as NSString).boundingRect(
+                with:CGSize(width:cellWidth-26,height:CGFloat.greatestFiniteMagnitude),
+                options:[.usesLineFragmentOrigin],attributes:attributes).height)
+        }
+        var rowHeight = 160
+        if diagramType == "table" {
+            let bodyHeight = cells.flatMap({ $0 }).map({ measuredHeight($0,size:36) }).max() ?? 0
+            let headerHeight = columns.map({ measuredHeight($0,size:32,bold:true) }).max() ?? 0
+            rowHeight = max(160,Int(max(bodyHeight,headerHeight)+36))
+            guard rowHeight <= 600 else { fatalError("Table needs shorter content or fewer columns") }
+        }
+        let width = 900, height = (isMap || isComposition || isBars) ? 900 : 165 + (cells.count + 1) * rowHeight
         guard let bitmap = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: width, pixelsHigh: height, bitsPerSample: 8,
             samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0),
               let context = NSGraphicsContext(bitmapImageRep: bitmap) else { fatalError("Bitmap context unavailable") }
@@ -124,23 +142,29 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
             }
             label("Fictional counts / zero baseline / one consistent unit",CGRect(x:32,y:850,width:836,height:42),size:26)
         } else {
-        let cellWidth = 836.0 / Double(columns.count)
         for (index, name) in columns.enumerated() {
-            rectangle(CGRect(x: 32+Double(index)*cellWidth, y: 135, width: cellWidth-2, height: 152), NSColor(calibratedRed: 0.07, green: 0.39, blue: 0.36, alpha: 1))
-            label(name, CGRect(x: 44+Double(index)*cellWidth, y: 151, width: cellWidth-26, height: 132), size: 32, bold: true, white: true)
+            rectangle(CGRect(x: 32+Double(index)*cellWidth, y: 135, width: cellWidth-2, height: Double(rowHeight-8)), NSColor(calibratedRed: 0.07, green: 0.39, blue: 0.36, alpha: 1))
+            label(name, CGRect(x: 44+Double(index)*cellWidth, y: 151, width: cellWidth-26, height: Double(rowHeight-28)), size: 32, bold: true, white: true)
         }
         for (rowIndex, values) in cells.enumerated() {
             for (index, value) in values.enumerated() {
-                let y = 295 + rowIndex*160
-                rectangle(CGRect(x: 32+Double(index)*cellWidth, y: Double(y), width: cellWidth-2, height: 152), rowIndex%2 == 0 ? .white : NSColor(calibratedRed: 0.87, green: 0.94, blue: 0.92, alpha: 1))
-                label(value, CGRect(x: 44+Double(index)*cellWidth, y: Double(y+11), width: cellWidth-26, height: 136))
+                let y = 135 + (rowIndex+1)*rowHeight
+                rectangle(CGRect(x: 32+Double(index)*cellWidth, y: Double(y), width: cellWidth-2, height: Double(rowHeight-8)), rowIndex%2 == 0 ? .white : NSColor(calibratedRed: 0.87, green: 0.94, blue: 0.92, alpha: 1))
+                label(value, CGRect(x: 44+Double(index)*cellWidth, y: Double(y+11), width: cellWidth-26, height: Double(rowHeight-24)))
             }
         }
         }
         NSGraphicsContext.restoreGraphicsState()
         guard let data = bitmap.representation(using: .png, properties: [:]) else { fatalError("PNG encoding failed") }
         let relative = "assets/diagrams/\(id).png", brief = "docs/media/\(id)-prompt.txt"
-        try data.write(to: root.appendingPathComponent(relative), options: .atomic)
+        let assetURL = root.appendingPathComponent(relative)
+        try data.write(to:assetURL,options:.atomic)
+        let readback = try Data(contentsOf:assetURL)
+        guard readback == data,
+              let decodedSource = CGImageSourceCreateWithData(readback as CFData,nil),
+              let decoded = CGImageSourceCreateImageAtIndex(decodedSource,0,
+                  [kCGImageSourceShouldCacheImmediately:true] as CFDictionary),
+              decoded.width == width, decoded.height == height else { fatalError("Written diagram failed native image decode") }
         let record: [String:Any] = ["format":1,"asset":relative,"byteCount":data.count,
             "sha256":SHA256.hash(data: data).map { String(format:"%02x",$0) }.joined(),"width":width,"height":height,
             "origin":"Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
@@ -155,4 +179,4 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
 }
 try FileManager.default.createDirectory(at: root.appendingPathComponent("publisher"), withIntermediateDirectories: true)
 try JSONSerialization.data(withJSONObject: licenses, options: [.sortedKeys,.prettyPrinted]).write(to: root.appendingPathComponent("publisher/authored-media-licenses.json"))
-print("Rendered \(count) individually specified teaching diagrams; no learner media used.")
+print("Rendered and natively decoded \(count) individually specified teaching diagrams; no learner media used.")

@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/projects-delivery-006.png",
+  "byteCount" : 76857,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 805,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/projects-delivery-006-prompt.txt",
+  "sha256" : "104fdcc1eb681318b40bd94151d97ab445f35d9e885d194ee6d4d730dc4c03dd",
+  "sourceData" : "projects-delivery-a2.json",
+  "width" : 900
+}

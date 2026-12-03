@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "责任表：Mei写文字并用房名修正，Omar核房名给Mei，Lina收到修正文字后排版；帮助不改变原负责人。",
+  "columns" : [
+    "Task",
+    "Owner",
+    "Hand-off"
+  ],
+  "rows" : [
+    [
+      "Write text",
+      "Mei",
+      "Use room corrections"
+    ],
+    [
+      "Check room names",
+      "Omar",
+      "Send corrections to Mei"
+    ],
+    [
+      "Prepare layout",
+      "Lina",
+      "After corrected text"
+    ]
+  ],
+  "title" : "WELCOME CARD \/ TASK OWNERS",
+  "type" : "table"
+}

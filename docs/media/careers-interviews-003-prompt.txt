@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构职位卡：社区艺术助理每周六小时主中心，卡没列星期需问，后澄清周二四各十八至二十一点。",
+  "columns" : [
+    "Field",
+    "Information"
+  ],
+  "rows" : [
+    [
+      "Role",
+      "Community art assistant"
+    ],
+    [
+      "Hours",
+      "6 per week"
+    ],
+    [
+      "Location",
+      "Main centre"
+    ],
+    [
+      "Days",
+      "Not on card \/ ask"
+    ],
+    [
+      "Clarified later",
+      "Tue + Thu \/18:00–21:00"
+    ]
+  ],
+  "title" : "FICTIONAL ROLE CARD \/ ART ASSISTANT",
+  "type" : "table"
+}

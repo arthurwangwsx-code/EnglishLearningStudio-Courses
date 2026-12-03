@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "讲义领取流程：出示消息员工核预约号、一起核课程名姓名；任一错先问；吻合才领并留凭条，不另建预约。",
+  "columns" : [
+    "Step",
+    "What happens"
+  ],
+  "rows" : [
+    [
+      "1",
+      "Show collection message \/ staff checks number"
+    ],
+    [
+      "2",
+      "Check course title + name"
+    ],
+    [
+      "If a detail is wrong",
+      "Ask before taking the pack"
+    ],
+    [
+      "3 \/ details match",
+      "Collect workbook \/ keep slip"
+    ]
+  ],
+  "title" : "RESERVED WORKBOOK COLLECTION",
+  "type" : "table"
+}

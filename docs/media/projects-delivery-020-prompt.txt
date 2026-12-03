@@ -1,0 +1,43 @@
+Original teaching diagram brief
+{
+  "alt" : "双语指南交付表：一页范围，二译签与关时待语言核者组织者周三午前回，设计可内占位但公众版先替，验显示事实访客任务留记录，缺输入由交付人和接收谈有限预览或新计划不静称完成。",
+  "columns" : [
+    "Area",
+    "Current position",
+    "Owner \/ next check"
+  ],
+  "rows" : [
+    [
+      "Scope",
+      "1 bilingual page \/ locations + times + help",
+      "Lead \/ keep scope visible"
+    ],
+    [
+      "Translation",
+      "2 labels need review",
+      "Language reviewer \/ Wed noon"
+    ],
+    [
+      "Closing time",
+      "Organiser reply pending",
+      "Organiser \/ Wed noon"
+    ],
+    [
+      "Layout",
+      "Can use marked internal placeholder",
+      "Designer \/ replace before public release"
+    ],
+    [
+      "Acceptance",
+      "Display + facts + visitor task",
+      "Named reviewers \/ record results"
+    ],
+    [
+      "If input missing",
+      "Discuss limited preview or revised plan",
+      "Lead + receiver \/ no silent completion"
+    ]
+  ],
+  "title" : "VISITOR GUIDE \/ DELIVERY AND ACCEPTANCE",
+  "type" : "table"
+}

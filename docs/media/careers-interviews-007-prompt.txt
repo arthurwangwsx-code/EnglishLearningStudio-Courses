@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "Jo成果表：同事常问物品位置，做一页表核位置三盒标注，下场同事据表找到，协调人反馈交接更清楚。",
+  "columns" : [
+    "Stage",
+    "Specific information"
+  ],
+  "rows" : [
+    [
+      "Problem",
+      "Staff asked where spare items were"
+    ],
+    [
+      "Action",
+      "1 list \/ locations checked \/3 labelled boxes"
+    ],
+    [
+      "Result",
+      "Colleagues found items using the list"
+    ],
+    [
+      "Feedback",
+      "Coordinator found handover clearer"
+    ]
+  ],
+  "title" : "JO'S MATERIALS HANDOVER EXAMPLE",
+  "type" : "table"
+}

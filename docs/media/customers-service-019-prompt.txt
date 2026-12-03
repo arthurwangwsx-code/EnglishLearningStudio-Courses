@@ -1,0 +1,31 @@
+Original teaching diagram brief
+{
+  "alt" : "零起点每一条一级柱状图：缺页四、错名三、领取不清二、未分类一共十条报告，非必十个独立顾客，无服务联系总数不能算整体投诉率。",
+  "columns" : [
+    "Topic",
+    "Reports"
+  ],
+  "rows" : [
+    [
+      "Missing pages",
+      "4"
+    ],
+    [
+      "Wrong title",
+      "3"
+    ],
+    [
+      "Pickup unclear",
+      "2"
+    ],
+    [
+      "Unclassified",
+      "1"
+    ]
+  ],
+  "title" : "FICTIONAL ISSUE REPORTS \/ N = 10",
+  "type" : "bars",
+  "unit" : "Reports \/ not necessarily distinct customers",
+  "yMaximum" : 5,
+  "yStep" : 1
+}

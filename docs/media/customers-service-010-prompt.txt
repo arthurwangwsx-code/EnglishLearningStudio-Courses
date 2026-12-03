@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "缺页跟进表：已核错附件，找到十页全版尚未发，今天十六点前发替换，请顾客核第八页，送达可见后再称解决。",
+  "columns" : [
+    "Stage",
+    "Current fact \/ next action"
+  ],
+  "rows" : [
+    [
+      "Checked",
+      "Wrong version was attached"
+    ],
+    [
+      "Located",
+      "Complete 10-page pack \/ not sent yet"
+    ],
+    [
+      "Next",
+      "Send replacement by16:00 today"
+    ],
+    [
+      "Customer check",
+      "Confirm page8 opens"
+    ],
+    [
+      "Resolution",
+      "After delivery + relevant page check"
+    ]
+  ],
+  "title" : "MISSING PAGE FOLLOW-UP",
+  "type" : "table"
+}

@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "包装表：一包六笔，一箱四包二十四笔；所需三包十八笔，非三箱十二包七十二笔。",
+  "columns" : [
+    "Unit",
+    "Packs",
+    "Markers"
+  ],
+  "rows" : [
+    [
+      "1 pack",
+      "1",
+      "6"
+    ],
+    [
+      "1 box",
+      "4",
+      "24"
+    ],
+    [
+      "Wanted:3 packs",
+      "3",
+      "18"
+    ],
+    [
+      "Not wanted:3 boxes",
+      "12",
+      "72"
+    ]
+  ],
+  "title" : "MARKER QUANTITIES \/ FICTIONAL PACKING",
+  "type" : "table"
+}
