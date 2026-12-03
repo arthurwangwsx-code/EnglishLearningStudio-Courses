@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "三十分钟主持表：五分问题问现困惑，十分选项问利限，十分决定问可同意或缺什么，末五行动问谁做何事何时未决。",
+  "columns" : [
+    "Stage",
+    "Time budget",
+    "Chair's question"
+  ],
+  "rows" : [
+    [
+      "Problem",
+      "First5 min",
+      "What is confusing now?"
+    ],
+    [
+      "Options",
+      "Next10 min",
+      "Benefit + limitation?"
+    ],
+    [
+      "Possible decision",
+      "Next10 min",
+      "Ready to agree \/ what is missing?"
+    ],
+    [
+      "Actions",
+      "Final5 min",
+      "Who \/ what \/ when \/ open? "
+    ]
+  ],
+  "title" : "30-MINUTE PROJECT DISCUSSION",
+  "type" : "table"
+}

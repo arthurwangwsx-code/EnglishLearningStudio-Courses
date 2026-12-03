@@ -1,0 +1,36 @@
+Original teaching diagram brief
+{
+  "alt" : "成果展汇总：六点半开始，四十容量三十二确认，十二兴趣非承诺名额；登记周二十四点前定剩位处理，设计等出席措辞，协调人再发最终邀请。",
+  "columns" : [
+    "Item",
+    "Current position \/ action"
+  ],
+  "rows" : [
+    [
+      "Start time",
+      "18:30 \/ confirmed programme"
+    ],
+    [
+      "Capacity \/ confirmed",
+      "40 spaces \/ 32 confirmed"
+    ],
+    [
+      "Interest only",
+      "12 people \/ not promised places"
+    ],
+    [
+      "Registration",
+      "Confirm place process \/ Tue14:00"
+    ],
+    [
+      "Design",
+      "Wait for attendance wording"
+    ],
+    [
+      "Coordinator",
+      "Circulate final invitation text"
+    ]
+  ],
+  "title" : "SHOWCASE: FACTS AND NEXT ACTIONS",
+  "type" : "table"
+}

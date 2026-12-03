@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "回复安排表：周一只确认收到，周三三点前初答可含问题而非最终报价；缺价格须说明与下次时间；最终报价待核查，未保证周三完成。",
+  "columns" : [
+    "When",
+    "Message",
+    "Meaning"
+  ],
+  "rows" : [
+    [
+      "Monday",
+      "Request received",
+      "Receipt only"
+    ],
+    [
+      "By Wednesday\n15:00",
+      "Initial answer \/ questions",
+      "More information, not final quote"
+    ],
+    [
+      "If prices missing",
+      "Say what + next reply time",
+      "Updated expectation"
+    ],
+    [
+      "Final quotation",
+      "Only after checks",
+      "Not promised for Wed"
+    ]
+  ],
+  "title" : "WHAT EACH REPLY CONFIRMS",
+  "type" : "table"
+}

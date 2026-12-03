@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "首例会卡：九点姓名活动组介绍，九点零五听更新记问题，九点十五问房间表位置，九点二十五结束核本人下一动作。",
+  "columns" : [
+    "Time",
+    "Section",
+    "Your contribution"
+  ],
+  "rows" : [
+    [
+      "09:00",
+      "Introductions",
+      "Name + events team"
+    ],
+    [
+      "09:05",
+      "Short updates",
+      "Listen \/ note questions"
+    ],
+    [
+      "09:15",
+      "Questions",
+      "Ask where room list is"
+    ],
+    [
+      "09:25",
+      "Finish",
+      "Confirm any next action"
+    ]
+  ],
+  "title" : "FIRST REGULAR MEETING \/ PRACTICE CARD",
+  "type" : "table"
+}

@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "条件决定表：Priya周二中午前收房间与设置两确认；两项齐才可宣布周四展示；缺任一改无现场设备讨论；更改条件须新决定。",
+  "columns" : [
+    "Checkpoint",
+    "Owner \/ time",
+    "Result"
+  ],
+  "rows" : [
+    [
+      "Room + setup confirmed",
+      "Priya collects \/ Tue noon",
+      "Both needed"
+    ],
+    [
+      "Both confirmations present",
+      "Notify organiser",
+      "Thursday demo may be announced"
+    ],
+    [
+      "Either missing",
+      "At Tue noon",
+      "Discussion only \/ no live equipment"
+    ],
+    [
+      "Change the conditions",
+      "Committee",
+      "Fresh decision required"
+    ]
+  ],
+  "title" : "CONDITIONAL EVENT DECISION",
+  "type" : "table"
+}

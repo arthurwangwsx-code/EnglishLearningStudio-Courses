@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "展板交接表：教育周二午前核文字，场地周二下午核宽度，设计收到输入后周三提版，Imani汇总单一最终简报。",
+  "columns" : [
+    "Who",
+    "Action",
+    "When \/ dependency"
+  ],
+  "rows" : [
+    [
+      "Education",
+      "Check descriptions",
+      "Tue noon"
+    ],
+    [
+      "Venue",
+      "Confirm usable widths",
+      "Tue afternoon"
+    ],
+    [
+      "Design",
+      "Propose layouts",
+      "Wed \/ after inputs"
+    ],
+    [
+      "Imani",
+      "Collect decisions",
+      "One final brief"
+    ]
+  ],
+  "title" : "EXHIBITION PANEL HAND-OFF",
+  "type" : "table"
+}

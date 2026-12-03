@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/email-messaging-010.png",
+  "byteCount" : 92654,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 1125,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/email-messaging-010-prompt.txt",
+  "sha256" : "eda87b15dec1ce08a4a4140f2b7a4d7bfd6744e7dafffaf9bdcfe41a973f2fe6",
+  "sourceData" : "email-messaging-a2.json",
+  "width" : 900
+}

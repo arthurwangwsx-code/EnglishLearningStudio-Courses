@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/meetings-discussions-010.png",
+  "byteCount" : 121005,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 1125,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/meetings-discussions-010-prompt.txt",
+  "sha256" : "1f49467642891329e2bf5a0f4d26a0b8bbd9c968b6fef7e9f530d774a6494df3",
+  "sourceData" : "meetings-discussions-a2.json",
+  "width" : 900
+}

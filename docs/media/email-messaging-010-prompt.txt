@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "会议安排表：访客欢迎计划，提议周四共享本地时间十点至十点半，两人周二午前回复，各备一建议，链接待周三下午前发。",
+  "columns" : [
+    "Detail",
+    "Current information"
+  ],
+  "rows" : [
+    [
+      "Purpose",
+      "Visitor welcome plan"
+    ],
+    [
+      "Proposed time",
+      "Thu 10:00–10:30 \/ shared local time"
+    ],
+    [
+      "Reply",
+      "Both people \/ by Tue noon"
+    ],
+    [
+      "Prepare",
+      "One arrival suggestion each"
+    ],
+    [
+      "Link",
+      "Pending \/ send by Wed afternoon"
+    ]
+  ],
+  "title" : "MEETING ARRANGEMENT CHECK",
+  "type" : "table"
+}

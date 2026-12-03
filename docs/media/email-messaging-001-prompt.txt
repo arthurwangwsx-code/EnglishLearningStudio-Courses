@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "邮件结构表：主题指出周五房间表，称呼指Mina，正文请求今天核对，Best和Leo是结尾及写信者。",
+  "columns" : [
+    "Part",
+    "Example",
+    "Purpose"
+  ],
+  "rows" : [
+    [
+      "Subject",
+      "Friday room list",
+      "Topic"
+    ],
+    [
+      "Greeting",
+      "Hi Mina,",
+      "Reader"
+    ],
+    [
+      "Body \/ request",
+      "Please check today",
+      "Information + action"
+    ],
+    [
+      "Closing \/ name",
+      "Best, \/ Leo",
+      "End + writer"
+    ]
+  ],
+  "title" : "PARTS OF LEO'S EMAIL",
+  "type" : "table"
+}

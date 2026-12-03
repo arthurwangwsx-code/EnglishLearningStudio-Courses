@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "线上例会表：十点介绍、零五可用箱库存、十五核问题、二十五前动作；漏音需说明并核数，断线用会议串补，非沉默同意。",
+  "columns" : [
+    "Section \/ issue",
+    "Plan",
+    "Useful contribution"
+  ],
+  "rows" : [
+    [
+      "10:00 introductions",
+      "Brief roles",
+      "Say name + purpose"
+    ],
+    [
+      "10:05 stock",
+      "Available boxes",
+      "Ask if sound missed"
+    ],
+    [
+      "10:15 questions",
+      "Clarify meaning",
+      "Confirm repeated number"
+    ],
+    [
+      "Before10:25 finish",
+      "Action summary",
+      "Check own tasks"
+    ],
+    [
+      "Connection drops",
+      "Agreed thread",
+      "Request missing detail"
+    ]
+  ],
+  "title" : "ONLINE CHECK-IN \/ 10:00–10:25",
+  "type" : "table"
+}

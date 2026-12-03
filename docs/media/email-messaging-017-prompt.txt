@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "精简表保留场地核B宽度、入口通畅约束、周四午前同线程回复、周五印标牌依赖，删重复会议历史。",
+  "columns" : [
+    "Keep",
+    "Why"
+  ],
+  "rows" : [
+    [
+      "Venue confirms Layout B width",
+      "Requested action"
+    ],
+    [
+      "Entrance stays clear",
+      "Reason \/ constraint"
+    ],
+    [
+      "Thu noon \/ same thread",
+      "Reply time + place"
+    ],
+    [
+      "Fri sign printing",
+      "Dependent next step"
+    ],
+    [
+      "Remove repeated meeting history",
+      "No new action information"
+    ]
+  ],
+  "title" : "EDIT THE MESSAGE BY FUNCTION",
+  "type" : "table"
+}

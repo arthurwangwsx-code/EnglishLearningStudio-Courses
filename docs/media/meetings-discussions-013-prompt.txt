@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "反馈方式表：短表统一问题易扫但无即时追问，谈话能探原因例子但时间仅少数，共享板可共创但公开不适合所有人。",
+  "columns" : [
+    "Method",
+    "Useful feature",
+    "Limit to discuss"
+  ],
+  "rows" : [
+    [
+      "Short form",
+      "Same questions \/ scan answers",
+      "No immediate follow-up"
+    ],
+    [
+      "Conversation",
+      "Ask why \/ explore examples",
+      "Only a few in available time"
+    ],
+    [
+      "Shared board",
+      "Build on visible ideas",
+      "Public posting may not suit all"
+    ]
+  ],
+  "title" : "FICTIONAL TRIAL \/ FEEDBACK METHODS",
+  "type" : "table"
+}
