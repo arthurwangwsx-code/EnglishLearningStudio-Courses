@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "工作坊应变记录：十八点五十取消十九点十分车；替代公交十九点四十五到站但无台阶全程未知；十九点通常电梯不可用且替代路径未知；预约车全组32预算40内但车辆与接车未确认。",
+  "columns" : [
+    "Time \/ option",
+    "Known",
+    "Unconfirmed"
+  ],
+  "rows" : [
+    [
+      "18:50 train",
+      "19:10 service cancelled",
+      "Original plan failed"
+    ],
+    [
+      "Replacement bus",
+      "19:45 stop arrival",
+      "Full step-free route"
+    ],
+    [
+      "19:00 lift notice",
+      "Usual lift unavailable",
+      "Alternative route"
+    ],
+    [
+      "Direct vehicle",
+      "£32 group \/ £40 budget",
+      "Pickup + availability"
+    ]
+  ],
+  "title" : "EVENING WORKSHOP \/ CHANGE LOG",
+  "type" : "table"
+}

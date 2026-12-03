@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "十点二十备选表：末班列车十点十分已走；前台服务到十一点；接驳旧海报当前未确认；接车柜台可查车辆报价但尚未预约。",
+  "columns" : [
+    "Information",
+    "Status now",
+    "Useful next step"
+  ],
+  "rows" : [
+    [
+      "Last listed bus",
+      "Left 22:10",
+      "Original plan missed"
+    ],
+    [
+      "Reception",
+      "Staff until 23:00",
+      "Ask current options"
+    ],
+    [
+      "Shuttle poster",
+      "Last month's date",
+      "Operation unconfirmed"
+    ],
+    [
+      "Taxi desk",
+      "Can check \/ not booked",
+      "Availability + quote"
+    ]
+  ],
+  "title" : "22:20 \/ CURRENT OPTIONS",
+  "type" : "table"
+}

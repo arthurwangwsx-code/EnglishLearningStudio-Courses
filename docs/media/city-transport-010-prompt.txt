@@ -1,0 +1,76 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构步行路线：车站左下，花园左上，博物馆右上，咖啡店右下；依次北走十分钟、东走十五分钟、南走十分钟。十点出发，博物馆十一点十五参观一小时，一点咖啡店见人，返程需另查。",
+  "columns" : [
+    "Place",
+    "Plan",
+    "Travel to next"
+  ],
+  "locations" : [
+    {
+      "id" : "station",
+      "name" : "Station",
+      "x" : 0.17999999999999999,
+      "y" : 0.78000000000000003
+    },
+    {
+      "id" : "garden",
+      "name" : "Garden",
+      "x" : 0.17999999999999999,
+      "y" : 0.25
+    },
+    {
+      "id" : "museum",
+      "name" : "Museum",
+      "x" : 0.71999999999999997,
+      "y" : 0.25
+    },
+    {
+      "id" : "cafe",
+      "name" : "Café",
+      "x" : 0.71999999999999997,
+      "y" : 0.78000000000000003
+    }
+  ],
+  "paths" : [
+    {
+      "from" : "station",
+      "label" : "10 min \/ north",
+      "to" : "garden"
+    },
+    {
+      "from" : "garden",
+      "label" : "15 min \/ east",
+      "to" : "museum"
+    },
+    {
+      "from" : "museum",
+      "label" : "10 min \/ south",
+      "to" : "cafe"
+    }
+  ],
+  "rows" : [
+    [
+      "Station",
+      "Start 10:00",
+      "North \/ 10 min"
+    ],
+    [
+      "Garden",
+      "Visit 40 min",
+      "East \/ 15 min"
+    ],
+    [
+      "Museum",
+      "11:15 \/ 1 hour",
+      "South \/ 10 min"
+    ],
+    [
+      "Café",
+      "Meet Jo 13:00",
+      "Return not listed"
+    ]
+  ],
+  "title" : "A FICTIONAL DAY \/ WALKING ROUTE",
+  "type" : "map"
+}

@@ -1,0 +1,71 @@
+Original teaching diagram brief
+{
+  "alt" : "非比例L形路线图：北向朝上，车站左下，图书馆左上，博物馆右上，公园右下。车站向北约三分钟到图书馆，右转向东约两分钟到博物馆。",
+  "columns" : [
+    "Place",
+    "Map position",
+    "Route role"
+  ],
+  "locations" : [
+    {
+      "id" : "station",
+      "name" : "Station",
+      "x" : 0.17999999999999999,
+      "y" : 0.78000000000000003
+    },
+    {
+      "id" : "library",
+      "name" : "Library",
+      "x" : 0.17999999999999999,
+      "y" : 0.25
+    },
+    {
+      "id" : "museum",
+      "name" : "Museum",
+      "x" : 0.71999999999999997,
+      "y" : 0.25
+    },
+    {
+      "id" : "park",
+      "name" : "Park",
+      "x" : 0.71999999999999997,
+      "y" : 0.78000000000000003
+    }
+  ],
+  "paths" : [
+    {
+      "from" : "station",
+      "label" : "3 min \/ north",
+      "to" : "library"
+    },
+    {
+      "from" : "library",
+      "label" : "2 min \/ east",
+      "to" : "museum"
+    }
+  ],
+  "rows" : [
+    [
+      "Station",
+      "South-west",
+      "Start \/ north exit"
+    ],
+    [
+      "Library",
+      "North-west",
+      "Turn right"
+    ],
+    [
+      "Museum",
+      "North-east",
+      "Destination"
+    ],
+    [
+      "Park",
+      "South-east",
+      "Not the destination"
+    ]
+  ],
+  "title" : "STATION TO MUSEUM \/ NOT TO SCALE",
+  "type" : "map"
+}

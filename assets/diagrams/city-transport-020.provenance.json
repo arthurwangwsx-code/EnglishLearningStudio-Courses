@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/city-transport-020.png",
+  "byteCount" : 100348,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 965,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/city-transport-020-prompt.txt",
+  "sha256" : "65f69708f8942235fbdc5df5e4a28fb35d0d99d439a2a8c55ccb9aa355fd417f",
+  "sourceData" : "city-transport-b2.json",
+  "width" : 900
+}
