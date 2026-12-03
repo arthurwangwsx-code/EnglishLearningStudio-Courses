@@ -1,0 +1,35 @@
+{
+  "atUTC": "2026-12-03T08:15:01.002020+00:00",
+  "contentVersion": "0.2.0",
+  "sequence": 4,
+  "authoredSourceCommit": "dc61d9126710f3a4213d72ec1e0ffa2216d2b8cc",
+  "completeCourses": 400,
+  "categories": 20,
+  "coursesPerCategory": 20,
+  "levels": {
+    "A1": 100,
+    "A2": 100,
+    "B1": 100,
+    "B2": 100
+  },
+  "presentations": {
+    "dialogue": 153,
+    "paged": 140,
+    "illustrated": 107
+  },
+  "requiredCompleteAudit": true,
+  "publisherTestsPassed": 76,
+  "nativeCourseAndDataTestsPassed": 77,
+  "all400NativeReaderAvailable": true,
+  "nativeImagesDecoded": 107,
+  "uiScope": "v4 passed reading, choices, written save, review entry and original-image prefix; v5 dialogue and cold-repeat continuation1/1PASS; whole v4 remains FAIL at hidden-menu voice assertion",
+  "oldFactsAndCoursePositionsPreserved": true,
+  "voiceRetesting": "Owner waived; not run",
+  "humanReviewed": 0,
+  "stableTeachingRelease": false,
+  "client23": "VALID / INTERNAL_ONLY / IN_BETA_TESTING; exact owner group ready; bilingual notes read back",
+  "ownerPhysicalInstallation": "Not verified",
+  "payloadSHA256": "59fe6a28913de3c238491c95b4778451d24b2d81a5cb85113c721b9fc4dcca32",
+  "manifestSHA256": "9b9d217dc71016dc63da20859daacfeb33a1713dec17e47087dc9b9af79a0729",
+  "originalEnvelopeSHA256": "7135a585a5afff792807890824a3e00f05ebda331328f107bd28ba2f151097e0"
+}
