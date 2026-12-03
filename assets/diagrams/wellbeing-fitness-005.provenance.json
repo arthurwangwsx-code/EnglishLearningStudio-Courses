@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/wellbeing-fitness-005.png",
+  "byteCount" : 92660,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 1125,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/wellbeing-fitness-005-prompt.txt",
+  "sha256" : "95d720cc6d26e4628ca0f668cdef8d3157d66eb6d50fb690adfdc02cfa6b97e5",
+  "sourceData" : "wellbeing-fitness-a1.json",
+  "width" : 900
+}

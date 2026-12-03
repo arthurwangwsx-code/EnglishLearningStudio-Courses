@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "Sasha联络提议：日常消息十八点结束待交接；周二晚个人活动需覆盖；紧急另渠道负责人方式待议；两周试周五检查待团队接受，不是生效规则或健康保证。",
+  "columns" : [
+    "Item",
+    "Proposed arrangement",
+    "Still to agree"
+  ],
+  "rows" : [
+    [
+      "Routine messages",
+      "Finish by18:00",
+      "Task handover"
+    ],
+    [
+      "Tuesday evening",
+      "Personal activity",
+      "Coverage needs"
+    ],
+    [
+      "Urgent issues",
+      "Separate agreed channel",
+      "Owner + method"
+    ],
+    [
+      "Trial \/ review",
+      "2 weeks \/ Friday check-in",
+      "Team acceptance"
+    ]
+  ],
+  "title" : "SASHA \/ CONTACT PROPOSAL",
+  "type" : "table"
+}

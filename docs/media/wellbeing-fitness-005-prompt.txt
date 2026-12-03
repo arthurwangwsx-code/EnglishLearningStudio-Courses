@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "Inez个人日程：九至十七工作、十二点半午休、十七点半双方愿意才散步、十九点计划晚饭、二十点后阅读或安静留弹性；不是健康标准。",
+  "columns" : [
+    "Time",
+    "Activity",
+    "Status"
+  ],
+  "rows" : [
+    [
+      "09:00–17:00",
+      "Work",
+      "Scheduled"
+    ],
+    [
+      "12:30",
+      "Lunch break",
+      "Scheduled"
+    ],
+    [
+      "17:30",
+      "Walk with friend",
+      "Optional \/ both choose"
+    ],
+    [
+      "19:00",
+      "Dinner",
+      "Planned"
+    ],
+    [
+      "After 20:00",
+      "Read or quiet time",
+      "Keep flexible"
+    ]
+  ],
+  "title" : "INEZ \/ A PERSONAL DAY PLAN",
+  "type" : "table"
+}

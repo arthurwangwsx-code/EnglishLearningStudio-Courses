@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "综合信息表：私人练习时间线含间歇但无诊断；裁剪治愈帖只是未追溯宣称；一般来源有机构审阅日非个人适用结论；支持请求非安排已确认。",
+  "columns" : [
+    "Material",
+    "What it provides",
+    "What it doesn't establish"
+  ],
+  "rows" : [
+    [
+      "Private practice note",
+      "Monday \/ gap \/ Wednesday",
+      "Cause or diagnosis"
+    ],
+    [
+      "Cropped cure post",
+      "An untraced claim",
+      "Evidence or personal advice"
+    ],
+    [
+      "General source page",
+      "Publisher + review date",
+      "Individual applicability"
+    ],
+    [
+      "Support request",
+      "A question sent",
+      "Confirmed arrangement"
+    ]
+  ],
+  "title" : "LANGUAGE PRACTICE \/ KEEP CATEGORIES SEPARATE",
+  "type" : "table"
+}

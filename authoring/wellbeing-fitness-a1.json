@@ -1,0 +1,555 @@
+[
+  {
+    "id": "wellbeing-fitness-001",
+    "titleEnglish": "Naming the Part You Mean",
+    "presentation": "paged",
+    "objectives": [
+      "准确使用常见身体部位词",
+      "区分左右及单复数表达"
+    ],
+    "context": "本课只学习身体部位词，不判断症状或指导治疗。可用虚构人物练习，不需要分享真实健康资料。",
+    "input": {
+      "type": "reading",
+      "title": "Clear words in a scene description",
+      "english": "In a practice scene, Leo has a book in his left hand and a bag over his right shoulder. His right hand is free. He has two feet on the floor and looks at a sign above his head. When describing the picture, say which hand or shoulder you mean. 'My hand' is less clear than 'my left hand' if the listener needs to know the side.",
+      "chinese": "练习场景中Leo左手拿书、右肩背包，右手空着，双脚着地，看头上方的牌子。描述时说明哪只手、哪边肩；听者需知道左右时，my left hand比只说my hand清楚。"
+    },
+    "language": {
+      "explanation": "head头、hand手、shoulder肩、foot脚是本课词汇，foot复数是feet。my left hand与my right shoulder按人物自己的左右，不按观看者猜。two feet用复数，不说two foot。描述具体部位有助澄清，但准确说出位置并不说明原因或诊断；本课用物品位置练习语言，不做医学判断。",
+      "examples": [
+        [
+          "The book is in his left hand.",
+          "书在他左手。"
+        ],
+        [
+          "The bag is over his right shoulder.",
+          "包在他右肩。"
+        ],
+        [
+          "Both feet are on the floor.",
+          "双脚在地面上。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "书在Leo哪里？",
+        "choices": [
+          "His left hand",
+          "His right hand",
+          "Above his head"
+        ],
+        "answer": 0,
+        "explanation": "文字明确左手拿书，右手空着，头上方是牌子。身体部位和所放物品必须配对，不能因自己面对人物而把他的左右交换。"
+      },
+      {
+        "prompt": "哪句复数正确？",
+        "choices": [
+          "Two foot on the floor",
+          "Two feet on the floor",
+          "Two heads on one shoulder"
+        ],
+        "answer": 1,
+        "explanation": "foot的复数是feet，因此two feet正确。第一项未变复数，第三项不仅不是相应复数表达，还添加了故事没有的人物身体描述。"
+      }
+    ],
+    "guided": {
+      "prompt": "用三四句描述Leo拿书背包，明确左手、右肩、空着的右手和双脚，不能把人物左右改成观看者的左右，也不加入伤病原因。",
+      "criteria": [
+        "左手书右肩包",
+        "右手空",
+        "feet复数"
+      ],
+      "model": "Leo has a book in his left hand. His bag is over his right shoulder. His right hand is free, and both feet are on the floor. He is looking at a sign above his head.",
+      "words": [
+        30,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "用想象人物描述手、肩、脚三个位置，并让同伴重复人物自己的左右。",
+      "criteria": [
+        "至少三个部位词",
+        "左右主体明确",
+        "foot与feet区别"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构人物Asha右手拿伞、左肩背袋，左手拿小票，双脚站在垫上。写描述，替换Leo的左右与物品而不加入任何医学判断。",
+      "criteria": [
+        "右手伞左肩袋",
+        "左手小票",
+        "双脚垫上"
+      ],
+      "model": "Asha has an umbrella in her right hand and a bag over her left shoulder. There is a ticket in her left hand. Both feet are on the mat by the door.",
+      "words": [
+        25,
+        50
+      ]
+    },
+    "review": "合上材料回答：Leo哪只手拿书？foot的复数是什么？核对左手、feet。再说清左右是人物自己的方向。明天画一个简单人物，给两只手不同物品再口述，让同伴按描述核对；本课只检验部位词、左右和单复数，准确位置不等于可以从图里推断伤病原因或健康结论。"
+  },
+  {
+    "id": "wellbeing-fitness-002",
+    "titleEnglish": "Saying How You Feel",
+    "presentation": "dialogue",
+    "objectives": [
+      "用简单形容词描述当下感受",
+      "表达休息或沟通需求而不猜原因"
+    ],
+    "context": "虚构同事间的感受表达，不提供诊断或治疗建议。学习者可以用虚构回答。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Mila",
+        "b": "Rory"
+      },
+      "turns": [
+        [
+          "a",
+          "How are you feeling this morning?",
+          "今早感觉怎么样？"
+        ],
+        [
+          "b",
+          "I feel tired, and I'm a little cold in this room.",
+          "觉得累，在这房间有点冷。"
+        ],
+        [
+          "a",
+          "Would you like to sit somewhere else while we talk?",
+          "聊的时候想换个地方坐吗？"
+        ],
+        [
+          "b",
+          "Yes, please. I'd like a quiet seat, but I don't want to explain personal details now.",
+          "好，想安静位置，但现在不想说私人细节。"
+        ],
+        [
+          "a",
+          "That's okay. We can keep the conversation short.",
+          "可以，我们可以简短聊。"
+        ],
+        [
+          "b",
+          "Thank you. I can tell you how I feel, but I don't know the reason. Please don't guess for me.",
+          "谢谢，能说感受，但不知道原因，请不要替我猜。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "I feel后接tired、cold等感受形容词，a little表示有点，不是医学程度量表。I'd like a quiet seat提出具体环境需要，don't want to explain划分享范围。feel tired描述当下体验，不证明某种病因；I don't know the reason明确不确定。回应可先接受对方边界，再协商谈话长度，不强迫对方提供私人解释。",
+      "examples": [
+        [
+          "I feel tired this morning.",
+          "我今早觉得累。"
+        ],
+        [
+          "I'm a little cold in this room.",
+          "我在这个房间有点冷。"
+        ],
+        [
+          "I'd like a quiet seat, please.",
+          "我想要安静的座位。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Rory明确说了什么？",
+        "choices": [
+          "A confirmed medical cause",
+          "Feeling tired and a little cold",
+          "Being ready to discuss every private detail"
+        ],
+        "answer": 1,
+        "explanation": "Rory报告累和有点冷，不知道原因，也不想当时细讲私人情况。感受是已表达内容，病因与全面披露都没有得到确认。"
+      },
+      {
+        "prompt": "Mila怎样回应边界？",
+        "choices": [
+          "Insists on a diagnosis",
+          "Accepts a shorter conversation",
+          "Tells everyone Rory's imagined history"
+        ],
+        "answer": 1,
+        "explanation": "Mila同意简短谈话，不要求私人详情，也没有代诊断或公开猜测。尊重边界与提供实际交流调整可以同时进行。"
+      }
+    ],
+    "guided": {
+      "prompt": "用Rory身份写给同事的短消息，说今早累、房间有点冷，想安静位置并简短谈话，不愿讲私人细节且原因未知，不把感受改成病名。",
+      "criteria": [
+        "感受明确",
+        "环境与谈话请求",
+        "边界与原因未知"
+      ],
+      "model": "I feel tired this morning, and I'm a little cold in this room. I'd like a quiet seat and a short conversation, please. I don't want to discuss private details now, and I don't know the reason for the feeling.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "speaking": {
+      "prompt": "用虚构身份说一个当下感受和一个具体交流请求，再练习礼貌保留原因。",
+      "criteria": [
+        "I feel加形容词",
+        "请求可理解",
+        "不编病因"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：你在热闹活动中觉得有点紧张，想先旁观、不马上自我介绍，不想讲原因。写请求，仍然感谢邀请，不把紧张诊断为某种疾病。",
+      "criteria": [
+        "有点紧张",
+        "先看不马上介绍",
+        "无需私人原因"
+      ],
+      "model": "I feel a little nervous in this busy room. Could I watch first and introduce myself later? Thank you for inviting me. I'd rather not explain personal reasons right now, but I would still like to join the activity.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "review": "不看对话回答：Rory知道原因吗？他必须解释私人细节才能请求安静座位吗？核对不知道、不必。用I feel说感受，用I'd like说请求，把两句功能分开。明天换活动场景练习，允许虚构人物回答；课堂不诊断感受，真实健康需要应通过合适现实支持处理，不由同伴猜测病因。"
+  },
+  {
+    "id": "wellbeing-fitness-003",
+    "titleEnglish": "Booking a General Information Session",
+    "presentation": "dialogue",
+    "objectives": [
+      "预约普通服务说明时间",
+      "区分咨询服务与诊疗内容"
+    ],
+    "context": "预约虚构社区活动中心的入会说明，不涉及就医分诊或临床建议。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Jin",
+        "b": "Reception"
+      },
+      "turns": [
+        [
+          "a",
+          "I'd like to book an information session about the community centre's activities.",
+          "想预约社区中心活动介绍。"
+        ],
+        [
+          "b",
+          "We have Tuesday at ten or Thursday at two. The session is fifteen minutes.",
+          "周二十点或周四两点，十五分钟。"
+        ],
+        [
+          "a",
+          "Thursday at two, please. Is this a fitness assessment?",
+          "周四两点，是体能评估吗？"
+        ],
+        [
+          "b",
+          "No. It only explains the timetable, booking process and facilities. It is not a medical or fitness assessment.",
+          "不是，只介绍时间表、报名与设施，不做医学或体能评估。"
+        ],
+        [
+          "a",
+          "Thank you. Can I ask about quieter activity times?",
+          "谢谢，能问安静些的活动时间吗？"
+        ],
+        [
+          "b",
+          "Yes. Please meet us at the main reception. We'll confirm the appointment in a message.",
+          "可以，请到主前台，稍后消息确认预约。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "information session是说明会，assessment是评估，两者服务范围不同。about接主题，fifteen minutes是时长，at two是开始点。Thursday at two作为选择后仍等确认信息。Can I ask about…?询问话题范围，不应把设施介绍当成对个人身体情况的判断或许可。复述时带日期、时间、地点和目的。",
+      "examples": [
+        [
+          "I'd like an information session about the activities.",
+          "想约活动说明。"
+        ],
+        [
+          "Is this an assessment or an introduction?",
+          "是评估还是介绍？"
+        ],
+        [
+          "The session starts at two and lasts fifteen minutes.",
+          "两点开始，十五分钟。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "说明会提供什么？",
+        "choices": [
+          "A medical diagnosis",
+          "Timetable, booking and facility information",
+          "A guaranteed exercise prescription"
+        ],
+        "answer": 1,
+        "explanation": "前台明确范围只是活动安排、预订与设施介绍，不含医学或体能评估。不能因为在活动中心就把普通信息服务当成个人健康建议。"
+      },
+      {
+        "prompt": "Jin选择的时间地点是什么？",
+        "choices": [
+          "Tuesday ten, outside the gym",
+          "Thursday two, main reception",
+          "Thursday fifteen, any room"
+        ],
+        "answer": 1,
+        "explanation": "Jin选择周四两点，前台指主前台。十五是分钟时长，不是钟点；另一个周二选项未被选定，预约还将通过消息确认。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Jin写预约确认请求，周四两点主前台、十五分钟活动说明，想问安静时段，明确不是评估，并等待确认消息，不添加诊疗需求。",
+      "criteria": [
+        "时地时长",
+        "说明范围与安静问题",
+        "确认待消息"
+      ],
+      "model": "Please confirm my information session on Thursday at two, at the main reception. I understand it lasts fifteen minutes and explains activities, bookings and facilities, not a health assessment. I'd also like to ask about quieter activity times. Thank you.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "speaking": {
+      "prompt": "演练预约一个普通说明服务，核对它做什么和不包含什么，再复述时间。",
+      "criteria": [
+        "主题清楚",
+        "时间时长区别",
+        "范围不夸大"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构图书馆周五十一点有二十分钟数字借阅说明，入口咨询台见，不是设备维修。你想问大字显示设置。写确认请求，不沿用活动中心健身内容。",
+      "criteria": [
+        "周五十一二十分钟",
+        "咨询台数字借阅非维修",
+        "大字显示问题"
+      ],
+      "model": "Please confirm the digital-borrowing introduction on Friday at eleven, for twenty minutes. I'll meet you at the entrance information desk. I understand this is an explanation of the service, not device repair. Could I ask about larger text settings during the session?",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "review": "遮住材料回答：十五分钟是开始时间吗？信息说明是否包括体能评估？核对是时长、没有评估。把日期、开始、时长、地点、服务范围分五项复述。明天换数字借阅说明，使用相同核对能力而换主题；服务名称里有健康或活动相关词，不代表自动提供诊断或个人训练许可。"
+  },
+  {
+    "id": "wellbeing-fitness-004",
+    "titleEnglish": "Talking About Movement Habits",
+    "presentation": "paged",
+    "objectives": [
+      "描述频率、时间与个人兴趣",
+      "避免把个人运动习惯变成普遍处方"
+    ],
+    "context": "虚构人物介绍自己的活动习惯，不规定运动量、强度或健康效果。学习者可用想象中的日程。",
+    "input": {
+      "type": "reading",
+      "title": "What I enjoy in my week",
+      "english": "I usually walk with my neighbour on Saturday mornings because we like talking outside. On Tuesdays, I sometimes join a dance class at the community room. I don't go every week, because my work times change. My brother prefers swimming, but that is his choice, not my plan. We ask each other what we enjoy instead of deciding that everyone needs the same routine.",
+      "chinese": "我通常周六上午和邻居走走，因为喜欢户外聊天。周二有时参加社区舞蹈课，但工作时间变化，不是每周都去。哥哥喜欢游泳，那是他的选择，不是我的计划。我们互问喜欢什么，不认定所有人需要同一种习惯。"
+    },
+    "language": {
+      "explanation": "usually通常，sometimes有时，every week每周，频率不同不能混用。on Tuesdays说星期二习惯，because说明个人原因。prefer加活动名可表达更喜欢，不等于必须。I don't go every week是否定每周都去，不是never从不。描述自己的routine属于经验分享，不能从语法例句推出每个人应完成相同运动或获得某种健康效果。",
+      "examples": [
+        [
+          "I usually walk on Saturday mornings.",
+          "我通常周六上午散步。"
+        ],
+        [
+          "I sometimes join a dance class.",
+          "我有时参加舞蹈课。"
+        ],
+        [
+          "My brother prefers swimming.",
+          "哥哥更喜欢游泳。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "叙述者每周二必定上舞蹈课吗？",
+        "choices": [
+          "Yes, without exception",
+          "No, sometimes; work times change",
+          "Never, at any time"
+        ],
+        "answer": 1,
+        "explanation": "原文用sometimes并说并非每周都去，原因是工作时间变化。usually、sometimes与never表达不同，不能把非每周扩大成从来不去。"
+      },
+      {
+        "prompt": "哥哥游泳的偏好意味着什么？",
+        "choices": [
+          "Everyone must swim",
+          "It is his preference, not automatically the narrator's plan",
+          "The narrator has booked swimming"
+        ],
+        "answer": 1,
+        "explanation": "材料明确his choice、not my plan，个人偏好不能代替他人选择。既没有全体要求，也没有叙述者游泳预约，回答需保留主体范围。"
+      }
+    ],
+    "guided": {
+      "prompt": "替叙述者介绍一周习惯，包含周六通常和邻居走、周二有时舞蹈、工作变化不能每周、哥哥游泳仅其偏好，不添加健康效果或训练标准。",
+      "criteria": [
+        "频率准确",
+        "变化原因",
+        "他人偏好不当处方"
+      ],
+      "model": "I usually walk with my neighbour on Saturday mornings because we enjoy talking outside. I sometimes join Tuesday's dance class, but not every week because my work times change. My brother prefers swimming. That is his choice rather than a plan everyone must follow.",
+      "words": [
+        35,
+        65
+      ]
+    },
+    "speaking": {
+      "prompt": "用usually、sometimes、don't…every各说一句虚构活动习惯，并问同伴自己喜欢什么。",
+      "criteria": [
+        "频率不相互矛盾",
+        "时间搭配清楚",
+        "不要求统一习惯"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构人物通常周日画画，有时周三读书会，但班次变化不能每周；朋友偏好摄影。写兴趣安排，区分本人和朋友，不使用运动处方。",
+      "criteria": [
+        "周日通常画画",
+        "周三有时与班次",
+        "朋友摄影另属个人"
+      ],
+      "model": "I usually draw on Sundays and sometimes attend a reading group on Wednesdays. My shifts change, so I don't go every week. My friend prefers photography, but we don't need identical hobbies. We ask what each person enjoys before planning something together.",
+      "words": [
+        35,
+        65
+      ]
+    },
+    "review": "不看材料回答：sometimes是否等于每周必定？哥哥喜欢游泳能否代替叙述者的选择？核对都不能。用三个频率词描述虚构一周，再问不同兴趣。明天换绘画读书会，检查主体和频率是否一致；本课例句不是运动量指南，不承诺某种安排改善健康，也不需要提供真实身体资料。"
+  },
+  {
+    "id": "wellbeing-fitness-005",
+    "titleEnglish": "A Routine With Room for Choice",
+    "presentation": "illustrated",
+    "objectives": [
+      "读懂个人日程并安排活动与休息",
+      "区分既定约定与可选习惯"
+    ],
+    "context": "查看虚构人物Inez的日常安排。本表没有推荐睡眠或运动时长，只练习日程语言和自主选择。",
+    "input": {
+      "type": "reading",
+      "title": "Inez's practice day",
+      "english": "Inez starts work at nine and finishes at five. Her lunch break is at twelve thirty. After work, she may walk with a friend at five thirty if they both want to go. Dinner is planned for seven. She keeps the time after eight free for reading or a quiet evening, rather than promise another activity. The walk is optional, not a rule or a measure of health.",
+      "chinese": "Inez九点上班五点下班，十二点半午休。下班后若双方愿意，可五点半与朋友走走。七点计划晚饭，八点后留阅读或安静晚间，不再承诺活动。散步可选，不是规则或健康量表。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "INEZ / A PERSONAL DAY PLAN",
+      "columns": [
+        "Time",
+        "Activity",
+        "Status"
+      ],
+      "rows": [
+        [
+          "09:00–17:00",
+          "Work",
+          "Scheduled"
+        ],
+        [
+          "12:30",
+          "Lunch break",
+          "Scheduled"
+        ],
+        [
+          "17:30",
+          "Walk with friend",
+          "Optional / both choose"
+        ],
+        [
+          "19:00",
+          "Dinner",
+          "Planned"
+        ],
+        [
+          "After 20:00",
+          "Read or quiet time",
+          "Keep flexible"
+        ]
+      ],
+      "alt": "Inez个人日程：九至十七工作、十二点半午休、十七点半双方愿意才散步、十九点计划晚饭、二十点后阅读或安静留弹性；不是健康标准。"
+    },
+    "language": {
+      "explanation": "scheduled表示已列时段，planned表示计划，optional表示可选。may walk if…表达条件选择，不是must walk。keep…free可表示不再加约定，而非什么也不能做。between work and dinner的空档需要看个人意愿，不自动填满。读个人健康相关日程时，时间只是此人安排，不应转写成所有人的睡眠或运动建议。",
+      "examples": [
+        [
+          "The walk is optional if we both want to go.",
+          "双方想去才散步，属可选。"
+        ],
+        [
+          "I'll keep the evening flexible.",
+          "晚间保持弹性。"
+        ],
+        [
+          "A personal plan is not a health rule.",
+          "个人计划不是健康规则。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "图中的散步是什么状态？",
+        "choices": [
+          "Compulsory for everyone",
+          "Optional if both people choose",
+          "Already completed every day"
+        ],
+        "answer": 1,
+        "explanation": "表与正文都说可选且双方选择，不是每日完成记录，也不要求其他人照做。17:30只是拟时点，不能从时间表推导强制义务。"
+      },
+      {
+        "prompt": "八点后为何没有再固定另一项？",
+        "choices": [
+          "Inez keeps that period flexible",
+          "Reading is forbidden",
+          "Work continues all night"
+        ],
+        "answer": 0,
+        "explanation": "Inez想保留阅读或安静晚间的选择，不再承诺活动。留弹性不等于禁止阅读，工作已写五点结束，不能从空白时段编造继续加班。"
+      }
+    ],
+    "guided": {
+      "prompt": "根据图给朋友写邀请，五点下班后拟五点半散步，仅双方愿意才约，七点晚饭，八点后不新增固定承诺；语气是询问而非要求朋友执行健康计划。",
+      "criteria": [
+        "时点与日程相符",
+        "散步双方自愿",
+        "晚间弹性"
+      ],
+      "model": "I finish work at five. Would you like to walk at five thirty if we both feel like it? Dinner is planned for seven, and I'd like to keep the time after eight flexible for reading or a quiet evening. The walk is an option, not an obligation.",
+      "words": [
+        35,
+        70
+      ]
+    },
+    "speaking": {
+      "prompt": "看表说明一项固定、一项计划和一项可选活动，再邀请朋友选择。",
+      "criteria": [
+        "状态区别清楚",
+        "邀请非命令",
+        "不宣称健康标准"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构学习日十至四上课、十二午餐、四点半可选速写、六点晚饭、七点后留自由阅读。给同伴写可选速写邀请，保留原课时与自由时段。",
+      "criteria": [
+        "四点半选项",
+        "六点饭七点后自由",
+        "双方选择不改变固定课"
+      ],
+      "model": "Our class runs from ten to four, with lunch at twelve. Would you like to sketch at four thirty if we both want to? Dinner is at six. I'd like to leave the time after seven flexible for reading, so let's keep the sketching as an option rather than another fixed promise.",
+      "words": [
+        40,
+        75
+      ]
+    },
+    "review": "合上表回答：有具体时点是否一定是强制活动？八点后自由是否表示禁止任何活动？核对都不是，要看optional和flexible。把固定、计划、可选分三类，再用may…if表达条件。明天换学习日做邀请，保留他人选择；个人日程只练语言，不把其中时长或频率当作适用于所有人的健康目标。"
+  }
+]

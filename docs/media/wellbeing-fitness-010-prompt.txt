@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "Jo模拟预约表：周三十一点电话由诊所拨已确认；语言支持已请求待回复；两项给医护问题是私人练习笔记。",
+  "columns" : [
+    "Item",
+    "Message says",
+    "Status"
+  ],
+  "rows" : [
+    [
+      "Time",
+      "Wednesday 11:00",
+      "Confirmed"
+    ],
+    [
+      "Format",
+      "Clinic calls \/ phone",
+      "Confirmed"
+    ],
+    [
+      "Language support",
+      "Jo has requested it",
+      "Pending reply"
+    ],
+    [
+      "Questions",
+      "Prepare2 for professional",
+      "Private practice notes"
+    ]
+  ],
+  "title" : "PRACTICE CLINIC \/ JO",
+  "type" : "table"
+}
