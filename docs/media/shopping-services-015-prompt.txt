@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "展示架售后三选：寄连接件预计下周一晚于周五活动；周四下午本地取连接件需确认库存和取件人；周三可借架需确认尺寸与可用性。",
+  "columns" : [
+    "Option",
+    "Timing",
+    "Still to confirm"
+  ],
+  "rows" : [
+    [
+      "Send connector",
+      "Monday estimate",
+      "Too late for Friday"
+    ],
+    [
+      "Collect connector",
+      "Thursday afternoon",
+      "Local stock + collector"
+    ],
+    [
+      "Loan stand",
+      "Wednesday possible",
+      "Size + availability"
+    ]
+  ],
+  "title" : "DISPLAY STAND \/ RESPONSE OPTIONS",
+  "type" : "table"
+}

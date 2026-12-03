@@ -1,0 +1,32 @@
+Original teaching diagram brief
+{
+  "alt" : "四展示板采购：North四单块加配送84，周三但查库存配送；South两包六块90周二自取待确认志愿者；East四块68含送但周五已晚。预算100，周四下午前需用。",
+  "columns" : [
+    "Seller",
+    "Quantity \/ total",
+    "Timing",
+    "Check next"
+  ],
+  "rows" : [
+    [
+      "North",
+      "4 singles \/ £84",
+      "Wednesday listed",
+      "Stock + delivery"
+    ],
+    [
+      "South",
+      "2 packs = 6 \/ £90",
+      "Tuesday collection",
+      "Volunteer agrees?"
+    ],
+    [
+      "East",
+      "4 boards \/ £68",
+      "Friday earliest",
+      "After deadline"
+    ]
+  ],
+  "title" : "FOUR BOARDS \/ BEFORE THURSDAY",
+  "type" : "table"
+}

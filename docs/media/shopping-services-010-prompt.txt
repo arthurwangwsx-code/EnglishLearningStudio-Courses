@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "合成订单Q214时间线：周一下单两箱，周二发出，周四至周五预计送达，周六早仍在途且未收到，需要询问更新而非断言丢失。",
+  "columns" : [
+    "When",
+    "Recorded event",
+    "Meaning"
+  ],
+  "rows" : [
+    [
+      "Monday",
+      "Order placed",
+      "2 storage boxes"
+    ],
+    [
+      "Tuesday",
+      "Dispatched",
+      "Sent"
+    ],
+    [
+      "Thursday–Friday",
+      "Estimated delivery",
+      "Not guaranteed"
+    ],
+    [
+      "Saturday morning",
+      "In transit \/ not received",
+      "Ask for update"
+    ]
+  ],
+  "title" : "SYNTHETIC ORDER Q214",
+  "type" : "table"
+}

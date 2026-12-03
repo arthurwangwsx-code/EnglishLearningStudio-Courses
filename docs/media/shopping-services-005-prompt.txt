@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "日用品价格表：抹布每包两块3英镑，洗洁精每瓶2，本子每本2，大毛巾每条5但不需要。需求四抹布一瓶两本，预算15。",
+  "columns" : [
+    "Product",
+    "Pack \/ unit",
+    "Price"
+  ],
+  "rows" : [
+    [
+      "Cloths",
+      "2 in each pack",
+      "£3 \/ pack"
+    ],
+    [
+      "Washing-up liquid",
+      "1 bottle",
+      "£2"
+    ],
+    [
+      "Notebook",
+      "1 book",
+      "£2"
+    ],
+    [
+      "Large towel",
+      "1 towel \/ not needed",
+      "£5"
+    ]
+  ],
+  "title" : "SHARED ROOM \/ SHOPPING LIST",
+  "type" : "table"
+}
