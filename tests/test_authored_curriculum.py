@@ -6,7 +6,7 @@ import unittest
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from validate_authored_curriculum import audit, reject_reused_input
+from validate_authored_curriculum import audit, reject_reused_input, validate_bar_data
 
 
 class AuthoredCurriculumTests(unittest.TestCase):
@@ -47,6 +47,24 @@ class AuthoredCurriculumTests(unittest.TestCase):
         row['diagram']['rows'][0][1]='A different event time that the image does not show'
         with self.assertRaisesRegex(ValueError,'authored diagram'):
             audit([row],self.plan)
+
+    def test_chart_accepts_a_true_zero_count_with_a_consistent_unit(self):
+        validate_bar_data(dict(columns=['Month','Participants'], rows=[['Jan','0'],['Feb','20']],
+                               unit='Participants', yMaximum=40, yStep=10))
+
+    def test_chart_rejects_misleading_out_of_scale_or_nonfinite_values(self):
+        for invalid in ['-1', '41', 'nan', 'inf', 'twenty']:
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError,'chart value'):
+                validate_bar_data(dict(columns=['Month','Participants'], rows=[['Jan',invalid],['Feb','20']],
+                                       unit='Participants', yMaximum=40, yStep=10))
+
+    def test_chart_rejects_invalid_axis_and_duplicate_categories(self):
+        for maximum,step,rows in [(float('inf'),10,[['Jan','10'],['Feb','20']]),
+                                   (40,0,[['Jan','10'],['Feb','20']]),
+                                   (40,15,[['Jan','10'],['Feb','20']]),
+                                   (40,10,[['Jan','10'],['Jan','20']])]:
+            with self.subTest(maximum=maximum,step=step,rows=rows), self.assertRaisesRegex(ValueError,'chart'):
+                validate_bar_data(dict(columns=['Month','Participants'], rows=rows,unit='Participants',yMaximum=maximum,yStep=step))
 
 
 if __name__=='__main__': unittest.main()

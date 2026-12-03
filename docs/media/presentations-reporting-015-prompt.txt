@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "六桌项目表：四桌全备，两桌仅缺主持，合作组周三下午回；若一人评估错时活动但未核时长支持；Noor周四更新人员计划。",
+  "columns" : [
+    "Area",
+    "Current position",
+    "Next step"
+  ],
+  "rows" : [
+    [
+      "4 tables",
+      "Hosts + materials + descriptions ready",
+      "Use in current plan"
+    ],
+    [
+      "2 tables",
+      "Materials ready \/ hosts missing",
+      "Partner reply Wed afternoon"
+    ],
+    [
+      "If 1 host only",
+      "Staggered times possible, not checked",
+      "Review duration + support"
+    ],
+    [
+      "Updated staffing plan",
+      "Noor owns update",
+      "Thursday \/ before Friday event"
+    ]
+  ],
+  "title" : "FESTIVAL DEMONSTRATION TABLES",
+  "type" : "table"
+}

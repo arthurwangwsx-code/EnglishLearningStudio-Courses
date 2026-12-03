@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "资源目录进度表：总四十，二十八核完，八条常规核拟明天，四条源注记不清今天询问待回复，余十二。",
+  "columns" : [
+    "Group",
+    "Count",
+    "Next step"
+  ],
+  "rows" : [
+    [
+      "Checked",
+      "28",
+      "Ready descriptions + labels"
+    ],
+    [
+      "Ordinary checks remaining",
+      "8",
+      "Plan to finish tomorrow"
+    ],
+    [
+      "Unclear source notes",
+      "4",
+      "Ask owners today \/ await reply"
+    ],
+    [
+      "Total",
+      "40",
+      "28 complete \/ 12 remaining"
+    ]
+  ],
+  "title" : "RESOURCE CATALOGUE \/ 40 ENTRIES",
+  "type" : "table"
+}

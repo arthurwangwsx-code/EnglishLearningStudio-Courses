@@ -1,0 +1,27 @@
+Original teaching diagram brief
+{
+  "alt" : "零起点柱状图，纵轴参与人数零至四十每十一级，横轴二月二十、三月二十八、四月二十四，三月比二月增八，四月比三月降四。",
+  "columns" : [
+    "Month",
+    "Participants"
+  ],
+  "rows" : [
+    [
+      "Feb",
+      "20"
+    ],
+    [
+      "Mar",
+      "28"
+    ],
+    [
+      "Apr",
+      "24"
+    ]
+  ],
+  "title" : "BOOK EXCHANGE \/ MONTHLY PARTICIPANTS",
+  "type" : "bars",
+  "unit" : "Participants \/ same monthly count",
+  "yMaximum" : 40,
+  "yStep" : 10
+}

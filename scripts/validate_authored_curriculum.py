@@ -3,12 +3,35 @@ import argparse
 from collections import Counter
 import hashlib
 import json
+import math
 import re
 from pathlib import Path
 from validate import ROOT, parse_lesson, require, validate_media, unique_json
 
 
 def english_words(value): return re.findall(r"[A-Za-z]+(?:['’-][A-Za-z]+)*", value)
+
+
+def validate_bar_data(diagram):
+    """Keep the original chart's labels, values and zero-based scale honest."""
+    maximum, step = diagram.get('yMaximum'), diagram.get('yStep')
+    require(type(maximum) in {int, float} and type(step) in {int, float} and
+            math.isfinite(maximum) and math.isfinite(step) and maximum > 0 and step > 0,
+            'chart axis must be finite and positive')
+    ticks = maximum / step
+    require(2 <= ticks <= 10 and abs(round(ticks) - ticks) < 0.000001,
+            'chart axis needs two to ten equal intervals')
+    rows = diagram.get('rows', [])
+    require(len(diagram.get('columns', [])) == 2 and 2 <= len(rows) <= 5 and
+            isinstance(diagram.get('unit'), str) and diagram['unit'].strip(), 'chart unit and two-column data required')
+    labels = set()
+    for row in rows:
+        require(isinstance(row, list) and len(row) == 2 and all(isinstance(x, str) for x in row), 'chart row requires label and value strings')
+        require(1 <= len(row[0]) <= 16 and row[0] not in labels, 'chart labels must be short and unique')
+        labels.add(row[0])
+        try: value = float(row[1])
+        except ValueError: raise ValueError('chart value must be numeric')
+        require(math.isfinite(value) and 0 <= value <= maximum, 'chart value outside zero-based scale')
 
 
 def reject_reused_input(materials):
@@ -53,6 +76,7 @@ def audit(rows, plan, require_complete=False):
         require(m['status']=='draft' and not m.get('reviewedBy'), 'do not fabricate approval')
         require(sum(b['type']=='writing' for b in blocks)>=2 and any(b['type']=='speaking' for b in blocks), 'missing guided/transfer or oral practice')
         if row['presentation']=='illustrated':
+            if row['diagram'].get('type') == 'bars': validate_bar_data(row['diagram'])
             validate_media(ROOT, blocks)
             asset=next(b['asset'] for b in blocks if b['type']=='illustration')
             provenance=json.loads((ROOT/asset).with_suffix('.provenance.json').read_text())

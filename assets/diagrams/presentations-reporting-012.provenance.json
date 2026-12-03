@@ -1,0 +1,14 @@
+{
+  "asset" : "assets\/diagrams\/presentations-reporting-012.png",
+  "byteCount" : 68579,
+  "distributionScope" : "Owner-authorized original course distribution in the official repository and personal App preview; no general redistribution license asserted",
+  "editorialStatus" : "draft; owner authorized personal preview before human teaching review",
+  "format" : 1,
+  "generator" : "scripts\/render_course_diagrams.swift",
+  "height" : 900,
+  "origin" : "Original code-drawn educational diagram from individually authored fictional lesson data; no third-party or user image input",
+  "prompt" : "docs\/media\/presentations-reporting-012-prompt.txt",
+  "sha256" : "ae13ac0bfd6a4be1deb9598159bca065beeb65bd6e718873a57c7e86f372964d",
+  "sourceData" : "presentations-reporting-b1.json",
+  "width" : 900
+}

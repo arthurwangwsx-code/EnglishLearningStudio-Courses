@@ -1,0 +1,31 @@
+Original teaching diagram brief
+{
+  "alt" : "零起点每十组一级柱状图：二月二十四、三月三十、四月二十八为已记录；五月三十四标为估计，不是实际完成预约。",
+  "columns" : [
+    "Month \/ status",
+    "Group bookings"
+  ],
+  "rows" : [
+    [
+      "Feb",
+      "24"
+    ],
+    [
+      "Mar",
+      "30"
+    ],
+    [
+      "Apr",
+      "28"
+    ],
+    [
+      "May\nestimate",
+      "34"
+    ]
+  ],
+  "title" : "GROUP BOOKINGS \/ MAY IS AN ESTIMATE",
+  "type" : "bars",
+  "unit" : "Group bookings \/ last bar is a forecast",
+  "yMaximum" : 40,
+  "yStep" : 10
+}

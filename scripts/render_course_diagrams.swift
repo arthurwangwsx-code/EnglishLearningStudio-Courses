@@ -19,9 +19,12 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
               let diagram = lesson["diagram"] as? [String:Any], let title = diagram["title"] as? String,
               let columns = diagram["columns"] as? [String], let cells = diagram["rows"] as? [[String]],
               (2...4).contains(columns.count), (1...6).contains(cells.count), cells.allSatisfy({ $0.count == columns.count }) else { fatalError("Invalid diagram data") }
-        let isMap = diagram["type"] as? String == "map"
+        guard let diagramType = diagram["type"] as? String,
+              ["table", "map", "composition", "bars"].contains(diagramType) else { fatalError("Unsupported diagram type") }
+        let isMap = diagramType == "map"
         let isComposition = diagram["type"] as? String == "composition"
-        let width = 900, height = (isMap || isComposition) ? 900 : 165 + (cells.count + 1) * 160
+        let isBars = diagramType == "bars"
+        let width = 900, height = (isMap || isComposition || isBars) ? 900 : 165 + (cells.count + 1) * 160
         guard let bitmap = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: width, pixelsHigh: height, bitsPerSample: 8,
             samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0),
               let context = NSGraphicsContext(bitmapImageRep: bitmap) else { fatalError("Bitmap context unavailable") }
@@ -94,6 +97,32 @@ for file in files.sorted(by: { $0.lastPathComponent < $1.lastPathComponent }) {
                 (kind=="ellipse" ? NSBezierPath(ovalIn:rect) : NSBezierPath(rect:rect)).fill()
             }
             label("Original composition / interpretations may differ",CGRect(x:32,y:820,width:836,height:45),size:26)
+        } else if isBars {
+            guard columns.count == 2, (2...5).contains(cells.count),
+                  let maximum = diagram["yMaximum"] as? Double, maximum.isFinite, maximum > 0,
+                  let step = diagram["yStep"] as? Double, step.isFinite, step > 0,
+                  (2...10).contains(maximum / step), abs((maximum / step).rounded() - maximum / step) < 0.000001,
+                  let unit = diagram["unit"] as? String, !unit.isEmpty else { fatalError("Invalid chart axis") }
+            let left = 130.0, bottom = 750.0, plotHeight = 500.0, plotWidth = 700.0
+            label(unit, CGRect(x:left,y:140,width:700,height:42),size:28,bold:true)
+            for tick in 0...Int((maximum / step).rounded()) {
+                let value = Double(tick) * step, y = bottom - value / maximum * plotHeight
+                let line = NSBezierPath(); line.lineWidth = tick == 0 ? 3 : 1
+                NSColor(calibratedWhite:tick == 0 ? 0.25 : 0.76,alpha:1).setStroke()
+                line.move(to:CGPoint(x:left,y:y));line.line(to:CGPoint(x:left+plotWidth,y:y));line.stroke()
+                label(String(format:"%g",value),CGRect(x:32,y:y-21,width:85,height:44),size:28)
+            }
+            let slot = plotWidth / Double(cells.count), barWidth = min(100.0,slot*0.58)
+            for (index,row) in cells.enumerated() {
+                guard let value = Double(row[1]), value.isFinite, value >= 0, value <= maximum,
+                      !row[0].isEmpty, row[0].count <= 16 else { fatalError("Invalid chart value or category") }
+                let centre = left + (Double(index)+0.5)*slot, barHeight = value / maximum * plotHeight
+                rectangle(CGRect(x:centre-barWidth/2,y:bottom-barHeight,width:barWidth,height:barHeight),
+                          NSColor(calibratedRed:0.07,green:0.45,blue:0.42,alpha:1))
+                label(row[1],CGRect(x:centre-55,y:bottom-barHeight-47,width:110,height:42),size:30,bold:true)
+                label(row[0],CGRect(x:centre-slot/2+8,y:bottom+12,width:slot-16,height:82),size:28,bold:true)
+            }
+            label("Fictional counts / zero baseline / one consistent unit",CGRect(x:32,y:850,width:836,height:42),size:26)
         } else {
         let cellWidth = 836.0 / Double(columns.count)
         for (index, name) in columns.enumerated() {

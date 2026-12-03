@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "反馈表：联系六位志愿者，四回复，其中三提双人讨论一提书面反思，两未回偏好未知；回答为有用性感受不代表全成人或能力变化。",
+  "columns" : [
+    "Group \/ answer",
+    "Count",
+    "Interpretation"
+  ],
+  "rows" : [
+    [
+      "Contacted volunteers",
+      "6",
+      "Not all adult learners"
+    ],
+    [
+      "Replied",
+      "4",
+      "Usefulness comments"
+    ],
+    [
+      "Mentioned pair discussion",
+      "3",
+      "Within the 4 replies"
+    ],
+    [
+      "Mentioned written reflection",
+      "1",
+      "Within the 4 replies"
+    ],
+    [
+      "No reply",
+      "2",
+      "Preference unknown"
+    ]
+  ],
+  "title" : "TRIAL FEEDBACK \/ ONE OPEN QUESTION",
+  "type" : "table"
+}

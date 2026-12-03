@@ -1,0 +1,28 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构周六班表：对话十、阅读六、写作四、每人只一班所以合计二十名学习者。",
+  "columns" : [
+    "Class",
+    "Learners"
+  ],
+  "rows" : [
+    [
+      "Conversation",
+      "10"
+    ],
+    [
+      "Reading",
+      "6"
+    ],
+    [
+      "Writing",
+      "4"
+    ],
+    [
+      "Total \/ one class each",
+      "20"
+    ]
+  ],
+  "title" : "SATURDAY CLASSES \/ FICTIONAL COUNTS",
+  "type" : "table"
+}

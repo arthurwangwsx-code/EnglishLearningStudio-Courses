@@ -1,0 +1,27 @@
+Original teaching diagram brief
+{
+  "alt" : "零起点到访次数柱状图，三场分别二十、二十六、二十四；可能重复访客，合计七十到访不等于七十独立学习者，未测语言成效。",
+  "columns" : [
+    "Session",
+    "Visits"
+  ],
+  "rows" : [
+    [
+      "Session 1",
+      "20"
+    ],
+    [
+      "Session 2",
+      "26"
+    ],
+    [
+      "Session 3",
+      "24"
+    ]
+  ],
+  "title" : "EXCHANGE TRIAL \/ VISITS PER SESSION",
+  "type" : "bars",
+  "unit" : "Visits \/ repeat visitors may appear again",
+  "yMaximum" : 40,
+  "yStep" : 10
+}
