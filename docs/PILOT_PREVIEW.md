@@ -1,3 +1,5 @@
+> Historical A/B four-format pilot. The new400-course0.2.0/pilot4 delivery is tracked in [FULL400_PILOT.md](FULL400_PILOT.md); original A/B bytes and evidence remain unchanged.
+
 # Four-lesson personal pilot preview
 
 This preview lets the project owner test the existing native course renderers and independent content updates. It contains the four original draft examples, not the 400 planned lessons or a reviewed curriculum. No independent teaching review is claimed.
@@ -19,6 +21,6 @@ Online acceptance remains separate: anonymous HTTPS to the fixed official source
 
 Feedback: arthur.wang.wsx@gmail.com.
 
-Both releases and all original asset hashes have [GitHub readback evidence](evidence/20261203-pilot-github-publication.json). The pilot channel now points to the original signed B envelope; original A and B release assets remain unchanged. Stable remains closed; the fixed public HTTPS update flow now has scoped native-client evidence. Later new pilot content needs sequence4 or higher; retain the issued2/3 records.
+Both releases and all original asset hashes have [GitHub readback evidence](evidence/20261203-pilot-github-publication.json). The pilot channel pointed to original B during A/B qualification; it now advances to the original full4000.2.0/pilot4 envelope. Original A and B release assets remain unchanged. Stable remains closed; the fixed public HTTPS update flow now has scoped native-client evidence. Later new pilot content needs sequence5 or higher; retain the issued2/3 records.
 
 The owner's native simulator client passed A download, B update, repeat check, saved-A rollback and restart in one App build, including process kills before and after B's authoritative write. Original synthetic learner facts and AAC bytes remained intact; this did not upload learner bodies or audio. See [the redacted client receipt](evidence/20261203-pilot-native-client-updates.json). This qualifies the update path, not full lesson integration, physical-device audio or teaching quality. The existing content validator retains its conservative full-integration=false status. Owner-only TestFlight1.0(22) has passed Apple processing and is assigned to the one-tester personal internal group (VALID / INTERNAL_ONLY / IN_BETA_TESTING). This does not establish that this specific build has been installed or physically tested.
