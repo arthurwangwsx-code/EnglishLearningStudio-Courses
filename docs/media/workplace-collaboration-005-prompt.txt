@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "活动组首日卡：九点主接待Rosa，九点十五B室短介绍，十点Sam带看任务板；带问题，无需到前完成项目。",
+  "columns" : [
+    "When",
+    "Who \/ where",
+    "Purpose"
+  ],
+  "rows" : [
+    [
+      "09:00",
+      "Rosa \/ main reception",
+      "Meet + ask route"
+    ],
+    [
+      "09:15",
+      "Room B",
+      "Short introduction"
+    ],
+    [
+      "10:00",
+      "Sam \/ buddy",
+      "Shared task board"
+    ],
+    [
+      "Bring",
+      "Your questions",
+      "No prior project required"
+    ]
+  ],
+  "title" : "FIRST MONDAY \/ EVENTS TEAM",
+  "type" : "table"
+}

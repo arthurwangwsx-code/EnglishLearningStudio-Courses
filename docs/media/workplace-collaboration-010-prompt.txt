@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "标牌交接表：房名已核；入口draft two共享文件夹待Kim对照场地方；最终牌未能印，Jo决定；Rae十六点前可问之后找指定联系人。",
+  "columns" : [
+    "Item",
+    "Status \/ location",
+    "Next owner \/ action"
+  ],
+  "rows" : [
+    [
+      "Room names",
+      "Checked",
+      "Keep checked list"
+    ],
+    [
+      "Entrance wording",
+      "Draft two \/ shared folder",
+      "Kim \/ compare venue reply"
+    ],
+    [
+      "Final signs",
+      "Not ready for print",
+      "Jo \/ release decision"
+    ],
+    [
+      "Questions today",
+      "Rae until16:00",
+      "Then named team contact"
+    ]
+  ],
+  "title" : "EVENT SIGNS \/ HANDOVER",
+  "type" : "table"
+}

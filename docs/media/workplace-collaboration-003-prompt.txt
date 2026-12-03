@@ -1,0 +1,71 @@
+Original teaching diagram brief
+{
+  "alt" : "虚构同层办公室：正门左下，接待左上，会议右上，茶水间右下。门口直走接待，再右转会议；北向朝上，茶水间非会面点。",
+  "columns" : [
+    "Place",
+    "Position",
+    "Role"
+  ],
+  "locations" : [
+    {
+      "id" : "door",
+      "name" : "Main door",
+      "x" : 0.17999999999999999,
+      "y" : 0.78000000000000003
+    },
+    {
+      "id" : "reception",
+      "name" : "Reception",
+      "x" : 0.17999999999999999,
+      "y" : 0.25
+    },
+    {
+      "id" : "meeting",
+      "name" : "Meeting room",
+      "x" : 0.71999999999999997,
+      "y" : 0.25
+    },
+    {
+      "id" : "kitchen",
+      "name" : "Kitchen",
+      "x" : 0.71999999999999997,
+      "y" : 0.78000000000000003
+    }
+  ],
+  "paths" : [
+    {
+      "from" : "door",
+      "label" : "Go ahead",
+      "to" : "reception"
+    },
+    {
+      "from" : "reception",
+      "label" : "Turn right",
+      "to" : "meeting"
+    }
+  ],
+  "rows" : [
+    [
+      "Main door",
+      "South-west",
+      "Start"
+    ],
+    [
+      "Reception",
+      "North-west",
+      "Go ahead \/ ask here"
+    ],
+    [
+      "Meeting room",
+      "North-east",
+      "Turn right at reception"
+    ],
+    [
+      "Kitchen",
+      "South-east",
+      "Not the meeting place"
+    ]
+  ],
+  "title" : "FICTIONAL OFFICE \/ SAME FLOOR",
+  "type" : "map"
+}

@@ -1,0 +1,38 @@
+Original teaching diagram brief
+{
+  "alt" : "演示指南协作表：产品周三中午两名称；支持依名称周三下午文字；设计周四两小时仅前两页需文字先好；负责人处理输入晚的范围时间取舍；对外清楚但内部演示不代表公开就绪。",
+  "columns" : [
+    "Owner",
+    "Contribution",
+    "Condition \/ next check"
+  ],
+  "rows" : [
+    [
+      "Product",
+      "2 feature names",
+      "Confirm Wednesday noon"
+    ],
+    [
+      "Support",
+      "Visitor questions + text",
+      "Needs names \/ ready Wednesday pm"
+    ],
+    [
+      "Design",
+      "2 hours Thursday \/ pages1–2",
+      "Text ready \/ limited scope"
+    ],
+    [
+      "Lead",
+      "Choose scope or timing change",
+      "If key input is late"
+    ],
+    [
+      "External message",
+      "Plain language",
+      "Internal demo ≠ public readiness"
+    ]
+  ],
+  "title" : "DEMO GUIDE \/ SHARED PLAN",
+  "type" : "table"
+}

@@ -1,0 +1,33 @@
+Original teaching diagram brief
+{
+  "alt" : "跨组表：运营容量草稿50未确认；传播写邀请依赖容量；支持答通行依赖最终房间；关键输入未决时负责人定发送范围。",
+  "columns" : [
+    "Team",
+    "Input \/ output",
+    "Dependency to resolve"
+  ],
+  "rows" : [
+    [
+      "Operations",
+      "Confirm capacity",
+      "Draft50 not approved"
+    ],
+    [
+      "Communications",
+      "Write invitation",
+      "Needs confirmed capacity"
+    ],
+    [
+      "Visitor Support",
+      "Answer access questions",
+      "Needs final room"
+    ],
+    [
+      "Event lead",
+      "Decide sending scope",
+      "If key input stays missing"
+    ]
+  ],
+  "title" : "OPEN DAY \/ SHARED DEPENDENCIES",
+  "type" : "table"
+}

@@ -1,0 +1,620 @@
+[
+  {
+    "id": "workplace-collaboration-001",
+    "titleEnglish": "Introducing Your Role and Team",
+    "presentation": "dialogue",
+    "objectives": [
+      "介绍岗位、团队及一项工作内容",
+      "用简短后续问题认识同事"
+    ],
+    "context": "虚构Field Studio的新同事交流，不涉及真实公司或私人工作资料。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Mira",
+        "b": "Noah"
+      },
+      "turns": [
+        [
+          "a",
+          "Hi, I'm Mira. I'm new here. I work in the design team.",
+          "你好，我Mira，新来，在设计组。"
+        ],
+        [
+          "b",
+          "Welcome! I'm Noah. I'm in customer support.",
+          "欢迎，我Noah，在客户支持。"
+        ],
+        [
+          "a",
+          "What do you do in your team?",
+          "你在团队做什么？"
+        ],
+        [
+          "b",
+          "I answer customer questions and share feedback with the product team. What about you?",
+          "回答客户问题，向产品组分享反馈。你呢？"
+        ],
+        [
+          "a",
+          "I make simple page designs and work with the writers. Is your desk near ours?",
+          "做简单页面设计，与作者合作。你的座位靠我们吗？"
+        ],
+        [
+          "b",
+          "Yes, near the window. We often work together, so please come and say hello.",
+          "对，窗边，常会合作，欢迎来打招呼。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "I'm in the…team或I work in…介绍团队，I answer、I make、I work with用一般现在时说日常工作。role是岗位职责，team是合作组，不要把部门名直接当所有具体任务。What do you do…?问工作内容，What about you?邀请对方回应。初识不必长篇履历，名字、团队、一项具体任务即可清楚开始。",
+      "examples": [
+        [
+          "I'm in the design team.",
+          "我在设计组。"
+        ],
+        [
+          "I answer customer questions.",
+          "我回答客户问题。"
+        ],
+        [
+          "I work with the writers.",
+          "我和作者合作。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Noah属于哪组，做什么？",
+        "choices": [
+          "Customer support; answers questions",
+          "Design; writes every page",
+          "Finance; approves all bills"
+        ],
+        "answer": 0,
+        "explanation": "Noah明确客户支持，回答问题并分享反馈。Mira才做页面设计，财务与所有账单未出现；介绍同事时要把人物团队任务正确关联。"
+      },
+      {
+        "prompt": "Mira说与谁合作？",
+        "choices": [
+          "Only herself",
+          "The writers",
+          "An unnamed legal team"
+        ],
+        "answer": 1,
+        "explanation": "Mira说work with the writers，说明合作对象。她没有说完全独做，也没提法律组；团队分工不应按印象添出未给职责。"
+      }
+    ],
+    "guided": {
+      "prompt": "用Mira身份向另一同事作简短介绍，包含新来、设计组、做页面设计与作者合作，再问对方团队和一项工作。不把Noah职责说成自己的。",
+      "criteria": [
+        "身份团队",
+        "具体任务合作对象",
+        "后续工作问题"
+      ],
+      "model": "Hi, I'm Mira, and I'm new here. I work in the design team, making simple page designs with the writers. Which team are you in, and what do you usually do?",
+      "words": [
+        25,
+        50
+      ]
+    },
+    "speaking": {
+      "prompt": "用虚构岗位作三句介绍，再问同伴团队及日常任务，不需讲真实雇主或客户。",
+      "criteria": [
+        "岗位团队任务清楚",
+        "一般现在时",
+        "问题承接对方"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构社区组织里你叫Alex，在活动组，准备房间并与志愿者合作；想认识通讯组同伴。写介绍和问题，不沿用设计客户工作。",
+      "criteria": [
+        "Alex活动组",
+        "房间志愿者任务",
+        "询问通讯职责"
+      ],
+      "model": "Hello, I'm Alex from the events team. I prepare the rooms and work with our volunteers. I understand you're in the newsletter team. What do you do there, and how can our teams work together?",
+      "words": [
+        25,
+        50
+      ]
+    },
+    "review": "不看对话回答：Mira和Noah的团队分别是什么？work with说明团队名还是合作对象？核对设计与支持、合作对象。用名字、团队、任务三步介绍虚构岗位，再问一个后续问题。明天换社区活动组，避免照搬不属于自己的职责；清楚介绍不需要公开真实雇主、客户或私人工作资料。"
+  },
+  {
+    "id": "workplace-collaboration-002",
+    "titleEnglish": "Finding the Right Colleague",
+    "presentation": "dialogue",
+    "objectives": [
+      "询问谁负责某项工作",
+      "区分协助者与决定负责人"
+    ],
+    "context": "虚构团队中Lin需要找到更新活动页面的同事，学习问清联系人而非按座位猜。",
+    "input": {
+      "type": "dialogue",
+      "roles": {
+        "a": "Lin",
+        "b": "Owen"
+      },
+      "turns": [
+        [
+          "a",
+          "Who updates the event page? I have the new date and a short description.",
+          "谁更新活动页？我有新日期和简介。"
+        ],
+        [
+          "b",
+          "Rosa updates the text. Dan checks the pictures before the page goes live.",
+          "Rosa更新文字，Dan上线前检查图片。"
+        ],
+        [
+          "a",
+          "Should I send everything to you?",
+          "全发你吗？"
+        ],
+        [
+          "b",
+          "I can help you find the right contact, but I don't approve the page. Please send the date and description to Rosa.",
+          "可帮找联系人，但我不批准页面。日期简介请给Rosa。"
+        ],
+        [
+          "a",
+          "And if I have a question about a picture?",
+          "图片问题呢？"
+        ],
+        [
+          "b",
+          "Ask Dan. You can tell both of them which event you mean so they don't have to guess.",
+          "问Dan，向两人说清哪个活动，免得猜。"
+        ]
+      ]
+    },
+    "language": {
+      "explanation": "Who updates…?用who作主语时后接updates单数形式，询问负责人。Rosa updates、Dan checks体现第三人称单数。help you find contacts不等于approve决定权，text与pictures分别有对应人。Should I send…?核对递交对象，which event说明事项身份，避免只因同事愿帮忙就把全部职责转给他。",
+      "examples": [
+        [
+          "Who updates the text?",
+          "谁更新文字？"
+        ],
+        [
+          "Dan checks the pictures.",
+          "Dan检查图片。"
+        ],
+        [
+          "I can help, but I don't approve the page.",
+          "我可协助，但不批准页面。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "日期和简介应发给谁？",
+        "choices": [
+          "Rosa",
+          "Dan only",
+          "Owen as automatic approver"
+        ],
+        "answer": 0,
+        "explanation": "Rosa更新文字，是日期简介的对应联系人。Dan检查图片，Owen只是帮找人而不批准页面，不能把协助与负责混同。"
+      },
+      {
+        "prompt": "问图片问题时还应说明什么？",
+        "choices": [
+          "Which event the picture belongs to",
+          "An invented password",
+          "That all colleagues have identical roles"
+        ],
+        "answer": 0,
+        "explanation": "Owen建议说明哪个活动，帮助联系人定位。密码不是这里需要的信息，角色也已分开；清楚事项身份比把无关资料全发送更有效。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Lin给Rosa写简短消息，说明有某个虚构活动的新日期简介，请她更新文字；图片问题会找Dan。不要把协助者Owen写成批准负责人。",
+      "criteria": [
+        "文字找Rosa",
+        "具体活动身份",
+        "图片找Dan"
+      ],
+      "model": "Hi Rosa, I have a new date and description for the community open-day page. I understand you update the text. Could I send the details to you? If I have a picture question, I'll ask Dan, who checks the images.",
+      "words": [
+        30,
+        55
+      ]
+    },
+    "speaking": {
+      "prompt": "模拟找负责人，问谁处理文字、谁处理图片，再复述同事协助范围。",
+      "criteria": [
+        "who主语搭配",
+        "角色不混用",
+        "具体事项说清"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：社区展览中Jo安排房间、Tia准备标牌、你只指路不批准。写给新志愿者的联系人说明，提醒说哪个展览，不套用网站文字职责。",
+      "criteria": [
+        "Jo房间Tia标牌",
+        "本人协助非批准",
+        "展览身份明确"
+      ],
+      "model": "For the spring exhibition, Jo arranges the rooms and Tia prepares the signs. I can help you find them, but I don't approve their plans. Please tell them which exhibition your question is about so they can understand the request.",
+      "words": [
+        30,
+        55
+      ]
+    },
+    "review": "合上对话回答：谁更新文字，谁查图片？Owen愿帮忙是否就是批准者？核对Rosa、Dan，不是。用Who…?问两个职责，再以第三人称回答。明天换社区展览联系人，清楚事项与角色；不要把一个人热心协助解释成接下全部责任，也不向错误联系人发送所有无关资料。"
+  },
+  {
+    "id": "workplace-collaboration-003",
+    "titleEnglish": "Finding Your Way Around the Office",
+    "presentation": "illustrated",
+    "objectives": [
+      "识别接待处、会议室与茶水间",
+      "结合原创办公示意图说明路线"
+    ],
+    "context": "原创虚构办公布局，房间与位置非真实公司信息。请结合示意图确认会面地点与问路位置。",
+    "input": {
+      "type": "reading",
+      "title": "A simple office route",
+      "english": "Enter through the main door and go straight ahead to reception. For your first meeting, turn right at reception. The meeting room is at the end of that path. The kitchen is south of the meeting room on this practice map, but it is not your meeting place. All four places shown are on the same floor. Ask reception if you are unsure where to go.",
+      "chinese": "从正门进直走接待处，首次会议在接待右转路尽头会议室。示意图上茶水间在会议室南，但非会议地点。四处同层，不清去接待问。"
+    },
+    "diagram": {
+      "type": "map",
+      "title": "FICTIONAL OFFICE / SAME FLOOR",
+      "columns": [
+        "Place",
+        "Position",
+        "Role"
+      ],
+      "rows": [
+        [
+          "Main door",
+          "South-west",
+          "Start"
+        ],
+        [
+          "Reception",
+          "North-west",
+          "Go ahead / ask here"
+        ],
+        [
+          "Meeting room",
+          "North-east",
+          "Turn right at reception"
+        ],
+        [
+          "Kitchen",
+          "South-east",
+          "Not the meeting place"
+        ]
+      ],
+      "locations": [
+        {
+          "id": "door",
+          "name": "Main door",
+          "x": 0.18,
+          "y": 0.78
+        },
+        {
+          "id": "reception",
+          "name": "Reception",
+          "x": 0.18,
+          "y": 0.25
+        },
+        {
+          "id": "meeting",
+          "name": "Meeting room",
+          "x": 0.72,
+          "y": 0.25
+        },
+        {
+          "id": "kitchen",
+          "name": "Kitchen",
+          "x": 0.72,
+          "y": 0.78
+        }
+      ],
+      "paths": [
+        {
+          "from": "door",
+          "to": "reception",
+          "label": "Go ahead"
+        },
+        {
+          "from": "reception",
+          "to": "meeting",
+          "label": "Turn right"
+        }
+      ],
+      "alt": "虚构同层办公室：正门左下，接待左上，会议右上，茶水间右下。门口直走接待，再右转会议；北向朝上，茶水间非会面点。"
+    },
+    "language": {
+      "explanation": "reception接待处，meeting room会议室，kitchen本题为茶水空间。go straight ahead直走，turn right at说明转弯地标，at the end of到路径尽头。same floor表示同一层，不需因图上下位置理解成上下楼；north在本示意图上方，是方向而非楼层。路线与房间用途都核对，避免看到茶水间就当作会议地点。",
+      "examples": [
+        [
+          "Go straight ahead to reception.",
+          "直走到接待。"
+        ],
+        [
+          "Turn right at reception for the meeting room.",
+          "接待右转去会议室。"
+        ],
+        [
+          "The places are on the same floor.",
+          "这些地方在同层。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "第一次会议应在哪里？",
+        "choices": [
+          "The kitchen",
+          "The meeting room after turning right at reception",
+          "A different floor not shown"
+        ],
+        "answer": 1,
+        "explanation": "路线先接待后右转到会议室，茶水间只是另一地标。文字明确同层，不能把图面上方理解成要乘电梯去另一楼。"
+      },
+      {
+        "prompt": "同层示意图中南北位置代表什么？",
+        "choices": [
+          "Direction on the map",
+          "A guaranteed number of stairs",
+          "A rule that every office is identical"
+        ],
+        "answer": 0,
+        "explanation": "图上南北是平面方向，所有地点仍同层，不提供楼梯数量。它是虚构布局，不代表每家办公室相同，现实不确定位置仍需问现场接待。"
+      }
+    ],
+    "guided": {
+      "prompt": "根据图给新同事写首次会议路线，含正门直走接待、右转会议室、同层、茶水间非会面点；不编房号、楼层或真实办公地址。",
+      "criteria": [
+        "转弯地标正确",
+        "同层不误上下楼",
+        "会议与厨房区分"
+      ],
+      "model": "From the main door, go straight ahead to reception. Turn right there and follow the path to the meeting room. All the places on this map are on the same floor. The kitchen is south of the meeting room, but it isn't our meeting place.",
+      "words": [
+        35,
+        65
+      ]
+    },
+    "speaking": {
+      "prompt": "沿图指路并介绍两个房间用途，让同伴指出从哪里右转。",
+      "criteria": [
+        "路径与图一致",
+        "同层空间清楚",
+        "不把地标都当终点"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构社区场地入口在右下，直向北接咨询处，再左转到左上排练室，仓库左下非排练地点，均同层。写路线，不沿用接待右转。",
+      "criteria": [
+        "先北咨询再左转",
+        "排练室非仓库",
+        "同层"
+      ],
+      "model": "From the entrance, walk north to the information desk. Turn left there and go to the rehearsal room. The store room is south of it, but it isn't the rehearsal space. All these places are on the same floor of the community building.",
+      "words": [
+        35,
+        65
+      ]
+    },
+    "review": "合上图回答：同层图上方是否另一楼？在哪里右转去会议室？核对不是、在接待处。用go ahead与turn right各说一句，再指出厨房不在会议路线内。明天画社区排练路线换方向练习，保留地标和用途；不要把虚构图当真实地址，也不因一次示意布局就推断所有办公地点相同。"
+  },
+  {
+    "id": "workplace-collaboration-004",
+    "titleEnglish": "Checking Your Start Time",
+    "presentation": "paged",
+    "objectives": [
+      "核对通常工作时段与首日例外",
+      "区分集合时间与日常班表"
+    ],
+    "context": "虚构团队班表，用于日程沟通，不陈述劳动法律、薪酬或真实公司制度。",
+    "input": {
+      "type": "reading",
+      "title": "A first-day exception",
+      "english": "The design team's usual hours in this story are nine to five, Monday to Thursday. On Friday, the team starts at eight thirty and finishes at four thirty. New colleague Jo has a first-day welcome on Monday at nine fifteen, but should arrive at reception at nine. The welcome time is not a later start for every Monday. Jo asks for a written copy of the schedule to check the details.",
+      "chinese": "本故事设计组周一至四通常九至五，周五八点半至四点半。Jo首日周一九点十五欢迎会，但九点到接待；欢迎会不代表每周一可晚到。Jo索书面表核对。"
+    },
+    "language": {
+      "explanation": "usual hours表示本故事通常班表，first-day welcome是一次安排。arrive at nine与welcome at nine fifteen对应到场和活动两个事件。Monday to Thursday是星期范围，on Friday引例外，finishes at说明结束。不要从一次欢迎会推出永久改班，也不把虚构时间当实际劳动标准；涉及自己的工作应核实际安排。",
+      "examples": [
+        [
+          "Our usual hours are nine to five in this schedule.",
+          "此表通常九至五。"
+        ],
+        [
+          "Please arrive at nine for the nine-fifteen welcome.",
+          "九点到参加九点十五欢迎。"
+        ],
+        [
+          "Friday starts earlier than the other listed days.",
+          "本表周五比另列日早。"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Jo首日几点到接待处？",
+        "choices": [
+          "Nine",
+          "Nine fifteen",
+          "Every Friday at five"
+        ],
+        "answer": 0,
+        "explanation": "九点到场、九点十五欢迎，两者不同。欢迎活动的钟点不能取代到场要求，周五另有通常时段也不对应这次周一报到。"
+      },
+      {
+        "prompt": "周五何时结束？",
+        "choices": [
+          "Five thirty",
+          "Four thirty",
+          "Nine fifteen"
+        ],
+        "answer": 1,
+        "explanation": "周五明确八点半至四点半，不应套周一至四五点结束。九点十五是首日欢迎会，也不是任何一天的结束时刻。"
+      }
+    ],
+    "guided": {
+      "prompt": "替Jo写班表确认，复述周一至四九至五、周五八点半至四点半、首日周一九点到九点十五欢迎，询问有变动如何通知，不作法律或薪酬推论。",
+      "criteria": [
+        "常态与周五例外",
+        "首日到场活动分开",
+        "变动联络问题"
+      ],
+      "model": "Please confirm the usual nine-to-five hours from Monday to Thursday and eight thirty to four thirty on Friday. On my first Monday, I'll arrive at reception at nine for the nine-fifteen welcome. How will you tell me if this schedule changes?",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "speaking": {
+      "prompt": "读一份合成班表，分别说常态、星期例外和一次首日活动，再请同伴复述。",
+      "criteria": [
+        "三个范围不混用",
+        "开始结束明确",
+        "不推真实制度"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构志愿队通常周末十至四，本周六说明会十点半但需十点十五到，周日不变。写确认，不能把本周六到场时间推成每周常态。",
+      "criteria": [
+        "通常十至四",
+        "本周六十点十五到十点半会",
+        "周日不变"
+      ],
+      "model": "The volunteer schedule is usually ten to four at weekends. This Saturday, I'll arrive at ten fifteen for the ten-thirty introduction. I understand that is a one-day arrangement, not a new time for every weekend. Sunday stays unchanged. Please confirm those details.",
+      "words": [
+        30,
+        60
+      ]
+    },
+    "review": "不看班表回答：欢迎会九点十五等于Jo九点十五才到吗？首日活动是否每周常态？核对九点到、不是。把星期范围、一次例外、到场和活动各写清楚。明天换志愿队表格，保留书面核对问题；本故事只训练工作时间语言，不代表真实劳动法、工资计算或任何雇主承诺。"
+  },
+  {
+    "id": "workplace-collaboration-005",
+    "titleEnglish": "A New Colleague's First Morning",
+    "presentation": "illustrated",
+    "objectives": [
+      "按报到卡组织首日沟通",
+      "提出联系人与任务不清处的问题"
+    ],
+    "context": "虚构新员工报到任务，人物、地点和时间是合成资料，不要求提交真实身份证件或账户信息。",
+    "input": {
+      "type": "reading",
+      "title": "People first, tasks next",
+      "english": "You are joining the events team on Monday. The welcome card says to meet Rosa at main reception at nine. A short introduction begins in Room B at nine fifteen. At ten, your buddy Sam will show you the shared task board. The card asks you to bring questions, not to complete a project before you arrive. If you cannot find Room B, ask Rosa rather than guess another room.",
+      "chinese": "周一加入活动组，九点主接待找Rosa，九点十五B室介绍，十点伙伴Sam带看共享任务板。带问题而非到前完成项目；找不到B问Rosa，不猜其他房。"
+    },
+    "diagram": {
+      "type": "table",
+      "title": "FIRST MONDAY / EVENTS TEAM",
+      "columns": [
+        "When",
+        "Who / where",
+        "Purpose"
+      ],
+      "rows": [
+        [
+          "09:00",
+          "Rosa / main reception",
+          "Meet + ask route"
+        ],
+        [
+          "09:15",
+          "Room B",
+          "Short introduction"
+        ],
+        [
+          "10:00",
+          "Sam / buddy",
+          "Shared task board"
+        ],
+        [
+          "Bring",
+          "Your questions",
+          "No prior project required"
+        ]
+      ],
+      "alt": "活动组首日卡：九点主接待Rosa，九点十五B室短介绍，十点Sam带看任务板；带问题，无需到前完成项目。"
+    },
+    "language": {
+      "explanation": "joining the team表示加入，buddy在这里是帮助熟悉工作的同伴，不一定主管。will show说明拟介绍动作，bring questions说明准备内容，不是提交项目。at main reception与in Room B区分地点，if you cannot find…ask…给问路条件。报到时可用I'm joining…、I'm here to meet…说明身份目的，不需编造已经完成的任务。",
+      "examples": [
+        [
+          "I'm joining the events team today.",
+          "今天加入活动组。"
+        ],
+        [
+          "I'm here to meet Rosa at reception.",
+          "来接待处见Rosa。"
+        ],
+        [
+          "Could you show me where Room B is?",
+          "能指B室在哪吗？"
+        ]
+      ]
+    },
+    "questions": [
+      {
+        "prompt": "Sam十点做什么？",
+        "choices": [
+          "Shows the shared task board",
+          "Approves a project already completed",
+          "Changes every colleague's start time"
+        ],
+        "answer": 0,
+        "explanation": "报到卡只说Sam介绍任务板，没有项目批准或改全体班表。buddy角色帮熟悉安排，不能从称呼自动扩成所有决定负责人。"
+      },
+      {
+        "prompt": "到达前明确要求准备什么？",
+        "choices": [
+          "Questions",
+          "A completed project",
+          "Real account passwords for a public lesson"
+        ],
+        "answer": 0,
+        "explanation": "卡片明确带问题，并否定到前完成项目。公开课程也不需真实密码；阅读准备要求应按文本，不为显得积极就增添未交办工作。"
+      }
+    ],
+    "guided": {
+      "prompt": "用新员工身份向Rosa写简短报到消息，说明活动组、周一九点接待、九点十五B室、十点Sam任务板，带问题并问B室路线，不声称已经做完项目。",
+      "criteria": [
+        "时间人物目的准确",
+        "准备问题非项目",
+        "礼貌问路"
+      ],
+      "model": "Hi Rosa, I'm joining the events team on Monday. I'll meet you at main reception at nine, then attend the nine-fifteen introduction in Room B. Sam will show me the task board at ten. I'll bring my questions. Could you show me the way to Room B?",
+      "words": [
+        35,
+        70
+      ]
+    },
+    "speaking": {
+      "prompt": "看卡模拟到场，先说明找谁和目的，再问一个不清信息，最后复述下一步。",
+      "criteria": [
+        "不只读数字",
+        "联系人与任务匹配",
+        "未知直接询问"
+      ]
+    },
+    "transfer": {
+      "prompt": "新情境：虚构展览志愿报到周六十点咨询台见Jo，十点半A室说明，十一点Pat带看展品清单；只带问题无须先装展。写确认与问路，不沿用新员工卡。",
+      "criteria": [
+        "三个时点人地对应",
+        "问题非先装展",
+        "A室路线询问"
+      ],
+      "model": "I'm joining the exhibition volunteers on Saturday. I'll meet Jo at the information desk at ten, attend the ten-thirty briefing in Room A and see the exhibit list with Pat at eleven. I'll bring questions rather than start setting up beforehand. Could you explain the way to Room A?",
+      "words": [
+        35,
+        70
+      ]
+    },
+    "review": "合上报到卡回答：九点找谁、十点谁带看什么？带问题是否等于先完成项目？核对Rosa、Sam任务板，不是。用身份、目的、下一步三句话演练报到。明天换志愿者卡，检查人、时、地和准备内容四项；面对不清信息直接问，不凭同事热心或职位称呼扩大职责。"
+  }
+]
