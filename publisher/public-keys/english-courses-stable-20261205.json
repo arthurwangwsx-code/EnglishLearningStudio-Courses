@@ -7,6 +7,6 @@
   "publicKeyBase64": "U2huFGWPN6/kSTLQmxBIC9CqVkNcRUD7tKuQs1f9ECk=",
   "publicKeySHA256": "5df45424a07247a91e5a37180aa595a8d253d5f9605f6bf50e6f77011081fb80",
   "repositoryID": 1479453367,
-  "state": "issued-not-published",
+  "state": "published-release-stable5",
   "storage": "project-git-ignored-private-file"
 }

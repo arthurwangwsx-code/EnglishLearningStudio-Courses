@@ -1,0 +1,39 @@
+{
+  "repositoryID": 1479453367,
+  "releaseID": 470185231,
+  "tag": "courses-v0.3.0",
+  "url": "https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.3.0",
+  "sourceCommit": "74e053f38bfb2681d584669ec34abd11ab09e812",
+  "publisherCommit": "c72018bee364dead957a0f41891ef4fd0a45cc60",
+  "sequence": 5,
+  "version": "0.3.0",
+  "lessons": 400,
+  "publishedLessons": 400,
+  "humanReviewedLessons": 0,
+  "prerelease": false,
+  "serverImmutable": false,
+  "assetSHA256": {
+    "courses.zip": "a3346a6e619498ff417f05392af1963595a08547376fba8f30f44e202a252b0f",
+    "manifest.json": "25273de3bebe04aa35b1fe748de916843227c02da576d441ca8304c51bed3625",
+    "envelope.json": "891e4943bf6355e4708cdd7bcd52e8829f6dbaeb10c746c0fb7973b5f5da70ca",
+    "SHA256SUMS.txt": "7163016a12c342c1823a8a417d7bd081eaa88f1bb5363d7d3075064359f06cf8"
+  },
+  "allRemoteBytesMatchOriginals": true,
+  "anonymousHTTPSReadback": true,
+  "independentPublicSignatureVerified": true,
+  "privateKeysUsedDuringPublication": false,
+  "appNativeVerified": false,
+  "channelOpened": false,
+  "ci": [
+    {
+      "conclusion": "success",
+      "headSha": "c72018bee364dead957a0f41891ef4fd0a45cc60",
+      "status": "completed",
+      "url": "https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/actions/runs/47503788971",
+      "workflowName": "Validate curriculum contract"
+    }
+  ],
+  "gate": "run-a8760220eedf4d4080d263ad17e289c8",
+  "checkedAt": "2026-12-05T09:25:12.350770+00:00"
+}
+

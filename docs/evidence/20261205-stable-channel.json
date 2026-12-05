@@ -1,0 +1,117 @@
+{
+  "checkedAt": "2026-12-05T15:03:39.174010+00:00",
+  "version": "0.3.0",
+  "sequence": 5,
+  "publishedLessons": 400,
+  "humanReviewedLessons": 0,
+  "releaseURL": "https://github.com/arthurwangwsx-code/EnglishLearningStudio-Courses/releases/tag/courses-v0.3.0",
+  "sourceCommit": "74e053f38bfb2681d584669ec34abd11ab09e812",
+  "channelEnvelopeSHA256": "891e4943bf6355e4708cdd7bcd52e8829f6dbaeb10c746c0fb7973b5f5da70ca",
+  "unchangedPilotEnvelopeSHA256": "7135a585a5afff792807890824a3e00f05ebda331328f107bd28ba2f151097e0",
+  "originalSignatureBytesReused": true,
+  "newSigningOperation": false,
+  "appBuild": "1.0(25)",
+  "appProductionInputsSHA256": "c574e18d3e3cbcf31cfc5f1e2a6088f23bbc2216603ad02bc9d5888855551f31",
+  "appBuildInputsSHA256": "a9f0a94045beec4b2d34e07f76115e141ff9dabe000a07a56fcbf2d940a0f719",
+  "qualification": {
+    "native": {
+      "totalTestCount": 175,
+      "passedTests": 174,
+      "failedTests": 0,
+      "skippedTests": 1,
+      "testFailures": [],
+      "conditionalSkips": [
+        {
+          "test": "SpeechPlaybackFileTests/testCaseVariantCannotBypassRootReservationWhenVolumeIsCaseInsensitive()",
+          "reason": "Test skipped - This private test volume is case-sensitive; ancestor-symlink identity coverage runs separately."
+        }
+      ]
+    },
+    "ipadUI": {
+      "totalTestCount": 10,
+      "passedTests": 10,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "testFailures": []
+    },
+    "iphoneUI": {
+      "totalTestCount": 4,
+      "passedTests": 4,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "testFailures": []
+    }
+  },
+  "qualificationSources": {
+    "mode": "UNCHANGED_APP_COMPONENT_REUSE",
+    "native": "profiles197-v7",
+    "ipadNavigation": "profiles197-v7",
+    "ipadLearning": "profiles197-v9",
+    "iphone": "profiles197-v10",
+    "componentReuse": {
+      "sourceTag": "profiles197-v7",
+      "checkpoint": "build/evidence/profiles197-v7/components-checkpoint.json",
+      "originalWholeRunStatus": "FAILED_LEARNING_UI",
+      "originalBuildInputsSHA256": "91b1520d5da2430dfbd15f2dbf8094ccf2694d21b7861aa81053e7ae08396647",
+      "currentBuildInputsSHA256": "a9f0a94045beec4b2d34e07f76115e141ff9dabe000a07a56fcbf2d940a0f719",
+      "allowedChangedInputs": [
+        "UITests/CourseDiscoveryUITests.swift",
+        "UITests/LearnerProfileUITests.swift"
+      ],
+      "sameProductionAndNativeBytes": true,
+      "sameToolchain": true,
+      "sameCompleteExecutionTemplate": true,
+      "generatedConfiguration": {
+        "originalSHA256": "bd2157ddc27bf9a86599794cfe091027519f532dd8469fc400176655757462d0",
+        "currentSHA256": "68fa71c629ee9be4ef3459785f65740dd0003124d43e021e98fc855c299f78ac",
+        "identical": false,
+        "observedDifference": {
+          "path": "__xctestrun_metadata__/CodeCoverageBuildableInfos",
+          "removedBuildableIdentifier": "Markdown:primary",
+          "removedEntrySHA256": "55d14ce6f50f9cb8e6df387914c3b8d7feaaa6eadc6db276f8ab113475ae928e",
+          "originalEntries": 5,
+          "generatedEntries": 4
+        }
+      },
+      "executionTemplate": {
+        "path": "build/evidence/profiles197-v7/frozen-products/EnglishLearningStudio_iphonesimulator27.2-arm64.xctestrun",
+        "sha256": "bd2157ddc27bf9a86599794cfe091027519f532dd8469fc400176655757462d0",
+        "canonicalSHA256": "bd2157ddc27bf9a86599794cfe091027519f532dd8469fc400176655757462d0"
+      },
+      "sameDeviceAndRuntime": {
+        "architecture": "arm64",
+        "deviceId": "A80504FB-8C93-49F6-BFAD-7588C8557674",
+        "deviceName": "EnglishStudio-CoursePlatform-iPadMini-QA",
+        "modelName": "iPad mini (A17 Pro)",
+        "osBuildNumber": "23C54",
+        "osVersion": "26.2",
+        "platform": "iOS Simulator"
+      },
+      "originalResultSummarySHA256": {
+        "native": "4d483cb9d8a89f6919d01ffad9f685e0b60fee446007194060c2cf7e3c8abe6a",
+        "ui-navigation": "e3883335f0720592ab5da9811a5ae619c19e065fd08fe81eae7a4e5db3a10b61",
+        "ui-learning": "d51652b8f18f8ece6524379d2ce11ac94956202d68eacf90a0bbe3f37c074359"
+      },
+      "originalComponentHashes": {
+        "appBundleSHA256": "dd4225d9541c56a8388ab98628200ba4fd0ce0783cbc420e6b1c343d2bca2fbb",
+        "nativeTestBundleSHA256": "9b6b3704ded397cd009c2a5e8509f72c7cf64934fb6f37fb8ada687ba9a9a562",
+        "uiRunnerSHA256": "0c8592d63f76179c579b70adc8a298d3b72498b6ad82a148ea900c1305eff730",
+        "unaffectedProductsSHA256": "ae1f3a4adddcabedc4b40336f8926a17447d72c7588075e695b6525574410009",
+        "allProductsManifestSHA256": "ca85103ad11afb0dcfd250ffc9d845d47f4edc666bf5b7adf73316ed213729bd"
+      },
+      "currentComponentHashes": {
+        "appBundleSHA256": "dd4225d9541c56a8388ab98628200ba4fd0ce0783cbc420e6b1c343d2bca2fbb",
+        "nativeTestBundleSHA256": "9b6b3704ded397cd009c2a5e8509f72c7cf64934fb6f37fb8ada687ba9a9a562",
+        "uiRunnerSHA256": "7d3e106d3fe98644d6a81f6fbab63308a82d332e3deee8dd6aa0d691b27a1a2b",
+        "unaffectedProductsSHA256": "ae1f3a4adddcabedc4b40336f8926a17447d72c7588075e695b6525574410009",
+        "allProductsManifestSHA256": "1d18de13cbea3773a0ac8e7e6596c6930ca5d1a9a5ba196e36ec5d9ee1bdf6ec"
+      },
+      "nativeResult": "build/evidence/profiles197-v7/native.xcresult",
+      "navigationResult": "build/evidence/profiles197-v7/ui-navigation.xcresult",
+      "failedLearningResultPreserved": "build/evidence/profiles197-v7/ui-learning.xcresult",
+      "description": "Same unchanged production App and native product; V7 native/multiwindow plus new learning UI, using explicitly distinct UI runners."
+    }
+  },
+  "testFlightDelivery": "PENDING_SEPARATE_APPLE_RECEIPT",
+  "physicalDeviceInstallVerified": false
+}
