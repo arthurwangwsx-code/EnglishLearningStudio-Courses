@@ -49,13 +49,24 @@ def reject_reused_input(materials):
         previous.append((identity, normalized, shingles))
 
 
+def validate_coverage(ids, plan, require_complete=False):
+    """Check identities and category coverage without reading or grading content."""
+    ids = list(ids)
+    require(len(set(ids))==len(ids), 'duplicate authored identity')
+    require(set(ids)<=set(plan), 'unknown authored ID')
+    counts=Counter(plan[identity]['categoryId'] for identity in ids)
+    if require_complete:
+        require(set(ids)==set(plan), 'all400 planned IDs must have real authored files')
+        require(len(counts)>=20 and all(n>=20 for n in counts.values()), 'each category needs20 complete lessons')
+    return counts
+
+
 def audit(rows, plan, require_complete=False):
     ids = [r['id'] for r in rows]
-    require(len(set(ids))==len(ids), 'duplicate authored identity')
-    materials=[];counts=Counter();presentations=Counter();levels=Counter()
+    counts=validate_coverage(ids,plan,require_complete)
+    materials=[];presentations=Counter();levels=Counter()
     for row in rows:
-        require(row['id'] in plan, 'unknown authored ID')
-        p=plan[row['id']];counts[p['categoryId']]+=1;levels[p['targetLevel']]+=1;presentations[row['presentation']]+=1
+        p=plan[row['id']];levels[p['targetLevel']]+=1;presentations[row['presentation']]+=1
         source=row['input'];spoken=' '.join(t[1] for t in source['turns']) if source['type']=='dialogue' else source['english']
         materials.append((row['id'],spoken))
         require(len(english_words(spoken)) >= {'A1':45,'A2':75,'B1':105,'B2':140}[p['targetLevel']], 'input too short for a complete situation: '+row['id'])
@@ -92,12 +103,13 @@ def audit(rows, plan, require_complete=False):
                     'media brief differs from authored diagram; regenerate media: '+row['id'])
     reject_reused_input(materials)
     if require_complete:
-        require(set(ids)==set(plan), 'all400 planned IDs must have real authored files')
-        require(len(counts)>=20 and all(n>=20 for n in counts.values()), 'each category needs20 complete lessons')
         require(set(presentations)=={'dialogue','paged','illustrated'}, 'missing a native presentation')
-    return {'authoredLessons':len(rows),'selfCheckedForPersonalPreview':len(rows),'humanReviewedLessons':0,
+    return {'scope':'authored-content-automatic-check',
+            'plannedLessons':len(plan),'missingPlannedLessons':len(set(plan)-set(ids)),
+            'authoredLessons':len(rows),'selfCheckedForPersonalPreview':len(rows),'humanReviewedLessons':0,
             'categoryCounts':dict(sorted(counts.items())),'levelCounts':dict(sorted(levels.items())),
-            'presentations':dict(sorted(presentations.items())),'all400Complete':len(rows)==len(plan)}
+            'presentations':dict(sorted(presentations.items())),'all400Complete':set(ids)==set(plan),
+            'publicationVerification':'Not assessed; authored completeness does not establish pilot publication, stable release or App installation.'}
 
 
 def main():

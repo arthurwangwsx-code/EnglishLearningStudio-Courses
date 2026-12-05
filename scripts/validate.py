@@ -182,7 +182,18 @@ def main():
     for sample in samples:
         require(sample['id'] in planned and sample['categoryId'] == planned[sample['id']]['categoryId'] and sample['targetLevel'] == planned[sample['id']]['targetLevel'], 'sample differs from plan')
     require(len(samples) >= 3 and {x['presentation'] for x in samples} == {'dialogue','paged','illustrated'}, 'examples must cover all three presentations')
-    print(json.dumps({'categories':categories,'plannedLessons':lessons,'formatDraftExamples':len(samples),'reviewedLessons':0,'publishedLessons':0,'localMediaPreflight':media,'appIntegrationVerified':False}))
+    print(json.dumps({
+        'scope':'planning-and-format-examples',
+        'categories':categories,'plannedLessons':lessons,
+        'formatDraftExamples':len(samples),'reviewedLessons':0,'publishedLessons':0,
+        'localMediaPreflight':media,'appIntegrationVerified':False,
+        'summaryNotes':{
+            'formatDraftExamples':'Counts examples/ only, not the substantive courses in lessons/.',
+            'publishedLessons':'Legacy stable-teaching-release count; signed pilot drafts are not counted or assessed here.',
+            'appIntegrationVerified':'Not checked by this repository-only command; false does not mean the App has no courses.'
+        },
+        'authoredContentAuditCommand':'python3 -B scripts/validate_authored_curriculum.py --require-complete'
+    }))
 
 if __name__ == '__main__':
     main()

@@ -6,7 +6,7 @@ import unittest
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from validate_authored_curriculum import audit, reject_reused_input, validate_bar_data
+from validate_authored_curriculum import audit, reject_reused_input, validate_bar_data, validate_coverage
 from compile_authored_lessons import material
 from validate import parse_lesson
 
@@ -17,9 +17,40 @@ class AuthoredCurriculumTests(unittest.TestCase):
         self.row=copy.deepcopy(json.loads((ROOT/'authoring/daily-connections.json').read_text())[0])
 
     def test_partial_corpus_cannot_claim_all400_delivery(self):
-        self.assertFalse(audit([self.row],self.plan)['all400Complete'])
+        result=audit([self.row],self.plan)
+        self.assertFalse(result['all400Complete'])
+        self.assertEqual(result['plannedLessons'],400)
+        self.assertEqual(result['missingPlannedLessons'],399)
         with self.assertRaisesRegex(ValueError,'all400'):
             audit([self.row],self.plan,True)
+
+    def test_complete_coverage_accepts_every_planned_identity(self):
+        counts=validate_coverage(list(self.plan),self.plan,True)
+        self.assertEqual(len(counts),20)
+        self.assertEqual(sum(counts.values()),400)
+        self.assertEqual(set(counts.values()),{20})
+
+    def test_missing_category_fails_before_content_is_read(self):
+        ids=[identity for identity,item in self.plan.items()
+             if item['categoryId']!='reading-information']
+        self.assertEqual(len(ids),380)
+        # Coverage loss must fail before reading any lesson bodies or media.
+        with self.assertRaisesRegex(ValueError,'all400'):
+            audit([{'id':identity} for identity in ids],self.plan,True)
+
+    def test_same_total_cannot_hide_a_missing_identity_with_a_duplicate(self):
+        ids=list(self.plan)
+        ids[-1]=ids[0]
+        self.assertEqual(len(ids),400)
+        with self.assertRaisesRegex(ValueError,'duplicate authored identity'):
+            validate_coverage(ids,self.plan,True)
+
+    def test_same_total_cannot_replace_a_planned_identity_with_an_unknown_one(self):
+        ids=list(self.plan)
+        ids[-1]='unplanned-replacement-001'
+        self.assertEqual(len(ids),400)
+        with self.assertRaisesRegex(ValueError,'unknown authored ID'):
+            validate_coverage(ids,self.plan,True)
 
     def test_pronunciation_lessons_are_discoverable_by_declared_skill(self):
         self.row['id']='pronunciation-listening-001'
