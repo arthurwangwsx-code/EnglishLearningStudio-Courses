@@ -1,8 +1,8 @@
 # Building immutable unsigned course packages
 
-The build command creates an unsigned ZIP payload and its exact format2 manifest. It does not sign, create a GitHub release, configure a key, upload files or activate content in an App. The default and stable path requires explicitly prepared original/licensed material with reviewed metadata; structural validation does not perform human editorial review. The repository still has 400 planned titles, 4 draft examples and zero reviewed/published courses.
+The build command creates an unsigned ZIP payload and its exact format2 manifest. It does not sign, publish, configure trust or activate content in an App. The default/stable path accepts original or licensed material with published or reviewed metadata and explicit distribution rights. Published material requires renderer3 and course.published.v1; reviewed retains its real reviewer requirement. There are 400 authored published lessons, while examples/ remains four draft format fixtures. Structural validation does not perform human teaching review. See [current release contract](PUBLISHED_RELEASE.md).
 
-Prepare a canonical directory with `lessons/<stable-id>.md` and the image files referenced under `assets/`. Keep private learner data, App source, recordings and credentials outside it. Every included lesson needs its real review/rights metadata. Use a separate, explicit JSON map of image path to license when illustrations are included. No automatic draft-to-reviewed conversion exists.
+Prepare a canonical directory with lessons/<stable-id>.md and the images referenced under assets/. Keep private learner data, App source, recordings and credentials outside it. Every included lesson retains truthful publication/review/rights metadata. Use an explicit image-path-to-license map for illustrations. No automatic draft-to-reviewed conversion exists.
 
 ```sh
 python3 -B scripts/build_package.py --source /absolute/prepared-content --output /absolute/new-output --content-version 0.2.0 --sequence 8 --media-licenses /absolute/media-licenses.json

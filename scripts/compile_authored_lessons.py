@@ -1,4 +1,4 @@
-"""Serialize individually authored lesson material into the existing renderer2.
+"""Serialize individually authored lesson material into renderer3 owner releases.
 
 This does not generate teaching content from titles or claim human approval.
 Every input, example, answer, model and transfer task comes from authoring/*.json.
@@ -9,8 +9,15 @@ from pathlib import Path
 from validate import ROOT, parse_lesson, require, unique_json
 
 
-EXISTING_REVISIONS = {'food-dining-002': 2, 'grammar-patterns-001': 2,
-                      'workplace-collaboration-003': 3, 'email-messaging-008': 3}
+PILOT4_REVISIONS = {'food-dining-002': 2, 'grammar-patterns-001': 2,
+                   'workplace-collaboration-003': 3, 'email-messaging-008': 3}
+# Immutable mapping for 0.3.0: repeated compilation must not increment revisions.
+PUBLISHED_REVISIONS = {identity: revision + 1 for identity, revision in PILOT4_REVISIONS.items()}
+PUBLISHED_DEFAULT_REVISION = 2
+PUBLISHED_LICENSE = (
+    'Owner-authorized original educational content for official EnglishLearningStudio '
+    'distribution and personal App use; independent teaching review pending.'
+)
 
 
 def material(row, plan):
@@ -68,18 +75,20 @@ def material(row, plan):
     blocks.insert(-1, dict(id='say-it', type='speaking', page=3, required=True,
                           prompt=row['speaking']['prompt'], successCriteria=row['speaking']['criteria'], referenceTurnIds=refs))
     blocks.append(dict(id='retrieval-review', type='text', page=4, required=True, markdown=row['review']))
-    meta = dict(schemaVersion=1, minRendererVersion=2, id=row['id'],
-                revision=EXISTING_REVISIONS.get(row['id'], 1), categoryId=expected['categoryId'],
+    meta = dict(schemaVersion=1, minRendererVersion=3, id=row['id'],
+                revision=PUBLISHED_REVISIONS.get(row['id'], PUBLISHED_DEFAULT_REVISION), categoryId=expected['categoryId'],
                 title=expected['title'], titleEnglish=row['titleEnglish'], targetLevel=level,
                 minutes={'A1':10,'A2':12,'B1':15,'B2':18}[level], presentation=row['presentation'],
-                objectives=row['objectives'], skills=skills, status='draft', rights='original',
-                extensions={'authoring':'individually-authored-personal-preview', 'humanReview':'pending'})
+                objectives=row['objectives'], skills=skills, status='published', rights='original',
+                license=PUBLISHED_LICENSE,
+                extensions={'authoring':'individually-authored-owner-release', 'humanReview':'pending',
+                            'publicationAuthorization':'owner-20261205', 'audience':'adult'})
     chunks = ['# ' + meta['title'] + ' · ' + meta['titleEnglish'],
-              '> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.']
+              '> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.']
     for kind, obj in [('els-meta',meta), *[('els-block',b) for b in blocks]]:
         chunks.append('```' + kind + '\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n```')
     result = '\n\n'.join(chunks) + '\n'
-    parse_lesson(result)
+    parse_lesson(result, for_release=True)
     return result
 
 
@@ -97,7 +106,8 @@ def main():
         output = ROOT/'lessons'/(row['id']+'.md');content=material(row, plan)
         if args.check: require(output.exists() and output.read_text(encoding='utf-8')==content, 'authored Markdown drift: '+row['id'])
         else: output.parent.mkdir(exist_ok=True);output.write_text(content, encoding='utf-8')
-    print(json.dumps({'individuallyAuthored':len(authored),'humanReviewed':0,'mode':'check' if args.check else 'serialize'}))
+    print(json.dumps({'individuallyAuthored':len(authored),'declaredPublishedLessons':len(authored),
+                      'humanReviewed':0,'mode':'check' if args.check else 'serialize'}))
 
 
 if __name__=='__main__': main()

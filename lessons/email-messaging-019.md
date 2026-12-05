@@ -1,13 +1,13 @@
 # 识别邮件语气风险 · Spot Tone Risks Before Sending
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "email-messaging-019",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "email-messaging",
   "title": "识别邮件语气风险",
   "titleEnglish": "Spot Tone Risks Before Sending",
@@ -25,11 +25,14 @@
     "speaking",
     "reading"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

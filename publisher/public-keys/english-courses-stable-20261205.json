@@ -1,0 +1,12 @@
+{
+  "algorithm": "Ed25519",
+  "channel": "stable",
+  "formatVersion": 1,
+  "independentRecoveryVerified": false,
+  "keyID": "english-courses-stable-20261205",
+  "publicKeyBase64": "U2huFGWPN6/kSTLQmxBIC9CqVkNcRUD7tKuQs1f9ECk=",
+  "publicKeySHA256": "5df45424a07247a91e5a37180aa595a8d253d5f9605f6bf50e6f77011081fb80",
+  "repositoryID": 1479453367,
+  "state": "key-available-not-published",
+  "storage": "project-git-ignored-private-file"
+}

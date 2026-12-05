@@ -1,13 +1,13 @@
 # 处理多方立场冲突 · Make Conflicting Priorities Visible
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "meetings-discussions-016",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "meetings-discussions",
   "title": "处理多方立场冲突",
   "titleEnglish": "Make Conflicting Priorities Visible",
@@ -25,11 +25,14 @@
     "speaking",
     "listening"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

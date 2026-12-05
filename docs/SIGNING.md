@@ -1,6 +1,6 @@
 # Local course signing tools
 
-These tools build an immutable package from reviewed source and add an Ed25519 manifest seal. They do not publish a Release, update a channel, configure App trust, perform editorial review or install anything. The four `examples/` remain drafts and are rejected by the default and stable build gate. Explicit personal pilot preparation is described below.
+These tools build immutable packages from published or reviewed source and add an Ed25519 manifest seal. They do not publish a Release, update a channel, configure App trust, perform teaching review or install anything. The four examples/ remain drafts and are rejected by the stable build gate. Renderer3 adds course.published.v1 without inventing human review; the new stable identity remains distinct from the retained pilot identity. See [current release contract](PUBLISHED_RELEASE.md). Historical pilot preparation is described below.
 
 ## Key storage chosen by the project owner
 

@@ -43,7 +43,7 @@ class ReadingWritingContractTests(unittest.TestCase):
     def test_same_swift_negative_cases(self):
         replacements = [
             ('"minRendererVersion":2', '"minRendererVersion":1'),
-            ('"minRendererVersion":2', '"minRendererVersion":3'),
+            ('"minRendererVersion":2', '"minRendererVersion":4'),
             ('"skill":"reading"', '"skill":null'),
             ('"skill":"reading"', '"skill":"writing"'),
             ('"skills":["reading","writing","grammar"]', '"skills":["writing","grammar"]'),

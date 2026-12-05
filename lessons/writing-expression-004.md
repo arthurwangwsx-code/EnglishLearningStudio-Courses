@@ -1,13 +1,13 @@
 # 写短邀请与回应 · Write an Invitation and a Clear Reply
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "writing-expression-004",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "writing-expression",
   "title": "写短邀请与回应",
   "titleEnglish": "Write an Invitation and a Clear Reply",
@@ -25,11 +25,14 @@
     "speaking",
     "listening"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

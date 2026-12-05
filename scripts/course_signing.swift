@@ -188,7 +188,7 @@ private func readManifest(_ path: String, channel: String) throws -> Data {
     let object = try JSONSerialization.jsonObject(with: bytes) as? [String: Any]
     let required: Set<String> = ["formatVersion", "repositoryID", "contentVersion", "sequence", "schemaVersion", "minRendererVersion", "packageSHA256", "packageBytes", "maximumUnpackedBytes", "lessons", "assets"]
     guard let object, header.repositoryID == repositoryID, (1...2).contains(header.formatVersion),
-          header.schemaVersion == 1, (1...2).contains(header.minRendererVersion), header.sequence > 0,
+          header.schemaVersion == 1, (1...3).contains(header.minRendererVersion), header.sequence > 0,
           (1...100 * 1_048_576).contains(header.packageBytes),
           (1...256 * 1_048_576).contains(header.maximumUnpackedBytes),
           header.contentVersion.range(of: "^[0-9]{1,4}\\.[0-9]{1,4}\\.[0-9]{1,4}\\z", options: .regularExpression) != nil,
@@ -201,6 +201,9 @@ private func readManifest(_ path: String, channel: String) throws -> Data {
               Set(capabilities).count == capabilities.count else { throw SigningFailure.input }
         if capabilities.contains("course.pilot-draft.v1") {
             guard channel == "pilot", header.minRendererVersion >= 2 else { throw SigningFailure.input }
+        }
+        if capabilities.contains("course.published.v1") {
+            guard header.minRendererVersion >= 3 else { throw SigningFailure.input }
         }
     }
     return bytes

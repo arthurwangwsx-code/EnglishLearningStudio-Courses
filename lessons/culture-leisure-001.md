@@ -1,13 +1,13 @@
 # 介绍个人爱好 · What Do You Enjoy Doing?
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "culture-leisure-001",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "culture-leisure",
   "title": "介绍个人爱好",
   "titleEnglish": "What Do You Enjoy Doing?",
@@ -25,11 +25,14 @@
     "speaking",
     "listening"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

@@ -1,6 +1,6 @@
-# Content version and update lifecycle — proposed
+# Content version and update lifecycle
 
-No stable content releases currently exist. The 400 planned titles are not catalog entries available for installation. The four examples are drafts, including the renderer2 reading/writing pilot. This document specifies the future pipeline, not a working App updater.
+Current direction (2026-12-05): all 400 authored lessons are owner-authorized published content. Release 0.3.0 / stable5 is being issued and qualified with renderer3; its signed package is also bundled for automatic offline preparation in each adult learner profile. Human teaching review remains pending. [PUBLISHED_RELEASE.md](PUBLISHED_RELEASE.md) is the current acceptance and evidence entry. Later paragraphs describing pilot A/B or TestFlight21 retain historical context and do not limit this authorization.
 
 ## Independent version axes
 
@@ -9,7 +9,7 @@ No stable content releases currently exist. The 400 planned titles are not catal
 3. Content release: e.g. `courses-v1.0.0`, immutable lesson/asset/catalog snapshot; normal teaching-content updates within supported capabilities need no App release.
 4. Lesson revision: increases when a particular lesson changes; records retain the old exact revision.
 
-Only reviewed lesson revisions are compiled into a stable catalog. Planning manifests and draft examples never appear as finished lessons. After review and client qualification, CI produces explicit release assets rather than relying on on-demand GitHub source ZIPs. Prefer immutable GitHub releases; do not move tags or replace published bytes. A correction is a new version with release notes. The stable channel pointer selects a known release and monotonic sequence; it is not the curriculum itself.
+Published or reviewed revisions with explicit rights can enter stable packages. Draft examples and planning titles are not finished lessons. Published does not mean human reviewed. Release assets are exact signed artifacts; do not move tags or replace published bytes. Corrections use a new content version and new lesson revisions. The stable pointer selects a known release and monotonic sequence.
 
 A future manifest includes repository numeric ID, content/schema version, minimum renderer, capabilities, release sequence, declared lesson/asset counts, HTTPS asset URLs, byte sizes, SHA-256, release notes and signature/key ID. A digest detects byte corruption; it does not authenticate a maliciously replaced manifest. Production trust must include a pinned content-signing public key and verified manifest, with explicit key custody and rotation design before enabling stable downloads. GitHub CLI release attestations can help release validation but are not a substitute for implementing client verification.
 
@@ -38,11 +38,11 @@ The [foreground download contract](DOWNLOADS.md) defines fixed official location
 | Gate | Required evidence |
 |---|---|
 | Contract | IDs, schema, all references, typed blocks, bounds, asset checks and versions pass |
-| Editorial | Objective/level/English/translation/answer/rationale/transfer reviewed; explicit media/content rights |
+| Content | Complete objectives/input/practice/answers/rationale/transfer; explicit media/content rights; truthful human-review status |
 | Rendering | All three native presentations, captions, accessibility and offline fallback qualified |
 | Update | Upgrade, duplicate install, interruption, corrupt media, unknown capability, source withdrawal and rollback preserve facts |
 | Personal beta | App build supporting the renderer installed via TestFlight; an independent content-only update is seen without reinstalling the App |
-| Stable | Review receipt + immutable artifacts + signatures/hashes + compatibility + trusted channel pointer |
+| Stable | Owner publication authorization + immutable artifacts + signatures/hashes + compatibility + trusted channel pointer |
 
 CI currently runs contract validation only, on push/PR with read-only permissions. It does not publish content packages or claim editorial review. Release automation and App integration are subsequent work.
 

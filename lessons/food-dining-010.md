@@ -1,13 +1,13 @@
 # 朋友聚餐安排任务 · Planning Dinner With Friends
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "food-dining-010",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "food-dining",
   "title": "朋友聚餐安排任务",
   "titleEnglish": "Planning Dinner With Friends",
@@ -25,11 +25,14 @@
     "speaking",
     "reading"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

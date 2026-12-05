@@ -1,4 +1,4 @@
-"""Draft content-contract validator. Not an App parser, installer or security qualification."""
+"""Content-contract validator. Not an App parser, installer or security qualification."""
 import json
 import hashlib
 import re
@@ -58,13 +58,17 @@ def parse_lesson(source, for_release=False):
     m, blocks = values[0], values[1:]
     require(META <= set(m) <= META | {'extensions', 'license', 'reviewedBy'}, 'metadata fields differ from v1')
     require(type(m['schemaVersion']) is int and m['schemaVersion'] == 1, 'unsupported schema')
-    require(type(m['minRendererVersion']) is int and m['minRendererVersion'] in {1, 2}, 'unsupported renderer')
+    require(type(m['minRendererVersion']) is int and m['minRendererVersion'] in {1, 2, 3}, 'unsupported renderer')
     require(type(m['revision']) is int and m['revision'] > 0, 'invalid revision')
     require(type(m['minutes']) is int and 1 <= m['minutes'] <= 30, 'invalid duration')
     require(m['targetLevel'] in {'A1','A2','B1','B2'}, 'invalid level')
     require(m['presentation'] in {'dialogue','paged','illustrated'}, 'unknown presentation')
-    require(m['status'] in {'draft','reviewed'}, 'unknown editorial state')
+    require(m['status'] in {'draft','published','reviewed'}, 'unknown editorial state')
     require(m['rights'] in {'original','licensed'}, 'rights declaration required')
+    if m['status'] == 'published':
+        require(m['minRendererVersion'] >= 3, 'published content requires renderer3')
+        require(text(m.get('license')) and m['license'] != 'NOASSERTION',
+                'published content requires explicit distribution rights')
     if m['status'] == 'reviewed':
         require(text(m.get('reviewedBy')) and text(m.get('license')) and m['license'] != 'NOASSERTION', 'editorial review and license required')
     for key in ['title','titleEnglish']:
@@ -78,7 +82,7 @@ def parse_lesson(source, for_release=False):
         kind = b.get('type')
         require(kind in TYPES, 'unknown required block; never silently remove a task')
         required = TYPES[kind] - {'referenceTurnIds','brief'}
-        optional = {'skill'} if kind == 'choice' and m['minRendererVersion'] == 2 else set()
+        optional = {'skill'} if kind == 'choice' and m['minRendererVersion'] >= 2 else set()
         require({'id','type','page','required'} | required <= set(b) <= {'id','type','page','required','extensions'} | TYPES[kind] | optional, 'invalid block fields')
         require(type(b['required']) is bool and type(b['page']) is int and 1 <= b['page'] <= 20, 'invalid page/required')
         pages.add(b['page'])
@@ -98,7 +102,7 @@ def parse_lesson(source, for_release=False):
             require(text(b['prompt']) and 1 <= len(b['successCriteria']) <= 8 and all(text(x) for x in b['successCriteria']), 'speaking task needs criteria')
             references.extend(b.get('referenceTurnIds', []))
         elif kind == 'writing':
-            require(m['minRendererVersion'] == 2 and 'writing' in m['skills'], 'writing requires renderer2 and declared skill')
+            require(m['minRendererVersion'] >= 2 and 'writing' in m['skills'], 'writing requires renderer2 or later and declared skill')
             require(text(b['prompt']) and len(b['prompt']) <= 20000, 'writing prompt required')
             require(isinstance(b['successCriteria'], list) and 1 <= len(b['successCriteria']) <= 8 and all(text(x) and len(x) <= 20000 for x in b['successCriteria']), 'writing criteria required')
             require(text(b['referenceAnswer']) and len(b['referenceAnswer']) <= 6000, 'writing reference answer required')
@@ -119,7 +123,8 @@ def parse_lesson(source, for_release=False):
     require(pages == set(range(1, max(pages)+1)), 'pages must be contiguous')
     require(set(references) <= turns, 'dangling turn reference')
     if for_release:
-        require(m['status'] == 'reviewed' and text(m.get('reviewedBy')) and text(m.get('license')) and m['license'] != 'NOASSERTION', 'editorial review and license required')
+        require(m['status'] in {'published','reviewed'} and text(m.get('license')) and m['license'] != 'NOASSERTION',
+                'published status or editorial review and license required')
     return m, blocks
 
 def validate_plan(plan):
@@ -189,7 +194,7 @@ def main():
         'localMediaPreflight':media,'appIntegrationVerified':False,
         'summaryNotes':{
             'formatDraftExamples':'Counts examples/ only, not the substantive courses in lessons/.',
-            'publishedLessons':'Legacy stable-teaching-release count; signed pilot drafts are not counted or assessed here.',
+            'publishedLessons':'Legacy format-example release count only; published authored courses and remote channels are not counted or assessed here.',
             'appIntegrationVerified':'Not checked by this repository-only command; false does not mean the App has no courses.'
         },
         'authoredContentAuditCommand':'python3 -B scripts/validate_authored_curriculum.py --require-complete'

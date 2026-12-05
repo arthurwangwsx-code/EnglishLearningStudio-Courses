@@ -1,13 +1,13 @@
 # 识别语速变化中的信息 · Keep Structure When the Speaking Pace Changes
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "pronunciation-listening-017",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "pronunciation-listening",
   "title": "识别语速变化中的信息",
   "titleEnglish": "Keep Structure When the Speaking Pace Changes",
@@ -26,11 +26,14 @@
     "pronunciation",
     "listening"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

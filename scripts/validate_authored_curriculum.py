@@ -64,7 +64,7 @@ def validate_coverage(ids, plan, require_complete=False):
 def audit(rows, plan, require_complete=False):
     ids = [r['id'] for r in rows]
     counts=validate_coverage(ids,plan,require_complete)
-    materials=[];presentations=Counter();levels=Counter()
+    materials=[];presentations=Counter();levels=Counter();statuses=Counter()
     for row in rows:
         p=plan[row['id']];levels[p['targetLevel']]+=1;presentations[row['presentation']]+=1
         source=row['input'];spoken=' '.join(t[1] for t in source['turns']) if source['type']=='dialogue' else source['english']
@@ -84,7 +84,10 @@ def audit(rows, plan, require_complete=False):
         require(row['guided']['model']!=row['transfer']['model'] and row['guided']['prompt']!=row['transfer']['prompt'], 'transfer repeats guided task')
         text=(ROOT/'lessons'/(row['id']+'.md')).read_text(encoding='utf-8');m,blocks=parse_lesson(text)
         require(m['categoryId']==p['categoryId'] and m['targetLevel']==p['targetLevel'] and m['title']==p['title'], 'catalog mismatch')
-        require(m['status']=='draft' and not m.get('reviewedBy'), 'do not fabricate approval')
+        require(m['status'] in {'draft','published'} and not m.get('reviewedBy'), 'do not fabricate approval')
+        require(isinstance(m.get('extensions'),dict) and m['extensions'].get('humanReview')=='pending',
+                'authored corpus must preserve its pending human review status')
+        statuses[m['status']]+=1
         if p['categoryId'] == 'pronunciation-listening':
             require('pronunciation' in m['skills'] and 'listening' in m['skills'] and source['type']=='dialogue',
                     'pronunciation lessons need declared skills and playable dialogue input')
@@ -107,9 +110,10 @@ def audit(rows, plan, require_complete=False):
     return {'scope':'authored-content-automatic-check',
             'plannedLessons':len(plan),'missingPlannedLessons':len(set(plan)-set(ids)),
             'authoredLessons':len(rows),'selfCheckedForPersonalPreview':len(rows),'humanReviewedLessons':0,
+            'declaredPublishedLessons':statuses['published'],'draftLessons':statuses['draft'],
             'categoryCounts':dict(sorted(counts.items())),'levelCounts':dict(sorted(levels.items())),
             'presentations':dict(sorted(presentations.items())),'all400Complete':set(ids)==set(plan),
-            'publicationVerification':'Not assessed; authored completeness does not establish pilot publication, stable release or App installation.'}
+            'publicationVerification':'Metadata publication status is counted; remote publication, signed-channel activation and App installation are not assessed here.'}
 
 
 def main():

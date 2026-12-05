@@ -107,6 +107,39 @@ class NativeSigningChecks(unittest.TestCase):
         row['minRendererVersion'] = 1; self.manifest.write_text(json.dumps(row))
         self.assertNotEqual(self.sign().returncode, 0); self.assertFalse(self.output.exists())
 
+    def test_published_renderer3_signs_an_explicit_stable_identity(self):
+        created = self.call('create', channel='stable')
+        self.assertEqual(created.returncode, 0)
+        row = json.loads(self.raw_manifest)
+        row['minRendererVersion'] = 3
+        row['requiredCapabilities'].append('course.published.v1')
+        raw = json.dumps(row, separators=(',', ':')).encode() + b'\n'
+        self.manifest.write_bytes(raw)
+        signed = self.call('sign', channel='stable',
+            extra=['--manifest', self.manifest, '--output', self.output])
+        self.assertEqual(signed.returncode, 0)
+        seal = json.loads(self.output.read_bytes())
+        self.assertEqual(seal['channel'], 'stable')
+        self.assertEqual(base64.b64decode(seal['manifestBase64']), raw)
+        prefix = ('ELS-COURSE-MANIFEST-SIGNATURE-V1\nrepositoryID:1479453367\n'
+            'channel:stable\nkeyID:qa-native\nmanifestBytes:'+str(len(raw))+'\n').encode()
+        public = Ed25519PublicKey.from_public_bytes(base64.b64decode(json.loads(created.stdout)['publicKeyBase64']))
+        public.verify(base64.b64decode(seal['signatureBase64']), prefix+raw)
+        self.assertEqual(self.call('verify', channel='stable',
+            extra=['--manifest', self.manifest, '--envelope', self.output]).returncode, 0)
+        self.assertTrue(self.key_file.read_bytes() == self.private_before, 'original pilot key must be preserved')
+
+    def test_published_capability_rejects_older_and_unknown_renderers(self):
+        self.assertEqual(self.call('create', channel='stable').returncode, 0)
+        for version in [1, 2, 4]:
+            row = json.loads(self.raw_manifest)
+            row['minRendererVersion'] = version
+            row['requiredCapabilities'].append('course.published.v1')
+            self.manifest.write_text(json.dumps(row))
+            self.assertNotEqual(self.call('sign', channel='stable',
+                extra=['--manifest', self.manifest, '--output', self.output]).returncode, 0)
+            self.assertFalse(self.output.exists())
+
     def test_verify_reuses_original_seal_without_rewriting_it(self):
         self.assertEqual(self.sign().returncode, 0)
         before = self.output.read_bytes(); key_before = self.key_file.read_bytes()

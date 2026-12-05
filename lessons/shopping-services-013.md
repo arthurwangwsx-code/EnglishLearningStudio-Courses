@@ -1,13 +1,13 @@
 # 比较订阅与一次购买 · Subscription or One-Time Access?
 
-> Original personal-preview lesson. Human teaching review is pending; owner authorized distribution before approval.
+> Published original lesson. Independent teaching review remains pending; feedback may lead to future revisions.
 
 ```els-meta
 {
   "schemaVersion": 1,
-  "minRendererVersion": 2,
+  "minRendererVersion": 3,
   "id": "shopping-services-013",
-  "revision": 1,
+  "revision": 2,
   "categoryId": "shopping-services",
   "title": "比较订阅与一次购买",
   "titleEnglish": "Subscription or One-Time Access?",
@@ -25,11 +25,14 @@
     "speaking",
     "reading"
   ],
-  "status": "draft",
+  "status": "published",
   "rights": "original",
+  "license": "Owner-authorized original educational content for official EnglishLearningStudio distribution and personal App use; independent teaching review pending.",
   "extensions": {
-    "authoring": "individually-authored-personal-preview",
-    "humanReview": "pending"
+    "authoring": "individually-authored-owner-release",
+    "humanReview": "pending",
+    "publicationAuthorization": "owner-20261205",
+    "audience": "adult"
   }
 }
 ```

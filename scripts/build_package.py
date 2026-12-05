@@ -1,7 +1,7 @@
 """Build an unsigned immutable course payload; never signs or publishes it.
 
 Input must be an explicitly prepared original/licensed content directory, with
-reviewed metadata. These structural checks do not perform editorial review.
+published or reviewed metadata. These structural checks do not perform editorial review.
 """
 import argparse
 import hashlib
@@ -66,7 +66,7 @@ def build(root, output, content_version, sequence, media_licenses=None, *, chann
     require(type(sequence) is int and sequence > 0, 'positive release sequence required')
     require(not (root/'lessons').is_symlink(), 'lesson directory must not be a symlink')
     paths = sorted((root/'lessons').glob('*.md'))
-    require(1 <= len(paths) <= 4000, 'need 1–4000 reviewed lessons')
+    require(1 <= len(paths) <= 4000, 'need 1–4000 published or reviewed lessons')
     licenses = media_licenses or {}
     files, lessons, assets, capabilities, refs = {}, [], [], set(), set()
     renderer = 1
@@ -80,6 +80,9 @@ def build(root, output, content_version, sequence, media_licenses=None, *, chann
                     and meta['license'].strip() and meta['license'] != 'NOASSERTION'), 'licensed draft requires explicit rights')
             capabilities.add('course.pilot-draft.v1')
             renderer = max(renderer, 2)
+        elif meta['status'] == 'published':
+            capabilities.add('course.published.v1')
+            renderer = max(renderer, 3)
         require(path.name == meta['id'] + '.md', 'lesson filename must match stable ID')
         files[name] = data
         renderer = max(renderer, meta['minRendererVersion'])
