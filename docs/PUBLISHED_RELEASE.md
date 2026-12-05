@@ -29,7 +29,10 @@ Existing attempts, recordings, drafts, favorites and historical revisions remain
 - 87 tooling tests passed.
 - 22 native signer checks passed, including independent Ed25519 verification.
 - No human teaching review is claimed.
-- Production signing, remote readback and App delivery will be recorded below after they actually complete.
+- Production signing completed for source 74e053f38bfb2681d584669ec34abd11ab09e812. The original manifest and envelope are retained in publisher/artifacts/courses-v0.3.0/ and the stable sequence5 intent/seal are in publisher/issued/.
+- Public-key fingerprint: 5df45424a07247a91e5a37180aa595a8d253d5f9605f6bf50e6f77011081fb80. The previous pilot identity is unchanged.
+- ZIP SHA-256: a3346a6e619498ff417f05392af1963595a08547376fba8f30f44e202a252b0f.
+- Remote readback and App delivery will be recorded below after they actually complete.
 
 The historical format-example validator counts examples/ only; its publishedLessons=0 is not a count of this corpus.
 The authoritative content audit is:

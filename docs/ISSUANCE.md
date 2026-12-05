@@ -4,7 +4,7 @@ Course publication reuses the owner's existing signing identity from a Git-ignor
 
 ## Prepare once, reserve, then seal
 
-Build a new immutable output directory with `scripts/build_package.py`. Select `--channel pilot --allow-drafts` only for an explicit personal draft preview; default and stable preparation continue to require reviewed content. Include the explicit media-license map when required. Record the actual source commit and approved public fingerprint before issuance.
+Build a new immutable output directory with `scripts/build_package.py`. Select `--channel pilot --allow-drafts` only for an explicit personal draft preview. Default and stable preparation accept published or genuinely reviewed content with explicit distribution rights; publication does not invent a human reviewer. Include the explicit media-license map when required. Record the actual source commit and approved public fingerprint before issuance.
 
 ```sh
 python3 -B scripts/issue_package.py validate-ledger --ledger publisher/issued
